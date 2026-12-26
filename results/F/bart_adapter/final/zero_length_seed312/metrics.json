@@ -1,0 +1,19 @@
+{
+ "mode": "zero_length",
+ "seed": 312,
+ "epochs": 1,
+ "teacher_forcing_eval": false,
+ "bleu1": 13.405805692454742,
+ "token_f1": 0.136056071645286,
+ "retrieval_top1": 0.058970099667774084,
+ "retrieval_mean_rank": 22.62873754152824,
+ "retrieval_candidates": 51,
+ "test_samples": 602,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 3.5330172522151053,
+   "val_loss": 3.86790974272622
+  }
+ ]
+}

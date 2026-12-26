@@ -1,0 +1,31 @@
+{
+  "frozen_date_kst": "2026-12-17",
+  "frozen_before_new_X4_X5_runs_user_confirmed": true,
+  "historical_results_already_seen": true,
+  "interval_coverage": 0.95,
+  "containment_rule": "lo > -delta and hi < delta; independently report positive/negative detection; no equivalence decision from zero inclusion",
+  "X4": {
+    "contrast": "natural EEG minus matched shuffle",
+    "metric": "within_sentence_top1", "unit": "fraction",
+    "delta": 0.02, "delta_pp": 2.0,
+    "settings": ["PCA4/raw","PCA4/residualized","BART768/raw","BART768/residualized"],
+    "training_seeds": [42,123,312],
+    "nominal_oracle_rho": 0.003,
+    "oracle_order": "add to normalized EEG first; then apply same train-only probe nuisance treatment as natural condition",
+    "positive_gate_top1": 0.95,
+    "shuffle_gate": "paired 95% CI for within-sentence top1 minus sentence-specific chance includes zero; exploratory compatibility only",
+    "number_sensitivity_conditions": 24,
+    "number_natural_conditions": 48,
+    "decision_scope": "all seed gates must pass for that setting for a sensitivity-supported small-effect interpretation; never discard failed seeds",
+    "multiplicity": "four setting-wise unadjusted exploratory intervals; no family-wise equivalence claim"
+  },
+  "X5": {
+    "contrast": "natural EEG minus mean of matched shuffle corpus BLEU-1",
+    "metric": "BLEU-1", "unit": "BLEU points on 0-100 scale",
+    "delta": 0.73,
+    "primary_teacher_forcing": false, "eligible": 1061, "donor_maps": 20,
+    "delta_rationale": "User-fixed before new 19 maps; approximately 10% of historical same-eligible EEG-minus-noise gap 7.3 BLEU points",
+    "decision_scope": "same checkpoint and fixed 20-map ensemble, paired crossed subject and normalized-reference corpus bootstrap; map variability separately described",
+    "TF_ON": "secondary diagnostic, no primary margin decision"
+  }
+}

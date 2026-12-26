@@ -1,0 +1,11 @@
+{
+ "seed": 20261217,
+ "draws": 5000,
+ "n_subjects": 30,
+ "n_normalized_references": 103,
+ "weight": "subject multiplicity × normalized reference multiplicity; redraw empty corpora",
+ "map_ensemble": "fixed; report map SD/range separately",
+ "n_eligible": 1061,
+ "conditional_on_checkpoint": true,
+ "pairing": "same weights in real and all maps; recompute corpus metrics in each draw; average across maps"
+}

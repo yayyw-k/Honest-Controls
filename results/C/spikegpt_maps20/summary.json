@@ -1,0 +1,237 @@
+{
+ "results": {
+  "True": {
+   "BLEU-1": {
+    "eeg": 24.907365879833527,
+    "noise": 20.97954911250712,
+    "shuffle_mean": 24.68630246602686,
+    "mean_delta": 0.2210634138066693,
+    "map_sd": 0.09228628734414411,
+    "map_min": 0.08408591716546354,
+    "map_max": 0.37443447732973567,
+    "conditional_subject_reference_ci95": [
+     -0.3654166908484224,
+     0.808465394252477
+    ]
+   },
+   "BLEU-2": {
+    "eeg": 10.76572272419451,
+    "noise": 8.923621078483219,
+    "shuffle_mean": 10.623256272937418,
+    "mean_delta": 0.14246645125709279,
+    "map_sd": 0.06651182352918077,
+    "map_min": -0.012275023849365851,
+    "map_max": 0.26802024965446414,
+    "conditional_subject_reference_ci95": [
+     -0.2995760134560219,
+     0.563180877363955
+    ]
+   },
+   "BLEU-3": {
+    "eeg": 4.275334566193166,
+    "noise": 3.6237853567831193,
+    "shuffle_mean": 4.154734537745058,
+    "mean_delta": 0.12060002844810755,
+    "map_sd": 0.05475034039657733,
+    "map_min": -0.015113298393790942,
+    "map_max": 0.21734987746163092,
+    "conditional_subject_reference_ci95": [
+     -0.3081861511391149,
+     0.5607362774890006
+    ]
+   },
+   "BLEU-4": {
+    "eeg": 1.9825977395682086,
+    "noise": 1.7712520126856064,
+    "shuffle_mean": 1.8906068075648421,
+    "mean_delta": 0.09199093200336675,
+    "map_sd": 0.03770764229167058,
+    "map_min": 0.009992232638675436,
+    "map_max": 0.15314196633731703,
+    "conditional_subject_reference_ci95": [
+     -0.3271813085736477,
+     0.4080308019200203
+    ]
+   },
+   "ROUGE1-P": {
+    "eeg": 28.01580305410528,
+    "noise": 24.497166732071488,
+    "shuffle_mean": 27.738542428954663,
+    "mean_delta": 0.2772606251506188,
+    "map_sd": 0.09668435313449013,
+    "map_min": 0.04830147075047719,
+    "map_max": 0.45571370605792083,
+    "conditional_subject_reference_ci95": [
+     -0.3674739571597039,
+     0.9413489140149972
+    ]
+   },
+   "ROUGE1-R": {
+    "eeg": 26.646925257616484,
+    "noise": 23.11594801917779,
+    "shuffle_mean": 26.464772171648907,
+    "mean_delta": 0.1821530859675761,
+    "map_sd": 0.09332749398346854,
+    "map_min": 0.007424450110761427,
+    "map_max": 0.40350076191255013,
+    "conditional_subject_reference_ci95": [
+     -0.3212043363742156,
+     0.6761161260183028
+    ]
+   },
+   "ROUGE1-F": {
+    "eeg": 27.097555956754462,
+    "noise": 23.53972342089895,
+    "shuffle_mean": 26.910977611054392,
+    "mean_delta": 0.1865783457000699,
+    "map_sd": 0.09391776263197742,
+    "map_min": 0.04959355691453382,
+    "map_max": 0.41626070039150065,
+    "conditional_subject_reference_ci95": [
+     -0.32362779883461507,
+     0.6913749414635384
+    ]
+   },
+   "WER": {
+    "eeg": 83.99539147422732,
+    "noise": 86.75549767069077,
+    "shuffle_mean": 84.2929419425938,
+    "mean_delta": -0.2975504683664809,
+    "map_sd": 0.10815231293013938,
+    "map_min": -0.5059359815658979,
+    "map_max": -0.16530581575915448,
+    "conditional_subject_reference_ci95": [
+     -0.7641618398502764,
+     0.15564787818372014
+    ]
+   }
+  },
+  "False": {
+   "BLEU-1": {
+    "eeg": 7.6079146484755675,
+    "noise": 0.3200809507841768,
+    "shuffle_mean": 7.439594932813746,
+    "mean_delta": 0.16831971566182147,
+    "map_sd": 0.06706281344507971,
+    "map_min": 0.04130158392189731,
+    "map_max": 0.3133408010080556,
+    "conditional_subject_reference_ci95": [
+     -0.5237638130706427,
+     0.8668760128840697
+    ]
+   },
+   "BLEU-2": {
+    "eeg": 3.066425427884877,
+    "noise": 0.12753928408379062,
+    "shuffle_mean": 2.9345650084805692,
+    "mean_delta": 0.13186041940430787,
+    "map_sd": 0.055116364249817924,
+    "map_min": 0.019618021817390918,
+    "map_max": 0.2198311108631268,
+    "conditional_subject_reference_ci95": [
+     -0.26785536554094097,
+     0.5192681293910693
+    ]
+   },
+   "BLEU-3": {
+    "eeg": 1.2323137864946943,
+    "noise": 0.04194857472246198,
+    "shuffle_mean": 1.2187467166747294,
+    "mean_delta": 0.013567069819964727,
+    "map_sd": 0.04586892030162349,
+    "map_min": -0.07361220524420498,
+    "map_max": 0.11015192028703247,
+    "conditional_subject_reference_ci95": [
+     -0.30100714531229483,
+     0.30743692856648375
+    ]
+   },
+   "BLEU-4": {
+    "eeg": 0.5037866697416099,
+    "noise": 0.00891223500452232,
+    "shuffle_mean": 0.5145664985113,
+    "mean_delta": -0.010779828769690133,
+    "map_sd": 0.035603366913575206,
+    "map_min": -0.07857233496844118,
+    "map_max": 0.05509086430997123,
+    "conditional_subject_reference_ci95": [
+     -0.26289580908302923,
+     0.22844836214059122
+    ]
+   },
+   "ROUGE1-P": {
+    "eeg": 16.247287509581252,
+    "noise": 5.733548885212188,
+    "shuffle_mean": 15.880465042687891,
+    "mean_delta": 0.36682246689336245,
+    "map_sd": 0.1579912902888416,
+    "map_min": 0.08842098307244939,
+    "map_max": 0.687394568238826,
+    "conditional_subject_reference_ci95": [
+     -0.5251536561343748,
+     1.3224976395207075
+    ]
+   },
+   "ROUGE1-R": {
+    "eeg": 9.318178942701651,
+    "noise": 2.335035156236796,
+    "shuffle_mean": 9.206555755976854,
+    "mean_delta": 0.11162318672479668,
+    "map_sd": 0.09413709011084062,
+    "map_min": -0.03410574812122924,
+    "map_max": 0.32063107859229945,
+    "conditional_subject_reference_ci95": [
+     -0.5589503557476966,
+     0.7760978777170519
+    ]
+   },
+   "ROUGE1-F": {
+    "eeg": 11.191180056576698,
+    "noise": 3.121243785920005,
+    "shuffle_mean": 11.02159957409469,
+    "mean_delta": 0.1695804824820076,
+    "map_sd": 0.11199938649605753,
+    "map_min": -0.0008594291851142799,
+    "map_max": 0.4368098405714722,
+    "conditional_subject_reference_ci95": [
+     -0.5045379858180923,
+     0.8535951353584078
+    ]
+   },
+   "WER": {
+    "eeg": 97.95120973801532,
+    "noise": 98.7226368782247,
+    "shuffle_mean": 98.25527225366929,
+    "mean_delta": -0.30406251565396614,
+    "map_sd": 0.09215303294342327,
+    "map_min": -0.43079697440265363,
+    "map_max": -0.14526874718229976,
+    "conditional_subject_reference_ci95": [
+     -1.357134464204054,
+     0.7327674584385816
+    ]
+   }
+  }
+ },
+ "primary": "TF OFF, same eligible 1061",
+ "margin_decision": {
+  "teacher_forcing": false,
+  "n": 1061,
+  "n_maps": 20,
+  "mean_delta": 0.16831971566182147,
+  "unit": "BLEU points",
+  "ci_low": -0.5237638130706427,
+  "ci_high": 0.8668760128840697,
+  "delta": 0.73,
+  "sign": "not_resolved",
+  "zero_included": true,
+  "interval_inside_margin": false,
+  "small_effect_supported": false,
+  "sensitivity_confirmed": null,
+  "interpretation": "small_effect_not_established",
+  "contrast": "EEG minus mean matched shuffle corpus BLEU-1",
+  "conditional_on_fixed_checkpoint_and_maps": true
+ },
+ "policy_sha256": "1d5934cc14ef9fb2ed27e3556456bf98f551876e2af2d1b96ea99b9a3b9303a4",
+ "note": "Map count 20; conditional paired subject-reference CI, fixed checkpoint and donor ensemble; map variability separately reported. Zero inclusion is not equivalence. Historical gate failure retained. TF ON is diagnostic only."
+}

@@ -1,0 +1,32 @@
+{
+ "42": {
+  "seed": 42,
+  "s": 12.023700807723287,
+  "rms_t5_word_embedding": 6.879767692085204,
+  "rms_projected_natural_eeg": 0.5721838726780413,
+  "train_slots": 38471,
+  "definition": "s = RMS(mean-subword T5 input embeddings of train eligible observed word slots) / RMS(W0 x, natural normalized EEG of the same slots, initial projection without bias); computed before any training",
+  "initialization_sha256": "16510a4be8966fde39d3ad53ea66d24b2a24cc0655b81cd48271b7729658bbeb",
+  "source_sha256": "8bf453c1d1b3c4bc7f178c6d4aedd9c288b2595fc5d2b14cb8b16f23f45ed6a5"
+ },
+ "123": {
+  "seed": 123,
+  "s": 11.90705527201384,
+  "rms_t5_word_embedding": 6.879767692085204,
+  "rms_projected_natural_eeg": 0.5777891791814642,
+  "train_slots": 38471,
+  "definition": "s = RMS(mean-subword T5 input embeddings of train eligible observed word slots) / RMS(W0 x, natural normalized EEG of the same slots, initial projection without bias); computed before any training",
+  "initialization_sha256": "021c9ff831da96554781beb3fa2088e0e94f51d9139194d5318079b764b40f96",
+  "source_sha256": "8bf453c1d1b3c4bc7f178c6d4aedd9c288b2595fc5d2b14cb8b16f23f45ed6a5"
+ },
+ "312": {
+  "seed": 312,
+  "s": 11.970458997575614,
+  "rms_t5_word_embedding": 6.879767692085204,
+  "rms_projected_natural_eeg": 0.5747288131122263,
+  "train_slots": 38471,
+  "definition": "s = RMS(mean-subword T5 input embeddings of train eligible observed word slots) / RMS(W0 x, natural normalized EEG of the same slots, initial projection without bias); computed before any training",
+  "initialization_sha256": "bed2e35f73390392a115b756279d88eb4a902886189616d92b65f63fc229facd",
+  "source_sha256": "8bf453c1d1b3c4bc7f178c6d4aedd9c288b2595fc5d2b14cb8b16f23f45ed6a5"
+ }
+}

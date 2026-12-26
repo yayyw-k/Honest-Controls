@@ -1,0 +1,46 @@
+{
+ "mode": "zero",
+ "seed": 3407,
+ "epochs": 5,
+ "test_samples": 371,
+ "candidates": 40,
+ "chance_top1": 0.025,
+ "bleu1": 2.515723270440252,
+ "retrieval_top1": 0.008086253369272238,
+ "mean_rank": 21.359838274932613,
+ "teacher_forcing_eval": false,
+ "noise_stats": {},
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 5.836286510740008,
+   "dev_loss": 4.656996726989746,
+   "seconds": 16.805379629135132
+  },
+  {
+   "epoch": 2,
+   "train_loss": 5.380385471241815,
+   "dev_loss": 4.646815697352092,
+   "seconds": 16.420397520065308
+  },
+  {
+   "epoch": 3,
+   "train_loss": 5.1694901159831455,
+   "dev_loss": 4.485908230145772,
+   "seconds": 16.391185998916626
+  },
+  {
+   "epoch": 4,
+   "train_loss": 5.098397582769394,
+   "dev_loss": 4.405126293500264,
+   "seconds": 16.319631338119507
+  },
+  {
+   "epoch": 5,
+   "train_loss": 4.9892352265971045,
+   "dev_loss": 4.339230895042419,
+   "seconds": 16.322002410888672
+  }
+ ],
+ "elapsed_seconds": 133.94804501533508
+}

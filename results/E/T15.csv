@@ -1,0 +1,31 @@
+row,column,value,recomputed,source,check
+Shared / raw,0 (natural) Δ,+0.08,0.08124999999999985,E/template_injection/contrasts.csv,match
+Shared / raw,0 (natural) 95% CI,"[−0.60, 0.90]","[-0.6000390624999992, 0.898166144200622]",E/template_injection/contrasts.csv,match
+Shared / raw,0.1% Δ,+1.87*,1.8651041666666666,E/template_injection/contrasts.csv,match
+Shared / raw,0.1% 95% CI,"[0.84, 3.06]","[0.8412679694519279, 3.0620172850529364]",E/template_injection/contrasts.csv,match
+Shared / raw,0.3% Δ,+3.22*,3.219270833333333,E/template_injection/contrasts.csv,match
+Shared / raw,0.3% 95% CI,"[1.98, 4.58]","[1.9810403563941277, 4.579506646216774]",E/template_injection/contrasts.csv,match
+Shared / raw,1% Δ,+9.65*,9.6453125,E/template_injection/contrasts.csv,match
+Shared / raw,1% 95% CI,"[7.27, 12.15]","[7.271365243096745, 12.154601288613751]",E/template_injection/contrasts.csv,match
+Shared / raw,3% Δ,+26.38*,26.380729166666665,E/template_injection/contrasts.csv,match
+Shared / raw,3% 95% CI,"[22.28, 30.54]","[22.280214605914633, 30.53620375514204]",E/template_injection/contrasts.csv,match
+Shared / dec.,0 (natural) Δ,+0.14,0.14218749999999983,E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,0 (natural) 95% CI,"[−0.60, 1.02]","[-0.6031881173522059, 1.0155616292569634]",E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,0.1% Δ,+1.12*,1.1234374999999996,E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,0.1% 95% CI,"[0.22, 2.16]","[0.221329431041034, 2.1583110682421043]",E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,0.3% Δ,+2.27*,2.2677083333333328,E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,0.3% 95% CI,"[1.13, 3.52]","[1.1304667938329267, 3.518086203415262]",E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,1% Δ,+7.51*,7.508854166666666,E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,1% 95% CI,"[5.26, 9.98]","[5.26156129998611, 9.98015673225308]",E/template_label_null/SR_contrasts.csv,match
+Shared / dec.,3% Δ,–,,,not reported
+Shared / dec.,3% 95% CI,–,,,not reported
+Reader-specific / raw,0 (natural) Δ,–,,,not reported
+Reader-specific / raw,0 (natural) 95% CI,–,,,not reported
+Reader-specific / raw,0.1% Δ,+0.05,0.04843749999999982,E/template_injection/contrasts.csv,match
+Reader-specific / raw,0.1% 95% CI,"[−0.66, 0.87]","[-0.6619038708834825, 0.865773103252959]",E/template_injection/contrasts.csv,match
+Reader-specific / raw,0.3% Δ,+0.08,0.08072916666666652,E/template_injection/contrasts.csv,match
+Reader-specific / raw,0.3% 95% CI,"[−0.62, 0.90]","[-0.6230635257579218, 0.8992007258487164]",E/template_injection/contrasts.csv,match
+Reader-specific / raw,1% Δ,+0.13,0.1338541666666665,E/template_injection/contrasts.csv,match
+Reader-specific / raw,1% 95% CI,"[−0.55, 0.93]","[-0.5477824621401988, 0.9254805943547184]",E/template_injection/contrasts.csv,match
+Reader-specific / raw,3% Δ,+0.14,0.13645833333333315,E/template_injection/contrasts.csv,match
+Reader-specific / raw,3% 95% CI,"[−0.53, 0.88]","[-0.5339612268518522, 0.8804384509458637]",E/template_injection/contrasts.csv,match

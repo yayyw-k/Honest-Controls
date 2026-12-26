@@ -1,0 +1,29 @@
+{
+ "seed": 42,
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "wrapper_sha256": "1ad9389c5ffbcca9585cfa8e9cfab6930e5acab9874bae12000d530263fddf6a",
+ "ea1_keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+ "ea4_embedding_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "n_slots": {
+  "train": 38471,
+  "val": 3413,
+  "test": 3650
+ },
+ "n_sentences": {
+  "train": 274,
+  "val": 49,
+  "test": 51
+ },
+ "alphas": [
+  0.1,
+  1.0,
+  10.0,
+  100.0,
+  1000.0
+ ],
+ "ea1_oracle_gate_top1": 0.9997241379310344,
+ "nuisance": "ordinary train-only residualization of normalized probe X and target Y on same 13 EA1 columns; conditional on reference-derived covariates, not deployment decoding; no target nuisance used in unconditional raw ranks",
+ "vocab_rank": "all training-vocabulary items; residualized ranking adjusts each candidate central length/frequency and conditions on neighbor metadata; tied ranks averaged",
+ "length_position": "word length, sentence length, slot position, relative position",
+ "bootstrap": "5000 crossed subjects and sentences; fixed seed and split"
+}

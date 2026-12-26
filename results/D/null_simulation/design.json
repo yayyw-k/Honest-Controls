@@ -1,0 +1,74 @@
+{
+ "stage": "R1",
+ "variant": "shared",
+ "start": 26,
+ "stop": 38,
+ "subjects": [
+  "sub-04",
+  "sub-05",
+  "sub-06",
+  "sub-07",
+  "sub-08",
+  "sub-09",
+  "sub-10",
+  "sub-11",
+  "sub-12",
+  "sub-13",
+  "sub-14",
+  "sub-15",
+  "sub-16",
+  "sub-17",
+  "sub-18",
+  "sub-19"
+ ],
+ "calibration": [
+  "sub-01",
+  "sub-02",
+  "sub-03"
+ ],
+ "seed": 20261209,
+ "alpha0": 1000000.0,
+ "alpha1": 1000000.0,
+ "rho": [
+  0,
+  0.001,
+  0.003,
+  0.01,
+  0.03
+ ],
+ "tau_cal": [
+  12,
+  10
+ ],
+ "tau_fixed": [
+  9,
+  9
+ ],
+ "floor_repeats": 100,
+ "legacy_floor_repeats": 20,
+ "donor": "original R1 segment_map, cropped EEG",
+ "reference": "leave-one-subject-out, shared references; conditional inference",
+ "metric": [
+  "channel_mean_delta",
+  "delta_r2"
+ ],
+ "code_hash": "a3f6e39c8a0e0e3e46e8f31c92fea472dfe0b637ea9668326cc6d768767f41ab",
+ "source_hashes": {
+  "learned_followup.py": "acc7827360ecddb63c7fa67e1a14148abff12e506c1c4a0f91d4fe91f42adc96",
+  "r2_epoch_audit.py": "ddaf588f2b3c69ec6e89908d2023dcf84d01a6985b386d509f6e73b63e5d57b1",
+  "injection.py": "7ab07c0b42c5f0af93a9bfbee728025e85301c7b46eea0cfd2a7aaee759c3afd",
+  "r6_followup.py": "b734cbc541fa40ffcdded397cce8e782bcd9acc752be6ece984856bbdf594e0d",
+  "publication_gate.py": "53cf2751b93da3b709a3609f3a01b0b3ff71f0ffe8853e98b795e625bc3ed1c2",
+  "remaining.py": "73aaef6bb534afc6bbb914fe4700300db074922bb38981678f42f5310d00b22b",
+  "r2_word_controls.py": "a164a928c87485f87e3b90280ff5d2fae23bfd74bfd05c669d300500e803bb66",
+  "semkey_followup.py": "0b1c3dcaf2eb1a6f625a32b6847d64a3de349343f7f0a02f10c0af51918e3137",
+  "bart_followup.py": "bcb5146f19ac3d0e913357354226ef4de47c63efd745da9a24f1276773d2cad9",
+  "followup_v5.py": "a3f6e39c8a0e0e3e46e8f31c92fea472dfe0b637ea9668326cc6d768767f41ab",
+  "audio.py": "f3e691c1606caff36382502c95d83720caba0877a9f2d0d897cdc8adfac7edfa",
+  "aggregate_extra.py": "881579efa3ee7b71ec9968fbc58c4bef5a7b095db4a360de32c8ca89dfff516a",
+  "p3_followup.py": "42a0667a37f77dad589a5205a1677f6a23eebf4e890358275ecd32a274f2ab4b",
+  "scheduler.py": "61c9e0fbf4d01fecfb9bd9ef9a88e43556aaccaa8ecb542c128abb143b66724c",
+  "reading_followup.py": "27a8a238297146ed53f0bb1cdaad8e3dc656407b9953c36d459f2a3372417a90",
+  "final_audit.py": "0b887f8a40232cdf0e35ed4e03a6ccab639a6e88a34c673c42120e32ffffc6e9"
+ }
+}

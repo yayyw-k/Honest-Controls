@@ -1,0 +1,5 @@
+target,nuisance_removed,mean_pp,ci_low_pp,ci_high_pp,delta_pp,ci_low,ci_high,delta,sign,zero_included,interval_inside_margin,small_effect_supported,sensitivity_confirmed,interpretation
+PCA4,False,0.2222222222222218,-1.6776127805859309,2.085751805917777,2.0,-0.016776127805859308,0.02085751805917777,0.02,not_resolved,True,False,,False,not_assessed_sensitivity_unconfirmed
+BART768,False,0.29118773946359977,-0.8138272399212585,1.5508451830789411,2.0,-0.008138272399212585,0.01550845183078941,0.02,not_resolved,True,True,True,True,CI_entirely_inside_margin
+PCA4,True,0.3862068965517246,-1.582127904275513,2.4988924050440597,2.0,-0.01582127904275513,0.0249889240504406,0.02,not_resolved,True,False,False,True,small_effect_not_established
+BART768,True,0.4597701149425297,-1.7400899189463022,2.6218053314296776,2.0,-0.017400899189463023,0.026218053314296778,0.02,not_resolved,True,False,False,True,small_effect_not_established

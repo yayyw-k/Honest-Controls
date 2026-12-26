@@ -1,0 +1,67 @@
+row,column,value,recomputed,source,check
+"Nested / ΔR², orth.",τ,–,,,not reported
+"Nested / ΔR², orth.",False alarms (/150),0,0,D/decision_rules/results.csv,match
+"Nested / ΔR², orth.",95% CI (%),"[0.0, 2.4]","[0.0, 2.429259716612193]",D/decision_rules/results.csv,match
+"Nested / ΔR², orth.","Detected (/50), 0.1%",50,50,D/decision_rules/results.csv,match
+"Nested / ΔR², orth.","Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+"Nested / ΔR², orth.","Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+"Nested / ΔR², orth.","Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Nested / ΔR²,τ,–,,,not reported
+Nested / ΔR²,False alarms (/150),0,0,D/decision_rules/results.csv,match
+Nested / ΔR²,95% CI (%),"[0.0, 2.4]","[0.0, 2.429259716612193]",D/decision_rules/results.csv,match
+Nested / ΔR²,"Detected (/50), 0.1%",50,50,D/decision_rules/results.csv,match
+Nested / ΔR²,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Nested / ΔR²,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Nested / ΔR²,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+"Nested / channel mean, orth.",τ,–,,,not reported
+"Nested / channel mean, orth.",False alarms (/150),0,0,D/decision_rules/results.csv,match
+"Nested / channel mean, orth.",95% CI (%),"[0.0, 2.4]","[0.0, 2.429259716612193]",D/decision_rules/results.csv,match
+"Nested / channel mean, orth.","Detected (/50), 0.1%",50,50,D/decision_rules/results.csv,match
+"Nested / channel mean, orth.","Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+"Nested / channel mean, orth.","Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+"Nested / channel mean, orth.","Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Nested / channel mean,τ,–,,,not reported
+Nested / channel mean,False alarms (/150),0,0,D/decision_rules/results.csv,match
+Nested / channel mean,95% CI (%),"[0.0, 2.4]","[0.0, 2.429259716612193]",D/decision_rules/results.csv,match
+Nested / channel mean,"Detected (/50), 0.1%",50,50,D/decision_rules/results.csv,match
+Nested / channel mean,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Nested / channel mean,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Nested / channel mean,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,False alarms (/150),7,7,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,95% CI (%),"[1.9, 9.4]","[1.8965569634515973, 9.37858649877905]",D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,"Detected (/50), 0.1%",25,25,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,False alarms (/150),4,4,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,95% CI (%),"[0.7, 6.7]","[0.7312546398008253, 6.686787667748964]",D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,"Detected (/50), 0.1%",37,37,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,False alarms (/150),24,24,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,95% CI (%),"[10.5, 22.9]","[10.528667783956383, 22.864918353310795]",D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,"Detected (/50), 0.1%",38,38,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,False alarms (/150),14,14,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,95% CI (%),"[5.2, 15.2]","[5.197017229400512, 15.1638531303648]",D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,"Detected (/50), 0.1%",40,40,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,False alarms (/150),45,45,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,95% CI (%),"[22.8, 38.0]","[22.797001580233424, 38.01212336242174]",D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,"Detected (/50), 0.1%",42,42,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,False alarms (/150),4,4,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,95% CI (%),"[0.7, 6.7]","[0.7312546398008253, 6.686787667748964]",D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,"Detected (/50), 0.1%",21,21,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,"Detected (/50), 0.3%",50,50,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,"Detected (/50), 1%",50,50,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,"Detected (/50), 3%",50,50,D/decision_rules/results.csv,match
+Caption,null data sets,150,150,D/decision_rules/results.csv,match
+Caption,injected data sets,50,50,D/decision_rules/results.csv,match

@@ -1,0 +1,82 @@
+{
+ "task": "TSR",
+ "subjects": [
+  "ZAB",
+  "ZDM",
+  "ZDN",
+  "ZGW",
+  "ZJM",
+  "ZJN",
+  "ZJS",
+  "ZKB",
+  "ZKH",
+  "ZKW"
+ ],
+ "calibration_keys": {
+  "ZMG": 133,
+  "ZPH": 96
+ },
+ "min_calibration_keys": 128,
+ "metric_policy": "top1 only; bits not computed (calibration gate failed)",
+ "preprocessing_null_audit": "incomplete",
+ "null_definition": {
+  "raw_shuffle": "shuffle raw-derived epoch features before scoring",
+  "post_deconv_shuffle": "shuffle deconvolution-derived epoch features after original fit/apply; not continuous-input null"
+ },
+ "claims_scope": "No valid continuous pre-deconvolution matched null; no cross-task difference test",
+ "candidates": 64,
+ "template_count": 9,
+ "window_ms": [
+  0,
+  600
+ ],
+ "frequency_hz": [
+  0.5,
+  15
+ ],
+ "n_common": 140,
+ "panel_seed": 20261201,
+ "donor_seed": 20261215,
+ "donor_repeats": 20,
+ "source_sha256": "0c1066c6b1c851ab2836f497121561a8dfecce12eceae47bb177109307090607",
+ "reference_sha256": "30a0bc71309243f7f5ace3c4f4a9be2b25270f6cf9d14b1e74e1950d6916b623",
+ "input_sha256": {
+  "reading/frp_matched/TSR_ZAB.npz": "1d4af8dd07d8c780b973fa8a075ba19c2351e7507f800b6b554d7ab30ab22495",
+  "reading/frp_deconv_matched/TSR_ZAB.npz": "74cddc488f5d0a73a050d7f9932dc60c1b9d998fb046ab313c7ff40134c7fe76",
+  "reading/features/TSR_ZAB.pkl": "c51473f6e8868ecb4f235d515a06102cbcc9abebadab6f7ce52ae51a4998584b",
+  "reading/frp_matched/TSR_ZDM.npz": "0f02514bf3ff1ad889aead6ac0086060ac9e7821f0661972c88b73decf605e89",
+  "reading/frp_deconv_matched/TSR_ZDM.npz": "b022206484fb1985370f0a6cfb291f1789106e06ee6252d0f5c2549bda26e021",
+  "reading/features/TSR_ZDM.pkl": "55be76fcaad5c926e0cc379c1ba9b2ac5a26db81c14132d71feef3982bcd41ec",
+  "reading/frp_matched/TSR_ZDN.npz": "4880e5c310820933465fc171452385aab2690b1e683dba4c528870e77158bc2c",
+  "reading/frp_deconv_matched/TSR_ZDN.npz": "940a55f0b0870c05161ab790c5eb358ccf9e33594f3bd55b8c59299cd7586fb6",
+  "reading/features/TSR_ZDN.pkl": "dda56ae838cba03142b28cf7a3d109d0bd402b3a89be4d4eaab7b17284370542",
+  "reading/frp_matched/TSR_ZGW.npz": "acc1908a2ed8049bc409ca4beb320dd55ea55f31111c74b72a3db6ff205b084e",
+  "reading/frp_deconv_matched/TSR_ZGW.npz": "8ffa1f8209ebd1a165cd3cf02af63f277145298449ccdde8c2ebb3e935a751ac",
+  "reading/features/TSR_ZGW.pkl": "7ed704b708ee8a257438f8cfc23f29ed1ef01ff577db6223da5c636c018ce076",
+  "reading/frp_matched/TSR_ZJM.npz": "36406e62c95ca9f209730fb22f1c70bbd39765637b22c432f55a45e825587d0b",
+  "reading/frp_deconv_matched/TSR_ZJM.npz": "69e4fcdfc33aca386c6f0b10eb75267f378cd34af914d871a0568440a0c437da",
+  "reading/features/TSR_ZJM.pkl": "8fc1d041b4105b18861e31abaeff23e42eceb669af10cc7631517b6eb352fad5",
+  "reading/frp_matched/TSR_ZJN.npz": "81c1640afe2be0c0f1aff227a2e7805de759a31c92f647848b70486f54e6055c",
+  "reading/frp_deconv_matched/TSR_ZJN.npz": "ca0e0f2d84255ef9eb2c2078f096c306d1cd3e219fc280e92f1fd705c7b8ecfa",
+  "reading/features/TSR_ZJN.pkl": "963221639ca8884721179c0765eb604563d3dc88cedd5aa5a76600f416e84d77",
+  "reading/frp_matched/TSR_ZJS.npz": "799b2f290e12dfa0250a673b2e3cb844e799bee2c59d8c0f9f7602d4dbe8840a",
+  "reading/frp_deconv_matched/TSR_ZJS.npz": "243207b40ddb0bd762b52f93d46f988c78c4ff3919e93db9f94b7103a46e27a8",
+  "reading/features/TSR_ZJS.pkl": "ffa95f64739f2a295616860c5ff8f5a6e6cbac883ce7b941af7617c47a8972e8",
+  "reading/frp_matched/TSR_ZKB.npz": "23d931456eb05b5a9a5aeb4d8ae49b2c58faef878bd30bdf33c3ff9f8ddd6172",
+  "reading/frp_deconv_matched/TSR_ZKB.npz": "35568a2d1bd4b13ef74a00812d0574da1326cea94c6fef674105a95a571be879",
+  "reading/features/TSR_ZKB.pkl": "0f6e21cf86bd92638d0c4a51fb40be612c933c1c84e62f19c753078596e69f66",
+  "reading/frp_matched/TSR_ZKH.npz": "39fc2a97cf2f1929cd5249c6c2f80361a78b3b1650005c0520d5abdaf1ca2797",
+  "reading/frp_deconv_matched/TSR_ZKH.npz": "2043aa8322e941fe9a44ac5dda8bbe83a96e009efc5ff8935ee995c6b1e179b5",
+  "reading/features/TSR_ZKH.pkl": "b5fac758facfdfa13b9af1fd8a6f80f8f13988b6d1b258afda550485ecd979fb",
+  "reading/frp_matched/TSR_ZKW.npz": "4ba78bf70391e6a630c76db6c6ae7c9928711c2c313049fc6741a30bada98b3b",
+  "reading/frp_deconv_matched/TSR_ZKW.npz": "45625c232c7e20c8986a9216e0175fac5bc0976eb58fa027b1cd26cf19b8f964",
+  "reading/features/TSR_ZKW.pkl": "539c55cdf03fc02e3268e67dd7d350d06a715cd0de508d457391eb9d5d514b5f",
+  "reading/frp_matched/TSR_ZMG.npz": "6c4eec6dd1fa98276c4e9f6ec6042397a8e7dd7d8811a9305b7990fa8276ad96",
+  "reading/frp_deconv_matched/TSR_ZMG.npz": "10fc8e85fd7a74abba31704f92af558547925e92ac31e0b4bb9dec09331881f1",
+  "reading/features/TSR_ZMG.pkl": "0957912f239760585bef1ddaf1cedfb407e821a77f3f7b3b61321023c043ed2d",
+  "reading/frp_matched/TSR_ZPH.npz": "c0a7400675126bddeb44e7c4fa3a091bf2c85c9e99f2f72aeecebca6d7863bfa",
+  "reading/frp_deconv_matched/TSR_ZPH.npz": "1bf1002b8fe7041a8bf9a2f2b35061de7b1b0029d76d690bc0d7860e06be407b",
+  "reading/features/TSR_ZPH.pkl": "5d9517b734dfb6aca6cad4c5d78915f00246829d18065b3bce38a08183c8c168"
+ },
+ "wrapper_sha256": "4bb4b06beb72562963378339cd1468dfc1488b499f2d7365d3b3e6251363755f"
+}

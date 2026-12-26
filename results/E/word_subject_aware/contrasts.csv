@@ -1,0 +1,3 @@
+ci_high,ci_low,contrast,delta,detected,equivalent_within_delta,mean,nuisance_removed,reverse
+0.016607131000742688,-0.011948437222403185,eeg-shuffle,0.02,False,True,0.002467432950191556,False,False
+0.020286865046092534,-0.021692900210533064,eeg-shuffle,0.02,False,False,-0.0014712643678161015,True,False

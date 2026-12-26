@@ -1,0 +1,9 @@
+diff --git a/util/construct_dataset_mat_to_pickle_v1.py b/util/construct_dataset_mat_to_pickle_v1.py
+index c0bfab6..6f3124b 100644
+--- a/util/construct_dataset_mat_to_pickle_v1.py
++++ b/util/construct_dataset_mat_to_pickle_v1.py
+@@ -91 +91,3 @@ for mat_file in tqdm(mat_files):
+-                if word.nFixations > 0:    
++                if np.size(word.nFixations) == 0:
++                    print("EMPTY_FIXATION:", subject_name, word.content, flush=True)
++                if np.size(word.nFixations) > 0 and np.any(np.asarray(word.nFixations) > 0):

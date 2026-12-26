@@ -1,0 +1,37 @@
+row,column,value,recomputed,source,check
+Other listeners / EEG,Forward ΔR²,9.77*,9.770223692050996,D/listening_templates/P2/fwd/summary.json,match
+Other listeners / EEG,Forward 95% CI,"[6.81, 13.03]","[6.813628924205074, 13.025260689711667]",D/listening_templates/P2/fwd/summary.json,match
+Other listeners / EEG,Reversed ΔR²,1.60*,1.60491990002387,D/listening_templates/P2/rev/summary.json,match
+Other listeners / EEG,Reversed 95% CI,"[0.19, 2.70]","[0.18893002302897832, 2.69857470792037]",D/listening_templates/P2/rev/summary.json,match
+Other listeners / EEG,p,0.012,0.011698830116988301,D/listening_templates/E1/summary.json,match
+Other listeners / Noise,Forward ΔR²,−0.09,-0.08877976014044815,D/listening_templates/P2/fwd/summary.json,match
+Other listeners / Noise,Forward 95% CI,"[−0.09, −0.08]","[-0.09336880105503653, -0.08417996383399609]",D/listening_templates/P2/fwd/summary.json,match
+Other listeners / Noise,Reversed ΔR²,−0.10,-0.09781397834859142,D/listening_templates/P2/rev/summary.json,match
+Other listeners / Noise,Reversed 95% CI,"[−0.10, −0.09]","[-0.10453515917364109, -0.09053920776206387]",D/listening_templates/P2/rev/summary.json,match
+Other listeners / Noise,p,–,,,not reported
+Language regressors / EEG,Forward ΔR²,0.95*,0.9463309981490173,D/listening_templates/P2/fwd/summary.json,match
+Language regressors / EEG,Forward 95% CI,"[0.59, 1.32]","[0.586964331901784, 1.3210110496533567]",D/listening_templates/P2/fwd/summary.json,match
+Language regressors / EEG,Reversed ΔR²,0.11,0.11229303640128924,D/listening_templates/P2/rev/summary.json,match
+Language regressors / EEG,Reversed 95% CI,"[−0.15, 0.39]","[-0.15278008407324212, 0.3875000682390197]",D/listening_templates/P2/rev/summary.json,match
+Language regressors / EEG,p,0.070,0.06999300069993,D/listening_templates/E1/summary.json,match
+Language regressors / Noise,Forward ΔR²,−0.20,-0.19515088481225062,D/listening_templates/P2/fwd/summary.json,match
+Language regressors / Noise,Forward 95% CI,"[−0.20, −0.19]","[-0.20365068793236185, -0.18733961328474844]",D/listening_templates/P2/fwd/summary.json,match
+Language regressors / Noise,Reversed ΔR²,−0.20,-0.19579729320250572,D/listening_templates/P2/rev/summary.json,match
+Language regressors / Noise,Reversed 95% CI,"[−0.21, −0.19]","[-0.20502968274263791, -0.18704111291042497]",D/listening_templates/P2/rev/summary.json,match
+Language regressors / Noise,p,–,,,not reported
+"Injected, shared 0.1% / EEG",Forward ΔR²,2.26,2.2635700111252968,D/nested_calibration/shared/results.csv,match
+"Injected, shared 0.1% / EEG",Forward 95% CI,–,,,not reported
+"Injected, shared 0.1% / EEG",Reversed ΔR²,–,,,not reported
+"Injected, shared 0.1% / EEG",Reversed 95% CI,–,,,not reported
+"Injected, shared 0.1% / EEG",p,–,,,not reported
+"Injected, mixed 0.1% / EEG",Forward ΔR²,1.30,1.2985617874028386,D/nested_calibration/heterogeneous/results.csv,match
+"Injected, mixed 0.1% / EEG",Forward 95% CI,–,,,not reported
+"Injected, mixed 0.1% / EEG",Reversed ΔR²,–,,,not reported
+"Injected, mixed 0.1% / EEG",Reversed 95% CI,–,,,not reported
+"Injected, mixed 0.1% / EEG",p,–,,,not reported
+"Injected, shared 0.3% / EEG",Forward ΔR²,14.4,14.40855517525115,D/nested_calibration/shared/results.csv,match
+"Injected, shared 0.3% / EEG",Forward 95% CI,–,,,not reported
+"Injected, shared 0.3% / EEG",Reversed ΔR²,–,,,not reported
+"Injected, shared 0.3% / EEG",Reversed 95% CI,–,,,not reported
+"Injected, shared 0.3% / EEG",p,–,,,not reported
+Caption,acoustic features,38,38,listening/audio.py,match

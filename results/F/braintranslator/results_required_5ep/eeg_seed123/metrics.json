@@ -1,0 +1,46 @@
+{
+ "mode": "eeg",
+ "seed": 123,
+ "epochs": 5,
+ "test_samples": 371,
+ "candidates": 40,
+ "chance_top1": 0.025,
+ "bleu1": 4.183515550896112,
+ "retrieval_top1": 0.016172506738544475,
+ "mean_rank": 21.20619946091644,
+ "teacher_forcing_eval": false,
+ "noise_stats": {},
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 7.090316729886191,
+   "dev_loss": 5.355124235153198,
+   "seconds": 16.555856466293335
+  },
+  {
+   "epoch": 2,
+   "train_loss": 5.641639543431146,
+   "dev_loss": 4.892852584520976,
+   "seconds": 16.245279788970947
+  },
+  {
+   "epoch": 3,
+   "train_loss": 5.421425657612937,
+   "dev_loss": 4.710413495699565,
+   "seconds": 16.216848850250244
+  },
+  {
+   "epoch": 4,
+   "train_loss": 5.227900151695524,
+   "dev_loss": 4.613612651824951,
+   "seconds": 16.269043445587158
+  },
+  {
+   "epoch": 5,
+   "train_loss": 5.1339903729302545,
+   "dev_loss": 4.533101638158162,
+   "seconds": 16.255503177642822
+  }
+ ],
+ "elapsed_seconds": 134.89332365989685
+}

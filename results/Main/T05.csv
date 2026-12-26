@@ -1,0 +1,27 @@
+row,column,value,recomputed,source,check
+Nested,Null,–,,,not reported
+Nested,τ,–,,,not reported
+Nested,False alarms (/150),0,0,D/decision_rules/results.csv,match
+Nested,False alarms (%),0.0,0.0,D/decision_rules/results.csv,match
+Nested,Power (/50),50,50,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,False alarms (/150),7,7,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,False alarms (%),4.7,4.666666666666667,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / calibrated,Power (/50),25,25,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,False alarms (/150),4,4,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,False alarms (%),2.7,2.666666666666667,D/decision_rules/results.csv,match
+Floor-corrected / donor permutation / fixed,Power (/50),37,37,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,False alarms (/150),24,24,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,False alarms (%),16.0,16.0,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / calibrated,Power (/50),38,38,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,False alarms (/150),14,14,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,False alarms (%),9.3,9.333333333333334,D/decision_rules/results.csv,match
+Floor-corrected / subject bootstrap / fixed,Power (/50),40,40,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,False alarms (/150),45,45,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,False alarms (%),30.0,30.0,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / calibrated,Power (/50),42,42,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,False alarms (/150),4,4,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,False alarms (%),2.7,2.666666666666667,D/decision_rules/results.csv,match
+Subtract / subject bootstrap / fixed,Power (/50),21,21,D/decision_rules/results.csv,match
+Caption,null data sets,150,150,D/decision_rules/results.csv,match
+Caption,injected data sets,50,50,D/decision_rules/results.csv,match
+Caption,shared component (%),0.1,0.1,D/decision_rules/results.csv,match

@@ -1,0 +1,300 @@
+{
+ "basic/all/raw": {
+  "mean_difference": 0.003821578617015553,
+  "conditional_permutation_p_two_sided": 0.0014998500149985001,
+  "ci95_conditional": [
+   0.0023465362891430756,
+   0.0052333689472795495
+  ],
+  "cohen_d_descriptive": 1.4189204286837809,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.011998800119988001
+ },
+ "basic/all/residual": {
+  "mean_difference": 0.0035287432325332275,
+  "conditional_permutation_p_two_sided": 0.0008999100089991,
+  "ci95_conditional": [
+   0.002154813530757782,
+   0.004843877733692742
+  ],
+  "cohen_d_descriptive": 1.4359288598920954,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.008999100089991
+ },
+ "basic/all/corrected": {
+  "mean_difference": 0.004833091641698387,
+  "conditional_permutation_p_two_sided": 0.00019998000199980003,
+  "ci95_conditional": [
+   0.0035524167630011957,
+   0.006150862063669129
+  ],
+  "cohen_d_descriptive": 2.0713834822314725,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.0027997200279972004
+ },
+ "basic/matched9/raw": {
+  "mean_difference": 0.0022125330445259286,
+  "conditional_permutation_p_two_sided": 0.030096990300969902,
+  "ci95_conditional": [
+   0.0008888723190884379,
+   0.0035183816885144825
+  ],
+  "cohen_d_descriptive": 0.8690749145244222,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.09519048095190481
+ },
+ "basic/matched9/residual": {
+  "mean_difference": 0.002105263467228355,
+  "conditional_permutation_p_two_sided": 0.023797620237976203,
+  "ci95_conditional": [
+   0.0008682001758504305,
+   0.0033299724946440072
+  ],
+  "cohen_d_descriptive": 0.8947821559196112,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.09519048095190481
+ },
+ "basic/matched9/corrected": {
+  "mean_difference": 0.003948929535964278,
+  "conditional_permutation_p_two_sided": 0.00019998000199980003,
+  "ci95_conditional": [
+   0.00276509706580319,
+   0.005181515099205971
+  ],
+  "cohen_d_descriptive": 1.7394505830773042,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.0027997200279972004
+ },
+ "basic/same4/raw": {
+  "mean_difference": 0.0003842763043178274,
+  "paired_differences": [
+   0.0011174377984029956,
+   0.00026115511339300576,
+   -0.0002686863844738255,
+   0.0004271986899491338
+  ],
+  "exact_p_two_sided": 0.375
+ },
+ "basic/same4/residual": {
+  "mean_difference": 0.00016239516400025524,
+  "paired_differences": [
+   0.0009290257992738808,
+   -1.6400093119061255e-05,
+   -0.0003956549088507656,
+   0.000132609858696967
+  ],
+  "exact_p_two_sided": 0.75
+ },
+ "basic/same4/corrected": {
+  "mean_difference": 0.00010178733529838714,
+  "paired_differences": [
+   0.0007526722450800022,
+   -0.00022616135095623934,
+   -0.0003497088178097453,
+   0.00023034726487953096
+  ],
+  "exact_p_two_sided": 0.75
+ },
+ "extended/all/raw": {
+  "mean_difference": 0.003821578617015553,
+  "conditional_permutation_p_two_sided": 0.0014998500149985001,
+  "ci95_conditional": [
+   0.0023465362891430756,
+   0.0052333689472795495
+  ],
+  "cohen_d_descriptive": 1.4189204286837809,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.011998800119988001
+ },
+ "extended/all/residual": {
+  "mean_difference": 0.0027562557327604625,
+  "conditional_permutation_p_two_sided": 0.0065993400659934,
+  "ci95_conditional": [
+   0.0013764513562389419,
+   0.004073557144546715
+  ],
+  "cohen_d_descriptive": 1.1239798760256063,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.0395960403959604
+ },
+ "extended/all/corrected": {
+  "mean_difference": 0.003745448782112826,
+  "conditional_permutation_p_two_sided": 0.00029997000299970003,
+  "ci95_conditional": [
+   0.002420184261501188,
+   0.00505037945830945
+  ],
+  "cohen_d_descriptive": 1.5535647995830064,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.0035996400359964006
+ },
+ "extended/matched9/raw": {
+  "mean_difference": 0.0022125330445259286,
+  "conditional_permutation_p_two_sided": 0.030096990300969902,
+  "ci95_conditional": [
+   0.0008888723190884379,
+   0.0035183816885144825
+  ],
+  "cohen_d_descriptive": 0.8690749145244222,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.09519048095190481
+ },
+ "extended/matched9/residual": {
+  "mean_difference": 0.0016362876966533918,
+  "conditional_permutation_p_two_sided": 0.0570942905709429,
+  "ci95_conditional": [
+   0.00048232493657657233,
+   0.002791552927782219
+  ],
+  "cohen_d_descriptive": 0.7367244963249442,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.09519048095190481
+ },
+ "extended/matched9/corrected": {
+  "mean_difference": 0.0032830514638731304,
+  "conditional_permutation_p_two_sided": 0.00029997000299970003,
+  "ci95_conditional": [
+   0.0021676271844730897,
+   0.004467816563230054
+  ],
+  "cohen_d_descriptive": 1.5076138317281946,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.0035996400359964006
+ },
+ "extended/same4/raw": {
+  "mean_difference": 0.0003842763043178274,
+  "paired_differences": [
+   0.0011174377984029956,
+   0.00026115511339300576,
+   -0.0002686863844738255,
+   0.0004271986899491338
+  ],
+  "exact_p_two_sided": 0.375
+ },
+ "extended/same4/residual": {
+  "mean_difference": 6.20613650349301e-05,
+  "paired_differences": [
+   0.0009341647182112959,
+   -0.0001333457046360679,
+   -0.000458782980620889,
+   -9.379057281461858e-05
+  ],
+  "exact_p_two_sided": 1.0
+ },
+ "extended/same4/corrected": {
+  "mean_difference": -5.888072825698729e-05,
+  "paired_differences": [
+   0.0006984557964440953,
+   -0.0004249208000129184,
+   -0.000428795100771851,
+   -8.02628086872751e-05
+  ],
+  "exact_p_two_sided": 0.875
+ },
+ "P2/ZA": {
+  "mean_difference": 0.0008165303792027126,
+  "conditional_permutation_p_two_sided": 0.0012998700129987,
+  "ci95_conditional": [
+   0.0005333531222121844,
+   0.0011213216369996826
+  ],
+  "cohen_d_descriptive": 1.3811760438958118,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.011698830116988301
+ },
+ "P2/ZB": {
+  "mean_difference": 8.340379617477281e-05,
+  "conditional_permutation_p_two_sided": 0.013998600139986002,
+  "ci95_conditional": [
+   4.0619515841682735e-05,
+   0.00012767982046823985
+  ],
+  "cohen_d_descriptive": 1.1451714217637614,
+  "paired_subject_mapping": {
+   "sub-05": "sub-04",
+   "sub-06": "sub-06",
+   "sub-07": "sub-08",
+   "sub-10": "sub-10"
+  },
+  "limitations": "fixed scores and overlapping templates; exchangeability conditional on group composition, not definitive population-level randomization",
+  "holm_p_conditional": 0.06999300069993
+ }
+}

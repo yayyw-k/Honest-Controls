@@ -1,0 +1,74 @@
+{
+ "task": "SR",
+ "rows": [
+  {
+   "condition": "raw",
+   "bits": 0.0012475723302688244,
+   "ci95_conditional": [
+    -0.0010955260455834748,
+    0.0038342975862844476
+   ],
+   "tau_by_eval_fold": [
+    3.1622776601683795,
+    3.1622776601683795
+   ],
+   "n_subjects": 10,
+   "queries": 3200
+  },
+  {
+   "condition": "eye_tracking",
+   "bits": 0.7043882402079389,
+   "ci95_conditional": [
+    0.6003954912735837,
+    0.8091885433215893
+   ],
+   "tau_by_eval_fold": [
+    0.31622776601683794,
+    0.5623413251903491
+   ],
+   "n_subjects": 10,
+   "queries": 3200
+  },
+  {
+   "condition": "resid",
+   "bits": -0.0021818129536927246,
+   "ci95_conditional": [
+    -0.004752271256413073,
+    0.0005367946898709775
+   ],
+   "tau_by_eval_fold": [
+    3.1622776601683795,
+    3.1622776601683795
+   ],
+   "n_subjects": 10,
+   "queries": 3200
+  }
+ ],
+ "primary_corrected_condition": "resid",
+ "method": {
+  "subjects": "first 10 sorted subject IDs, fixed before signal scoring",
+  "candidates": 64,
+  "templates": 9,
+  "window_ms": [
+   0,
+   600
+  ],
+  "baseline_ms": [
+   -100,
+   0
+  ],
+  "bins_ms": 50,
+  "frequency_hz": [
+   0.5,
+   15
+  ],
+  "candidate_sampling": "same seeded random disjoint 64-word blocks from shared unique stimulus occurrence keys in each task; identical across variants",
+  "residual": "deconvolution + shared 85-channel mask selected using only nine template subjects eye_r; not complete eye artifact removal",
+  "normalization": "within subject across eligible shared words",
+  "duration": "total valid rawData sentence recording samples /500; coverage-adjusted rate",
+  "limitations": "reading fixation onset vs listening word onset; Butterworth vs FIR; different channel layouts, corpora, referencing and coverage"
+ },
+ "source_path": "reading/results/master4_reading.json",
+ "source_sha256": "30a0bc71309243f7f5ace3c4f4a9be2b25270f6cf9d14b1e74e1950d6916b623",
+ "limitations": "The historical #4 correction is deconvolution plus shared ocular channel mask; not a newly estimated leakage-subtracted score. Confirm the intended draft table uses this exact definition."
+}

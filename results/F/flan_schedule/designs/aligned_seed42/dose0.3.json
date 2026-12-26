@@ -1,0 +1,66 @@
+{
+ "rho": 0.3,
+ "amplitude": 0.0854217293578334,
+ "design_sha256": "52c463814238251117a0cd3aae35fd41cf00040904c46b009950705825d3ef3f",
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.2884780231860845,
+    "covariance": 2.661790468822566e-05,
+    "component_ratio": 0.29999999999837224,
+    "combined_variance_ratio": 0.29998339229441773,
+    "nuisance_cross_norm": 4.818067623445196e-10
+   },
+   "shuffle": {
+    "base_variance": 0.6711517251789365,
+    "component_variance": 0.28784543624680503,
+    "covariance": -5.088167119536557e-07,
+    "component_ratio": 0.3001525424943543,
+    "combined_variance_ratio": 0.30015286099955524,
+    "nuisance_cross_norm": 0.004569108546787309
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.1451809637172023,
+    "covariance": -9.779791236959467e-06,
+    "component_ratio": 0.17941930920571045,
+    "combined_variance_ratio": 0.17942364629899732,
+    "nuisance_cross_norm": 0.061894526146798946
+   },
+   "shuffle": {
+    "base_variance": 0.6396325760237441,
+    "component_variance": 0.14418162793517697,
+    "covariance": -2.949434891307423e-05,
+    "component_ratio": 0.1839487307156957,
+    "combined_variance_ratio": 0.18396257546706757,
+    "nuisance_cross_norm": 0.061924119087023145
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.15416619646668037,
+    "covariance": 9.586765588908337e-05,
+    "component_ratio": 0.19829903025216855,
+    "combined_variance_ratio": 0.19825013721305437,
+    "nuisance_cross_norm": 0.07169489577194332
+   },
+   "shuffle": {
+    "base_variance": 0.6206891314769999,
+    "component_variance": 0.1524779060727181,
+    "covariance": 0.0001145010323873837,
+    "component_ratio": 0.19721211415833687,
+    "combined_variance_ratio": 0.19715371977948362,
+    "nuisance_cross_norm": 0.07200743666536423
+   }
+  }
+ },
+ "scaled_projected_to_key_rms_ratio": {
+  "train": 0.08537990321146126,
+  "val": 0.08539241675229528,
+  "test": 0.08540321491799406
+ }
+}

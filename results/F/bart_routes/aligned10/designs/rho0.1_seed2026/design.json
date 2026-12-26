@@ -1,0 +1,111 @@
+{
+ "seed": 2026,
+ "rho": 0.1,
+ "amplitude": 5.983642061179222,
+ "embedding": "facebook/bart-base pretrained shared input embeddings, mean BPE per lowercased train-vocab word with leading space",
+ "projection": "EA4 right inverse, initial alignment only",
+ "projection_sha256": "7392dec214370eb99d3c6e743efc634a2106a7ff30c165861f84bfac78718d21",
+ "embedding_sha256": "8286cea727b084cb0e97c5ce372fe8f2d1868d6115b05de649fce0e09d3dd683",
+ "unmasked_inverse_error": 4.216933019647186e-15,
+ "alignment": {
+  "train": {
+   "projection_cosine": 0.9996875638404372,
+   "relative_l2_error": 0.024996129987579697,
+   "projected_to_key_rms_ratio": 0.9995092058186211,
+   "scaled_projected_to_key_rms_ratio": 5.980705324472142
+  },
+  "val": {
+   "projection_cosine": 0.9997473806359759,
+   "relative_l2_error": 0.022476570176084457,
+   "projected_to_key_rms_ratio": 0.9996014512866536,
+   "scaled_projected_to_key_rms_ratio": 5.981257288334613
+  },
+  "test": {
+   "projection_cosine": 0.9998259846160313,
+   "relative_l2_error": 0.01865506125999667,
+   "projected_to_key_rms_ratio": 0.999721946014663,
+   "scaled_projected_to_key_rms_ratio": 5.981978285657282
+  }
+ },
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.07479059860249475,
+    "covariance": -1.8865269614802004e-05,
+    "component_ratio": 0.09999999999773208,
+    "combined_variance_ratio": 0.10000504507605318,
+    "nuisance_cross_norm": 6.331846310405346e-10
+   },
+   "shuffle": {
+    "base_variance": 0.66938386379539,
+    "component_variance": 0.07465762388649289,
+    "covariance": -2.1231464758301746e-05,
+    "component_ratio": 0.10034067336633917,
+    "combined_variance_ratio": 0.10034640020037934,
+    "nuisance_cross_norm": 0.004098788017948579
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.036915696831617065,
+    "covariance": -2.843937992760899e-06,
+    "component_ratio": 0.052668535761951525,
+    "combined_variance_ratio": 0.052668963172328234,
+    "nuisance_cross_norm": 0.06110740654232503
+   },
+   "shuffle": {
+    "base_variance": 0.6614853947531573,
+    "component_variance": 0.03611801588896145,
+    "covariance": 3.47087781852274e-05,
+    "component_ratio": 0.05177442560912385,
+    "combined_variance_ratio": 0.05176927411982542,
+    "nuisance_cross_norm": 0.062444407783912616
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.03855539110735072,
+    "covariance": -1.3111143387372117e-05,
+    "component_ratio": 0.0582555372708995,
+    "combined_variance_ratio": 0.058257845490268495,
+    "nuisance_cross_norm": 0.06861574777021016
+   },
+   "shuffle": {
+    "base_variance": 0.6188118303965155,
+    "component_variance": 0.03870950071336093,
+    "covariance": 2.364543375678512e-05,
+    "component_ratio": 0.05887185537847182,
+    "combined_variance_ratio": 0.05886762144604267,
+    "nuisance_cross_norm": 0.06780363166036064
+   }
+  }
+ },
+ "coverage": {
+  "train": {
+   "known_observed_slots": 38471,
+   "eligible_slots": 56454
+  },
+  "val": {
+   "known_observed_slots": 3413,
+   "eligible_slots": 9396
+  },
+  "test": {
+   "known_observed_slots": 3650,
+   "eligible_slots": 9773
+  }
+ },
+ "base_keys_sha256": "3cb83ea0db18b603601da15a71fda92fe60154bd4d0173f4ea83c447687e9899",
+ "base_design_sha256": "c4ce790e1944e938e0e572185c7dd4c29e3496c09d52e955a807f3c8152c9527",
+ "component_sha256": {
+  "train": "148347a15826b422f0bb660d31a5119e3c563b7990f6e2e8654141afca90fe60",
+  "val": "098d7ec494eab1e095f0a600108a4b3bca6a9a6030109baac50ffe7b3e297d74",
+  "test": "9807745043932c32e2f39ba0e05ba6d45af1cca15ecb44238986943581ea0947"
+ },
+ "wrapper_sha256": "389bbfbedcfc54ca8de6ca594bebda9058fd76f19913b0edf818f3a236664a0a",
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "vocab_embeddings_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "alignment_parameters_sha256": "89e6781e12f88dd162286882fae69d6c547d6b3e66e22b75e7aee670fbd7fa30"
+}

@@ -1,0 +1,18 @@
+# Python 3.10. SemKey scripts (generators/semkey) and SpikeGPT scripts (controls/spikegpt).
+# The SemKey repository's own environment.yml covers its training code.
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.2.3
+scikit-learn==1.3.2
+matplotlib==3.10.9
+h5py==3.16.0
+torch==2.7.0
+lightning==2.4.0
+transformers==4.57.6
+sentence-transformers==3.4.1
+tensorboard==2.22.0
+nltk==3.10.4
+rouge-score==0.1.2
+jiwer==4.0.0
+PyYAML==6.0.4
+tqdm==4.70.1

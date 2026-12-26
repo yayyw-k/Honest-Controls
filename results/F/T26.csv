@@ -1,0 +1,20 @@
+row,column,value,recomputed,source,check
+EEG − Shuffle,5 epochs Δ,+1.10,1.101130627792139,F/braintranslator/results_required_5ep/*/metrics.json,match
+EEG − Shuffle,5 epochs Seeds CI,"[−1.66, 3.86]","[-1.6602096964390163, 3.8624709520232945]",F/braintranslator/results_required_5ep/*/metrics.json,match
+EEG − Shuffle,5 epochs Sentences CI,"[0.75, 1.46]","[0.7489159710915868, 1.4629562333201802]",F/braintranslator/results_required_5ep/bootstrap_paired_ci.csv,match
+EEG − Shuffle,30 epochs Δ,+0.93,0.9334365601969459,F/braintranslator/results_extended_30ep/*/metrics.json,match
+EEG − Shuffle,30 epochs Seeds CI,"[−4.39, 6.26]","[-4.389035088040351, 6.255908208434243]",F/braintranslator/results_extended_30ep/*/metrics.json,match
+EEG − Shuffle,30 epochs Sentences CI,"[0.29, 1.61]","[0.28899018339507626, 1.6053730718274366]",F/braintranslator/results_extended_30ep/bootstrap_paired_ci.csv,match
+EEG − Noise,5 epochs Δ,−0.16,-0.16159318138002998,F/braintranslator/results_required_5ep/*/metrics.json,match
+EEG − Noise,5 epochs Seeds CI,"[−2.64, 2.32]","[-2.6386007498033046, 2.3154143870432446]",F/braintranslator/results_required_5ep/*/metrics.json,match
+EEG − Noise,5 epochs Sentences CI,"[−0.37, 0.04]","[-0.3675022174572967, 0.037609637658592085]",F/braintranslator/results_required_5ep/bootstrap_paired_ci.csv,match
+EEG − Noise,30 epochs Δ,−0.70,-0.7004152394853035,F/braintranslator/results_extended_30ep/*/metrics.json,match
+EEG − Noise,30 epochs Seeds CI,"[−3.44, 2.04]","[-3.4416830432413352, 2.040852564270728]",F/braintranslator/results_extended_30ep/*/metrics.json,match
+EEG − Noise,30 epochs Sentences CI,"[−1.44, 0.03]","[-1.4372383747514261, 0.02969548460687216]",F/braintranslator/results_extended_30ep/bootstrap_paired_ci.csv,match
+EEG − Eye tracking,5 epochs Δ,+0.62,0.6248251384153554,F/braintranslator/results_required_5ep/*/metrics.json,match
+EEG − Eye tracking,5 epochs Seeds CI,"[−1.98, 3.23]","[-1.9768507333937382, 3.2265010102244487]",F/braintranslator/results_required_5ep/*/metrics.json,match
+EEG − Eye tracking,5 epochs Sentences CI,–,,,not reported
+EEG − Eye tracking,30 epochs Δ,−0.27,-0.2717492186634569,F/braintranslator/results_extended_30ep/*/metrics.json,match
+EEG − Eye tracking,30 epochs Seeds CI,"[−2.96, 2.42]","[-2.964844988762096, 2.421346551435182]",F/braintranslator/results_extended_30ep/*/metrics.json,match
+EEG − Eye tracking,30 epochs Sentences CI,–,,,not reported
+Caption,seeds,5,5,F/braintranslator/results_extended_30ep/,match

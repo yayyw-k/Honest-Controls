@@ -1,0 +1,66 @@
+{
+ "rho": 0.1,
+ "amplitude": 0.043613411360277236,
+ "design_sha256": "254943b02d5ae3ef0a22e42dea2745a95ec9563c8a37de248ecde86b6863d02a",
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.07479059860559714,
+    "covariance": 3.440302531010163e-05,
+    "component_ratio": 0.10000000000146538,
+    "combined_variance_ratio": 0.09999080102158686,
+    "nuisance_cross_norm": 6.156303733150324e-10
+   },
+   "shuffle": {
+    "base_variance": 0.6714429483938155,
+    "component_variance": 0.07493400847866276,
+    "covariance": 5.352519689072751e-05,
+    "component_ratio": 0.10039700152675743,
+    "combined_variance_ratio": 0.10038260397979956,
+    "nuisance_cross_norm": 0.004561266645162872
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.037560636444598706,
+    "covariance": -9.274794884350531e-07,
+    "component_ratio": 0.05353942265773899,
+    "combined_variance_ratio": 0.05353956422077971,
+    "nuisance_cross_norm": 0.06417604128115621
+   },
+   "shuffle": {
+    "base_variance": 0.6646953380110057,
+    "component_variance": 0.037296747642552856,
+    "covariance": -9.180530199741311e-07,
+    "component_ratio": 0.05312986913211333,
+    "combined_variance_ratio": 0.05313000809711132,
+    "nuisance_cross_norm": 0.06450575555096769
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.039659377656887894,
+    "covariance": -1.5045791446918655e-05,
+    "component_ratio": 0.0598238227587777,
+    "combined_variance_ratio": 0.059826538367371423,
+    "nuisance_cross_norm": 0.07011483907332451
+   },
+   "shuffle": {
+    "base_variance": 0.6093525289698676,
+    "component_variance": 0.03944047801644172,
+    "covariance": 1.1657341691575269e-05,
+    "component_ratio": 0.06079054119224498,
+    "combined_variance_ratio": 0.06078835673391178,
+    "nuisance_cross_norm": 0.071573050745543
+   }
+  }
+ },
+ "scaled_projected_to_key_rms_ratio": {
+  "train": 0.043591831705424876,
+  "val": 0.04359816203736895,
+  "test": 0.043604196181357364
+ }
+}

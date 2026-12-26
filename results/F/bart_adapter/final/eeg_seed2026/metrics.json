@@ -1,0 +1,19 @@
+{
+ "mode": "eeg",
+ "seed": 2026,
+ "epochs": 1,
+ "teacher_forcing_eval": false,
+ "bleu1": 14.384060905483114,
+ "token_f1": 0.15225699004713247,
+ "retrieval_top1": 0.019933554817275746,
+ "retrieval_mean_rank": 25.535714285714285,
+ "retrieval_candidates": 51,
+ "test_samples": 602,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 3.6192553268736276,
+   "val_loss": 3.955779062377082
+  }
+ ]
+}

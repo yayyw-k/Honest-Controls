@@ -1,0 +1,81 @@
+{
+ "route": "aligned",
+ "seed": 123,
+ "initialization": {
+  "seed": 123,
+  "projection_sha256": "04b3e8d38f8f8b1a3790fb4146e425fe9d395018347b2a4493461e2a568c9501",
+  "bias_sha256": "23e53b3fcfa565d40ec6615fe4062adf2910e215ec51a5bca5bc68928417f7ce",
+  "embedding_sha256": "19a39bc1061cffa75926bd563bbd7bbff6067958ee1a60420b12f1f63c320253",
+  "base_keys_sha256": "b29107c36a97b14a878776d07f6366746b786b0f10fa67f6be6530e8e22e8b77",
+  "base_design_sha256": "594276c11084d114c1fc875b626eefce177d7cab06ccc0b88cd123acd2605e4a",
+  "model_snapshot": ".cache/huggingface/hub/models--google--flan-t5-base/snapshots/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2"
+ },
+ "projection_sha256": "2d0e8326279bf0506b944aec6b5dcbd8cf03a257701474fd2e46ce70d7f1b8c7",
+ "source_sha256": "8bf453c1d1b3c4bc7f178c6d4aedd9c288b2595fc5d2b14cb8b16f23f45ed6a5",
+ "component_sha256": {
+  "train": "939178bced511c5dd3975471b867b4e8f042eb2ddb56298e7e444a9bbe5bbf75",
+  "val": "545c0d8c0da121da9ef0bfb9e4520b73af7f5c35142023a8f3900756374059d1",
+  "test": "4b01ae4c89f830adfea534dc468ce2ce2515a4bd797d7efc36b561ce356df77d"
+ },
+ "alignment": {
+  "train": {
+   "projection_cosine": 0.9996838323313431,
+   "relative_l2_error": 0.025144925396278685,
+   "projected_to_key_rms_ratio": 0.9995052325964427
+  },
+  "val": {
+   "projection_cosine": 0.999787362457257,
+   "relative_l2_error": 0.020621534861857086,
+   "projected_to_key_rms_ratio": 0.9996538360655395
+  },
+  "test": {
+   "projection_cosine": 0.9998710135220025,
+   "relative_l2_error": 0.01606123432804755,
+   "projected_to_key_rms_ratio": 0.9997877689615293
+  }
+ },
+ "unmasked_inverse_error": 4.377715715147368e-15,
+ "embedding": "Frozen initial Flan-T5-base shared input embedding, mean native subword embeddings; original vocab and slot mask",
+ "coverage": {
+  "train": {
+   "known_observed_slots": 38471,
+   "eligible_slots": 56454
+  },
+  "val": {
+   "known_observed_slots": 3413,
+   "eligible_slots": 9396
+  },
+  "test": {
+   "known_observed_slots": 3650,
+   "eligible_slots": 9773
+  }
+ },
+ "alignment_parameters_sha256": "4584452e7ac9947a1f607e29f353e46dd33796a67d5b3c24be9be979fd9840c7",
+ "vocab_embeddings_sha256": "8827f435a41566cfcdbf0b607cac289096733c24a6e82fb706736f4dc027e0b1",
+ "component_only_ridge": {
+  "scope": "unscaled projected code alone; no natural EEG; local within-sentence recovery, not sentence generation",
+  "alphas": [
+   [
+    0.01,
+    0.03473730385303497
+   ],
+   [
+    0.1,
+    0.4700338840484619
+   ],
+   [
+    1.0,
+    5.753655433654785
+   ],
+   [
+    10.0,
+    23.369869232177734
+   ]
+  ],
+  "best_alpha": 0.01,
+  "test_mse": 0.01661561660258607,
+  "top1": 1.0,
+  "chance": 0.15337931034482757,
+  "n_slots": 3625
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "seed": 42,
+ "rho": 0.1,
+ "amplitude": 5.99791629964625,
+ "embedding": "facebook/bart-base pretrained shared input embeddings, mean BPE per lowercased train-vocab word with leading space",
+ "projection": "EA4 right inverse, initial alignment only",
+ "projection_sha256": "35b4607f9cc25bd5c171c7874728663860ba0af2a9671b62bfd443c8ad63025f",
+ "embedding_sha256": "8286cea727b084cb0e97c5ce372fe8f2d1868d6115b05de649fce0e09d3dd683",
+ "unmasked_inverse_error": 4.202707330232635e-15,
+ "alignment": {
+  "train": {
+   "projection_cosine": 0.9996908980101774,
+   "relative_l2_error": 0.02486241600637328,
+   "projected_to_key_rms_ratio": 0.9995139967128248,
+   "scaled_projected_to_key_rms_ratio": 5.99500129260842
+  },
+  "val": {
+   "projection_cosine": 0.9997466523693868,
+   "relative_l2_error": 0.02250892468732266,
+   "projected_to_key_rms_ratio": 0.9996030753005428,
+   "scaled_projected_to_key_rms_ratio": 5.995535578521643
+  },
+  "test": {
+   "projection_cosine": 0.9998352865542375,
+   "relative_l2_error": 0.01814970794079868,
+   "projected_to_key_rms_ratio": 0.9997251170014604,
+   "scaled_projected_to_key_rms_ratio": 5.996267574428813
+  }
+ },
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.07479059860329368,
+    "covariance": -2.2747707244413757e-05,
+    "component_ratio": 0.09999999999869347,
+    "combined_variance_ratio": 0.10000608340797346,
+    "nuisance_cross_norm": 6.065083363154191e-10
+   },
+   "shuffle": {
+    "base_variance": 0.6711517251789365,
+    "component_variance": 0.07461738831681419,
+    "covariance": -4.8063166712703386e-05,
+    "component_ratio": 0.10005427546744244,
+    "combined_variance_ratio": 0.10006717368262498,
+    "nuisance_cross_norm": 0.004672024381986749
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.03683929373122392,
+    "covariance": -3.0669774744671826e-05,
+    "component_ratio": 0.05256525951157785,
+    "combined_variance_ratio": 0.05256986064603966,
+    "nuisance_cross_norm": 0.060173937721951114
+   },
+   "shuffle": {
+    "base_variance": 0.6396325760237441,
+    "component_variance": 0.0365957027395677,
+    "covariance": -4.941562164131043e-05,
+    "component_ratio": 0.05411738001624839,
+    "combined_variance_ratio": 0.05412529046589649,
+    "nuisance_cross_norm": 0.06046014007608285
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.03861874530266132,
+    "covariance": -7.639218207077606e-06,
+    "component_ratio": 0.05834567756742022,
+    "combined_variance_ratio": 0.05834702438306183,
+    "nuisance_cross_norm": 0.06831015812196992
+   },
+   "shuffle": {
+    "base_variance": 0.6206891314769999,
+    "component_variance": 0.038170180897689275,
+    "covariance": -1.8726859773201398e-05,
+    "component_ratio": 0.05793373514007818,
+    "combined_variance_ratio": 0.05793702864626609,
+    "nuisance_cross_norm": 0.0688190131412796
+   }
+  }
+ },
+ "coverage": {
+  "train": {
+   "known_observed_slots": 38471,
+   "eligible_slots": 56454
+  },
+  "val": {
+   "known_observed_slots": 3413,
+   "eligible_slots": 9396
+  },
+  "test": {
+   "known_observed_slots": 3650,
+   "eligible_slots": 9773
+  }
+ },
+ "base_keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+ "base_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+ "component_sha256": {
+  "train": "3c15b3c40c77f09aeeb9f8e7f62b709b83d021c9cadce6e5468991746f191c82",
+  "val": "b3f88b7bf7e21ee3c1d5299b36ea9c4fbe1a0e18a4ca9149d2ef3a1feffc8766",
+  "test": "1d86319371139c36d34c6ba2964dc9e590a83f282b93e02bd5376917ac099b6e"
+ },
+ "wrapper_sha256": "389bbfbedcfc54ca8de6ca594bebda9058fd76f19913b0edf818f3a236664a0a",
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "vocab_embeddings_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "alignment_parameters_sha256": "1aff2ebf8aeb4dda86eeac059235eabf787f98a3ab9dffa4e1aba13ccf4420f7"
+}

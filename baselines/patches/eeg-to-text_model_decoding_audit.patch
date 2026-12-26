@@ -1,0 +1,6 @@
+diff --git a/model_decoding_audit.py b/model_decoding_audit.py
+--- a/model_decoding_audit.py
++++ b/model_decoding_audit.py
+@@ -4 +4 @@ import torch.utils.data
+-from transformers import BartTokenizer, BartForConditionalGeneration, BartConfig, Text2TextGenerationPipeline
++from transformers import BartTokenizer, BartForConditionalGeneration, BartConfig

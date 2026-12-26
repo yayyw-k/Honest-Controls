@@ -1,0 +1,13 @@
+diff --git a/train/train_parallel.py b/train/train_parallel.py
+index cf3dde9..f71e9fd 100644
+--- a/train/train_parallel.py
++++ b/train/train_parallel.py
+@@ -894,7 +894,7 @@ def main():
+         print("\nStarting training...")
+         print("=" * 80)
+     
+-    trainer.fit(model, datamodule)
++    trainer.fit(model, datamodule, ckpt_path=os.environ.get("SEMKEY_RESUME_CKPT"))
+     
+     if is_main_process():
+         print("\n" + "=" * 80)

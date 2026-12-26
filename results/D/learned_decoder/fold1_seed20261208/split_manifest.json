@@ -1,0 +1,364 @@
+{
+ "seed": 20261205,
+ "train": {
+  "subjects": [
+   "sub-05",
+   "sub-06",
+   "sub-07",
+   "sub-08",
+   "sub-10",
+   "sub-11",
+   "sub-12",
+   "sub-14",
+   "sub-15",
+   "sub-16",
+   "sub-17",
+   "sub-18",
+   "sub-19"
+  ],
+  "runs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   16,
+   18
+  ]
+ },
+ "val": {
+  "subjects": [
+   "sub-02",
+   "sub-09",
+   "sub-13"
+  ],
+  "runs": [
+   7,
+   19,
+   20
+  ]
+ },
+ "test": {
+  "subjects": [
+   "sub-01",
+   "sub-03",
+   "sub-04"
+  ],
+  "runs": [
+   8,
+   13,
+   17
+  ]
+ },
+ "alignment": [
+  {
+   "run": 1,
+   "audio_seconds": 177.5629931972789,
+   "stim_seconds": 177.57,
+   "min_eeg_seconds": 177.5,
+   "max_eeg_seconds": 363.94,
+   "common_samples": 17750,
+   "segments_3s": 59,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 2,
+   "audio_seconds": 180.69768707482993,
+   "stim_seconds": 180.7,
+   "min_eeg_seconds": 180.64,
+   "max_eeg_seconds": 184.8,
+   "common_samples": 18064,
+   "segments_3s": 60,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 3,
+   "audio_seconds": 180.07074829931972,
+   "stim_seconds": 180.08,
+   "min_eeg_seconds": 180.0,
+   "max_eeg_seconds": 184.45,
+   "common_samples": 18000,
+   "segments_3s": 60,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 4,
+   "audio_seconds": 181.34784580498865,
+   "stim_seconds": 181.35,
+   "min_eeg_seconds": 181.28,
+   "max_eeg_seconds": 367.54,
+   "common_samples": 18128,
+   "segments_3s": 60,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 5,
+   "audio_seconds": 180.3261678004535,
+   "stim_seconds": 180.33,
+   "min_eeg_seconds": 180.27,
+   "max_eeg_seconds": 184.79,
+   "common_samples": 18027,
+   "segments_3s": 60,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 6,
+   "audio_seconds": 202.1297052154195,
+   "stim_seconds": 202.13,
+   "min_eeg_seconds": 202.07,
+   "max_eeg_seconds": 206.62,
+   "common_samples": 20207,
+   "segments_3s": 67,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 7,
+   "audio_seconds": 165.7208163265306,
+   "stim_seconds": 165.73,
+   "min_eeg_seconds": 165.67,
+   "max_eeg_seconds": 170.25,
+   "common_samples": 16567,
+   "segments_3s": 55,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 8,
+   "audio_seconds": 171.08462585034013,
+   "stim_seconds": 171.09,
+   "min_eeg_seconds": 171.03,
+   "max_eeg_seconds": 355.04,
+   "common_samples": 17103,
+   "segments_3s": 57,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 9,
+   "audio_seconds": 175.93759637188208,
+   "stim_seconds": 175.94,
+   "min_eeg_seconds": 175.87,
+   "max_eeg_seconds": 180.45,
+   "common_samples": 17587,
+   "segments_3s": 58,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 10,
+   "audio_seconds": 192.9578231292517,
+   "stim_seconds": 192.96,
+   "min_eeg_seconds": 192.9,
+   "max_eeg_seconds": 197.53,
+   "common_samples": 19290,
+   "segments_3s": 64,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 11,
+   "audio_seconds": 175.56607709750566,
+   "stim_seconds": 175.57,
+   "min_eeg_seconds": 175.51,
+   "max_eeg_seconds": 180.28,
+   "common_samples": 17551,
+   "segments_3s": 58,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 12,
+   "audio_seconds": 179.76888888888888,
+   "stim_seconds": 179.77,
+   "min_eeg_seconds": 179.71,
+   "max_eeg_seconds": 184.5,
+   "common_samples": 17971,
+   "segments_3s": 59,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 13,
+   "audio_seconds": 183.20544217687075,
+   "stim_seconds": 183.21,
+   "min_eeg_seconds": 183.15,
+   "max_eeg_seconds": 187.77,
+   "common_samples": 18315,
+   "segments_3s": 61,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 14,
+   "audio_seconds": 178.4221315192744,
+   "stim_seconds": 178.43,
+   "min_eeg_seconds": 178.36,
+   "max_eeg_seconds": 182.79,
+   "common_samples": 17836,
+   "segments_3s": 59,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 15,
+   "audio_seconds": 183.3447619047619,
+   "stim_seconds": 183.35,
+   "min_eeg_seconds": 183.28,
+   "max_eeg_seconds": 377.34,
+   "common_samples": 18328,
+   "segments_3s": 61,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 16,
+   "audio_seconds": 186.1079365079365,
+   "stim_seconds": 186.11,
+   "min_eeg_seconds": 186.06,
+   "max_eeg_seconds": 190.42,
+   "common_samples": 18606,
+   "segments_3s": 62,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 17,
+   "audio_seconds": 187.47791383219953,
+   "stim_seconds": 187.48,
+   "min_eeg_seconds": 187.42,
+   "max_eeg_seconds": 191.96,
+   "common_samples": 18742,
+   "segments_3s": 62,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 18,
+   "audio_seconds": 181.16208616780045,
+   "stim_seconds": 181.17,
+   "min_eeg_seconds": 181.1,
+   "max_eeg_seconds": 185.64,
+   "common_samples": 18110,
+   "segments_3s": 60,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 19,
+   "audio_seconds": 177.42367346938775,
+   "stim_seconds": 177.43,
+   "min_eeg_seconds": 177.38,
+   "max_eeg_seconds": 374.43,
+   "common_samples": 17738,
+   "segments_3s": 59,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  },
+  {
+   "run": 20,
+   "audio_seconds": 189.05687074829933,
+   "stim_seconds": 189.06,
+   "min_eeg_seconds": 188.99,
+   "max_eeg_seconds": 193.72,
+   "common_samples": 18899,
+   "segments_3s": 62,
+   "offsets": [
+    0
+   ],
+   "alignment_ratios": [
+    99.0
+   ]
+  }
+ ],
+ "sampling_rate": 100,
+ "segment_samples": 300
+}

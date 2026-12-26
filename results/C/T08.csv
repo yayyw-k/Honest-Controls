@@ -1,0 +1,74 @@
+row,column,value,recomputed,source,check
+N→N − E→E / Free / BLEU-1,Run 1 Δ,−0.34,-0.3417396952482292,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / BLEU-1,Run 1 95% CI,"[−1.55, 0.73]","[-1.55302852866693, 0.7282957030259474]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / BLEU-1,Run 2 Δ,+1.48,1.4818740465381381,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / BLEU-1,Run 2 95% CI,"[0.36, 2.57]","[0.3556793350131334, 2.569937467495704]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / ROUGE1-F,Run 1 Δ,+1.00,1.0019520056184668,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / ROUGE1-F,Run 1 95% CI,"[−0.03, 2.00]","[-0.025941040336369924, 1.998928265171258]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / ROUGE1-F,Run 2 Δ,+1.64,1.6382928013821605,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / ROUGE1-F,Run 2 95% CI,"[0.77, 2.58]","[0.7733813475878635, 2.577120032967846]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / WER,Run 1 Δ,−1.87,-1.8734659119370747,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / WER,Run 1 95% CI,"[−3.30, −0.42]","[-3.3005606852837137, -0.4222342140245854]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / WER,Run 2 Δ,+0.45,0.45083404297952256,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / Free / WER,Run 2 95% CI,"[−0.99, 1.97]","[-0.9937375902644842, 1.971806161290583]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / BLEU-1,Run 1 Δ,+0.22,0.22271881135598193,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / BLEU-1,Run 1 95% CI,"[−0.79, 1.15]","[-0.789724198174136, 1.1455708687107533]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / BLEU-1,Run 2 Δ,+0.68,0.6833147481380095,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / BLEU-1,Run 2 95% CI,"[−0.28, 1.67]","[-0.28419395879913145, 1.6661347225922836]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / ROUGE1-F,Run 1 Δ,+0.51,0.5086666992445537,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / ROUGE1-F,Run 1 95% CI,"[−0.58, 1.50]","[-0.5786554016295242, 1.4972429405679124]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / ROUGE1-F,Run 2 Δ,+1.47,1.46646144834817,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / ROUGE1-F,Run 2 95% CI,"[0.36, 2.61]","[0.3565418578826468, 2.608929231595349]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / WER,Run 1 Δ,+0.04,0.040074137153737865,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / WER,Run 1 95% CI,"[−0.84, 0.95]","[-0.8388942146360808, 0.9485762827248284]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / WER,Run 2 Δ,−1.06,-1.061964634573954,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→E / TF / WER,Run 2 95% CI,"[−2.05, −0.09]","[-2.045248797579335, -0.0850614716112681]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / BLEU-1,Run 1 Δ,+6.88,6.880286982309459,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / BLEU-1,Run 1 95% CI,"[5.80, 8.01]","[5.798124302233591, 8.005237794305595]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / BLEU-1,Run 2 Δ,+8.70,8.703900724095826,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / BLEU-1,Run 2 95% CI,"[7.27, 10.20]","[7.2700218938529, 10.196596731425737]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / ROUGE1-F,Run 1 Δ,+8.82,8.81665368993751,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / ROUGE1-F,Run 1 95% CI,"[7.29, 10.49]","[7.286882453943856, 10.491288628996825]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / ROUGE1-F,Run 2 Δ,+9.45,9.452994485701204,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / ROUGE1-F,Run 2 95% CI,"[7.76, 11.28]","[7.763301853930425, 11.282493488931976]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / WER,Run 1 Δ,−2.92,-2.915393477934174,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / WER,Run 1 95% CI,"[−4.42, −1.32]","[-4.423532193124091, -1.3202396234679958]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / WER,Run 2 Δ,−0.59,-0.5910935230175767,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / Free / WER,Run 2 95% CI,"[−2.34, 1.24]","[-2.342640515624955, 1.241349131622604]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / BLEU-1,Run 1 Δ,+3.68,3.6833138995164028,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / BLEU-1,Run 1 95% CI,"[1.91, 5.59]","[1.9069894897585074, 5.590575936725848]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / BLEU-1,Run 2 Δ,+4.14,4.14390983629843,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / BLEU-1,Run 2 95% CI,"[2.41, 6.09]","[2.4148711086694474, 6.085077660667959]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / ROUGE1-F,Run 1 Δ,+3.47,3.4733764540645957,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / ROUGE1-F,Run 1 95% CI,"[1.86, 5.10]","[1.862159588306314, 5.103061206543064]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / ROUGE1-F,Run 2 Δ,+4.43,4.431171203168212,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / ROUGE1-F,Run 2 95% CI,"[2.81, 6.08]","[2.805435255379567, 6.077075204296982]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / WER,Run 1 Δ,−2.13,-2.1289385362921394,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / WER,Run 1 95% CI,"[−3.57, −0.79]","[-3.570362135121566, -0.7860098413771349]",C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / WER,Run 2 Δ,−3.23,-3.230977308019831,C/spikegpt_noise_training/contrasts.csv,match
+N→N − E→N / TF / WER,Run 2 95% CI,"[−4.53, −2.01]","[-4.52630354416408, -2.0078233819296116]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / BLEU-1,Run 1 Δ,+1.95,1.9489731294244113,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / BLEU-1,Run 1 95% CI,"[0.83, 3.14]","[0.8346319051023872, 3.140911956213964]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / BLEU-1,Run 2 Δ,−2.28,-2.2762991563441366,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / BLEU-1,Run 2 95% CI,"[−3.52, −1.12]","[-3.5168538710420423, -1.1184073494521989]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / ROUGE1-F,Run 1 Δ,+0.42,0.4248173564644855,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / ROUGE1-F,Run 1 95% CI,"[−0.74, 1.60]","[-0.7399504904958294, 1.6036129877137648]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / ROUGE1-F,Run 2 Δ,−1.05,-1.047213021309263,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / ROUGE1-F,Run 2 95% CI,"[−1.99, −0.12]","[-1.9886847226017794, -0.12476941774869987]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / WER,Run 1 Δ,+0.84,0.8415568802284241,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / WER,Run 1 95% CI,"[−0.57, 2.23]","[-0.5723536051295702, 2.226027601045676]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / WER,Run 2 Δ,−1.45,-1.4476782046786667,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / Free / WER,Run 2 95% CI,"[−2.98, 0.11]","[-2.9805203481431524, 0.1073902037879401]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / BLEU-1,Run 1 Δ,−0.34,-0.34370085264062666,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / BLEU-1,Run 1 95% CI,"[−1.17, 0.43]","[-1.1729531160706244, 0.42780532817249906]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / BLEU-1,Run 2 Δ,−0.22,-0.22479235482989068,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / BLEU-1,Run 2 95% CI,"[−0.86, 0.43]","[-0.8639601082929514, 0.4286236718743449]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / ROUGE1-F,Run 1 Δ,−0.32,-0.32033049403921865,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / ROUGE1-F,Run 1 95% CI,"[−1.16, 0.52]","[-1.1629801780571127, 0.5244401798331803]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / ROUGE1-F,Run 2 Δ,−0.15,-0.1491525199574113,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / ROUGE1-F,Run 2 95% CI,"[−0.85, 0.55]","[-0.8479011607183387, 0.5527242582808833]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / WER,Run 1 Δ,+0.33,0.33061163151830897,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / WER,Run 1 95% CI,"[−0.35, 1.00]","[-0.34981104728741846, 0.9975792783182168]",C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / WER,Run 2 Δ,−0.02,-0.020037068576868933,C/spikegpt_noise_training/contrasts.csv,match
+N→E − N→N / TF / WER,Run 2 95% CI,"[−0.61, 0.55]","[-0.6124338036080335, 0.5548154275375575]",C/spikegpt_noise_training/contrasts.csv,match
+Caption,noise training runs,2,2,C/spikegpt_noise_training/contrasts.csv,match

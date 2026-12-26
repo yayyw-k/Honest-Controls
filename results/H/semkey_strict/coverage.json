@@ -1,0 +1,10 @@
+{
+ "official_rows": 4512,
+ "eligible": 369,
+ "eligible_fraction": 0.08178191489361702,
+ "eligible_groups": 181,
+ "all_groups": 4306,
+ "checkpoint": "semkey/audit_pipeline/stage2/official_s2_20261210_063246/checkpoints/best_loss.pt",
+ "epoch": 0,
+ "matching": "same task/dataset/subject/exact mask; distinct normalized text; bijection; groups with majority text excluded"
+}

@@ -1,0 +1,9 @@
+{
+ "seed": 20261217,
+ "n": 1421,
+ "eligible": 1061,
+ "eligible_fraction": 0.7466572836030964,
+ "matching": "task / subject / exact EEG length (mask) / distinct normalized text; bijective",
+ "n_donor_maps": 1,
+ "outside_eligible": "unchanged; full shuffled metric is mixed and diagnostic only"
+}

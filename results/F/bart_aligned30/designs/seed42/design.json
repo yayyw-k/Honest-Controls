@@ -1,0 +1,105 @@
+{
+ "seed": 42,
+ "rho": 0.3,
+ "amplitude": 11.779673766487875,
+ "embedding": "facebook/bart-base pretrained shared input embeddings, mean BPE per lowercased train-vocab word with leading space",
+ "projection": "right inverse of initial original EEG projection; not maintained after training updates",
+ "projection_sha256": "35b4607f9cc25bd5c171c7874728663860ba0af2a9671b62bfd443c8ad63025f",
+ "embedding_sha256": "8286cea727b084cb0e97c5ce372fe8f2d1868d6115b05de649fce0e09d3dd683",
+ "unmasked_inverse_error": 4.202707330232635e-15,
+ "alignment": {
+  "train": {
+   "projection_cosine": 0.9996908980101774,
+   "relative_l2_error": 0.02486241600637328
+  },
+  "val": {
+   "projection_cosine": 0.9997466523693868,
+   "relative_l2_error": 0.02250892468732266
+  },
+  "test": {
+   "projection_cosine": 0.9998352865542375,
+   "relative_l2_error": 0.01814970794079868
+  }
+ },
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.28847802318666366,
+    "covariance": -4.4675588963575563e-05,
+    "component_ratio": 0.2999999999987938,
+    "combined_variance_ratio": 0.3000278785637511,
+    "nuisance_cross_norm": 4.701426905913649e-10
+   },
+   "shuffle": {
+    "base_variance": 0.6711517251789365,
+    "component_variance": 0.28780992636514263,
+    "covariance": -9.439417923830189e-05,
+    "component_ratio": 0.3001266274847627,
+    "combined_variance_ratio": 0.30018572429018303,
+    "nuisance_cross_norm": 0.004672024381317784
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.14209441867991482,
+    "covariance": -6.023425606344326e-05,
+    "component_ratio": 0.1762772585684347,
+    "combined_variance_ratio": 0.17630360695413558,
+    "nuisance_cross_norm": 0.0601739376717603
+   },
+   "shuffle": {
+    "base_variance": 0.6396325760237441,
+    "component_variance": 0.141154853422652,
+    "covariance": -9.705037777382326e-05,
+    "component_ratio": 0.18078525357757796,
+    "combined_variance_ratio": 0.18083020727244253,
+    "nuisance_cross_norm": 0.060460140035643414
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.14895801758322955,
+    "covariance": -1.5003069459901318e-05,
+    "component_ratio": 0.19289212311441942,
+    "combined_variance_ratio": 0.19289961846746373,
+    "nuisance_cross_norm": 0.06831015813242416
+   },
+   "shuffle": {
+    "base_variance": 0.6206891314769999,
+    "component_variance": 0.14722784058721636,
+    "covariance": -3.677875699510183e-05,
+    "component_ratio": 0.19172364453862414,
+    "combined_variance_ratio": 0.19174201119307238,
+    "nuisance_cross_norm": 0.06881901312387488
+   }
+  }
+ },
+ "coverage": {
+  "train": {
+   "known_observed_slots": 38471,
+   "eligible_slots": 56454
+  },
+  "val": {
+   "known_observed_slots": 3413,
+   "eligible_slots": 9396
+  },
+  "test": {
+   "known_observed_slots": 3650,
+   "eligible_slots": 9773
+  }
+ },
+ "base_keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+ "base_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+ "component_sha256": {
+  "train": "3c15b3c40c77f09aeeb9f8e7f62b709b83d021c9cadce6e5468991746f191c82",
+  "val": "b3f88b7bf7e21ee3c1d5299b36ea9c4fbe1a0e18a4ca9149d2ef3a1feffc8766",
+  "test": "1d86319371139c36d34c6ba2964dc9e590a83f282b93e02bd5376917ac099b6e"
+ },
+ "wrapper_sha256": "1f37408ebb4c11562c3bcf509f7ce19a46d9f73ec65fed4d60c7b5162e9a5725",
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "vocab_embeddings_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "alignment_parameters_sha256": "1aff2ebf8aeb4dda86eeac059235eabf787f98a3ab9dffa4e1aba13ccf4420f7"
+}

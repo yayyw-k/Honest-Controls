@@ -1,0 +1,39 @@
+row,column,value,recomputed,source,check
+SR / raw,Observed (%),1.69,1.6874999999999998,E/template_floor/SR/results.csv,match
+SR / raw,Floor (%),1.61,1.60625,E/template_floor/SR/results.csv,match
+SR / raw,Obs. − floor (pp),+0.08,0.08125000000000004,E/template_floor/SR/results.csv,match
+SR / raw,Obs. − floor 95% CI,"[−0.60, 0.90]","[-0.6000390624999992, 0.898166144200622]",E/template_injection/contrasts.csv,match
+SR / raw,Obs. − LP null (pp),–,,,not reported
+SR / raw,Obs. − LP null 95% CI,–,,,not reported
+SR / dec.,Observed (%),1.72,1.7187499999999998,E/template_floor/SR/results.csv,match
+SR / dec.,Floor (%),1.55,1.5546874999999996,E/template_floor/SR/results.csv,match
+SR / dec.,Obs. − floor (pp),+0.16,0.16406249999999997,E/template_floor/SR/results.csv,match
+SR / dec.,Obs. − floor 95% CI,"[−0.26, 0.55]","[-0.2594140625, 0.5500390624999993]",E/template_floor/SR/results.csv,match
+SR / dec.,Obs. − LP null (pp),+0.14,0.14218749999999983,E/template_label_null/SR_contrasts.csv,match
+SR / dec.,Obs. − LP null 95% CI,"[−0.60, 1.02]","[-0.6031881173522059, 1.0155616292569634]",E/template_label_null/SR_contrasts.csv,match
+NR / raw,Observed (%),1.48,1.484375,E/template_floor/NR/results.csv,match
+NR / raw,Floor (%),1.53,1.5312500000000002,E/template_floor/NR/results.csv,match
+NR / raw,Obs. − floor (pp),−0.05,-0.04687500000000001,E/template_floor/NR/results.csv,match
+NR / raw,Obs. − floor 95% CI,"[−0.71, 0.63]","[-0.7109375000000001, 0.6328125]",E/template_floor/NR/results.csv,match
+NR / raw,Obs. − LP null (pp),–,,,not reported
+NR / raw,Obs. − LP null 95% CI,–,,,not reported
+NR / dec.,Observed (%),1.56,1.5625,E/template_floor/NR/results.csv,match
+NR / dec.,Floor (%),1.55,1.5546875000000002,E/template_floor/NR/results.csv,match
+NR / dec.,Obs. − floor (pp),+0.01,0.007812500000000076,E/template_floor/NR/results.csv,match
+NR / dec.,Obs. − floor 95% CI,"[−0.66, 0.76]","[-0.65634765625, 0.761914062499997]",E/template_floor/NR/results.csv,match
+NR / dec.,Obs. − LP null (pp),−0.12,-0.11718750000000021,E/template_label_null/NR_contrasts.csv,match
+NR / dec.,Obs. − LP null 95% CI,"[−1.18, 1.23]","[-1.1808042635658944, 1.232577519379845]",E/template_label_null/NR_contrasts.csv,match
+TSR / raw,Observed (%),1.80,1.7968749999999998,E/template_tsr/results.csv,match
+TSR / raw,Floor (%),1.57,1.57421875,E/template_tsr/results.csv,match
+TSR / raw,Obs. − floor (pp),+0.22,0.22265625000000003,E/template_tsr/results.csv,match
+TSR / raw,Obs. − floor 95% CI,"[−0.58, 1.09]","[-0.58203125, 1.09375]",E/template_tsr/results.csv,match
+TSR / raw,Obs. − LP null (pp),–,,,not reported
+TSR / raw,Obs. − LP null 95% CI,–,,,not reported
+TSR / dec.,Observed (%),2.27,2.265625,E/template_tsr/results.csv,match
+TSR / dec.,Floor (%),1.68,1.6796875,E/template_tsr/results.csv,match
+TSR / dec.,Obs. − floor (pp),+0.59,0.5859375,E/template_tsr/results.csv,match
+TSR / dec.,Obs. − floor 95% CI,"[−0.30, 1.54]","[-0.3047851562499999, 1.54296875]",E/template_tsr/results.csv,match
+TSR / dec.,Obs. − LP null (pp),+0.75,0.7460937499999998,E/template_label_null/TSR_contrasts.csv,match
+TSR / dec.,Obs. − LP null 95% CI,"[−0.64, 2.59]","[-0.6395502995066935, 2.590285869123421]",E/template_label_null/TSR_contrasts.csv,match
+Caption,candidate words,64,64,E/template_tsr/design.json,match
+Caption,chance (%),1.56,1.5625,E/template_tsr/summary.json,match

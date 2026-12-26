@@ -1,0 +1,111 @@
+{
+ "seed": 123,
+ "rho": 0.01,
+ "amplitude": 1.803676050760923,
+ "embedding": "facebook/bart-base pretrained shared input embeddings, mean BPE per lowercased train-vocab word with leading space",
+ "projection": "EA4 right inverse, initial alignment only",
+ "projection_sha256": "2d0e8326279bf0506b944aec6b5dcbd8cf03a257701474fd2e46ce70d7f1b8c7",
+ "embedding_sha256": "8286cea727b084cb0e97c5ce372fe8f2d1868d6115b05de649fce0e09d3dd683",
+ "unmasked_inverse_error": 4.377715715147368e-15,
+ "alignment": {
+  "train": {
+   "projection_cosine": 0.9996862303822189,
+   "relative_l2_error": 0.02504939824682656,
+   "projected_to_key_rms_ratio": 0.9995085555694828,
+   "scaled_projected_to_key_rms_ratio": 1.8027896442113194
+  },
+  "val": {
+   "projection_cosine": 0.9997357913307359,
+   "relative_l2_error": 0.022986252807114606,
+   "projected_to_key_rms_ratio": 0.999593363084637,
+   "scaled_projected_to_key_rms_ratio": 1.8029426094953276
+  },
+  "test": {
+   "projection_cosine": 0.999826200953802,
+   "relative_l2_error": 0.018643448250193193,
+   "projected_to_key_rms_ratio": 0.9997248285212438,
+   "scaled_projected_to_key_rms_ratio": 1.803179730554838
+  }
+ },
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.006799145326885566,
+    "covariance": -7.851815958147206e-06,
+    "component_ratio": 0.009999999998856568,
+    "combined_variance_ratio": 0.01000023096898391,
+    "nuisance_cross_norm": 1.569480554235036e-09
+   },
+   "shuffle": {
+    "base_variance": 0.6740454064072129,
+    "component_variance": 0.006791174680584217,
+    "covariance": -1.5962173323214488e-06,
+    "component_ratio": 0.009974749990274779,
+    "combined_variance_ratio": 0.00997479676197865,
+    "nuisance_cross_norm": 0.004567925384550894
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.003369921003764133,
+    "covariance": 7.607067238779875e-06,
+    "component_ratio": 0.005049627604626049,
+    "combined_variance_ratio": 0.005049512488455964,
+    "nuisance_cross_norm": 0.06179677437056861
+   },
+   "shuffle": {
+    "base_variance": 0.6515671559204365,
+    "component_variance": 0.003357875444341499,
+    "covariance": 2.4925404449593407e-05,
+    "component_ratio": 0.005127114224576401,
+    "combined_variance_ratio": 0.005126723994663209,
+    "nuisance_cross_norm": 0.0628706286542853
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.003532011319614113,
+    "covariance": 7.789111655066153e-06,
+    "component_ratio": 0.005634909938623669,
+    "combined_variance_ratio": 0.005634769896398349,
+    "nuisance_cross_norm": 0.06982218927086259
+   },
+   "shuffle": {
+    "base_variance": 0.625147374374963,
+    "component_variance": 0.0035506884173365197,
+    "covariance": 1.701072878207134e-05,
+    "component_ratio": 0.005647684679616304,
+    "combined_variance_ratio": 0.005647379076531181,
+    "nuisance_cross_norm": 0.07026923936850386
+   }
+  }
+ },
+ "coverage": {
+  "train": {
+   "known_observed_slots": 38471,
+   "eligible_slots": 56454
+  },
+  "val": {
+   "known_observed_slots": 3413,
+   "eligible_slots": 9396
+  },
+  "test": {
+   "known_observed_slots": 3650,
+   "eligible_slots": 9773
+  }
+ },
+ "base_keys_sha256": "b29107c36a97b14a878776d07f6366746b786b0f10fa67f6be6530e8e22e8b77",
+ "base_design_sha256": "594276c11084d114c1fc875b626eefce177d7cab06ccc0b88cd123acd2605e4a",
+ "component_sha256": {
+  "train": "89ad08602b7a6a09603631d7706d5b7f66e053b04d16b5f3701c841c70fcfc57",
+  "val": "0e16858b61aa5a4736bcbd18e88fcd48ef10fc8a0c9dc693df123ad2c4b22f8b",
+  "test": "31a9ae5614d4fcfac6b00181d698852a42a52035d08f8f0bd03187414892c559"
+ },
+ "wrapper_sha256": "389bbfbedcfc54ca8de6ca594bebda9058fd76f19913b0edf818f3a236664a0a",
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "vocab_embeddings_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "alignment_parameters_sha256": "c0710c6070f9e4c73bbb836cf9efa61187dbc94c56ccc4e8e51618ea667db8ae"
+}

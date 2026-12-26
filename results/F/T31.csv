@@ -1,0 +1,19 @@
+row,column,value,recomputed,source,check
+BART / Aligned / 1,RMS ratio,1.81,1.8053359797345352,F/bart_routes/aligned01/designs/rho0.01_seed*/design.json,match
+BART / Aligned / 1,Cosine,1.00,0.9998287700766934,F/bart_routes/aligned01/designs/rho0.01_seed*/design.json,match
+BART / Aligned / 3,RMS ratio,3.16,3.1590055950679403,F/bart_routes/aligned03/designs/rho0.03_seed*/design.json,match
+BART / Aligned / 3,Cosine,1.00,0.9998287700766934,F/bart_routes/aligned03/designs/rho0.03_seed*/design.json,match
+BART / Aligned / 10,RMS ratio,5.99,5.987622065308112,F/bart_routes/aligned10/designs/rho0.1_seed*/design.json,match
+BART / Aligned / 10,Cosine,1.00,0.9998287700766934,F/bart_routes/aligned10/designs/rho0.1_seed*/design.json,match
+BART / Aligned / 30,RMS ratio,11.76,11.76269455911485,F/bart_routes/aligned30/designs/seed*/design.json,match
+BART / Aligned / 30,Cosine,1.00,0.9998287700766934,F/bart_routes/aligned30/designs/seed*/design.json,match
+BART / Random / 30,RMS ratio,7.78,7.7779230963070605,F/bart_routes/unaligned30/designs/rho0.3_seed*/design.json,match
+BART / Random / 30,Cosine,0.00,-0.0007993336989638127,F/bart_routes/unaligned30/designs/rho0.3_seed*/design.json,match
+"Flan-T5, scale 1 / Aligned / 10",RMS ratio,0.04,0.043552316934620916,F/flan_*/designs/aligned_seed*/dose0.1.json,match
+"Flan-T5, scale 1 / Aligned / 10",Cosine,1.00,0.999872669436763,F/flan_*/designs/aligned_seed*/dose0.1.json,match
+"Flan-T5, scale 1 / Aligned / 30",RMS ratio,0.09,0.08553505244726034,F/flan_*/designs/aligned_seed*/dose0.3.json,match
+"Flan-T5, scale 1 / Aligned / 30",Cosine,1.00,0.999872669436763,F/flan_*/designs/aligned_seed*/dose0.3.json,match
+"Flan-T5, scale 12 / Aligned / 10",RMS ratio,0.52,0.521310150450977,F/flan_*/designs/aligned_seed*/dose0.1.json,match
+"Flan-T5, scale 12 / Aligned / 10",Cosine,1.00,0.999872669436763,F/flan_*/designs/aligned_seed*/dose0.1.json,match
+"Flan-T5, scale 12 / Aligned / 30",RMS ratio,1.02,1.0238328107101797,F/flan_*/designs/aligned_seed*/dose0.3.json,match
+"Flan-T5, scale 12 / Aligned / 30",Cosine,1.00,0.999872669436763,F/flan_*/designs/aligned_seed*/dose0.3.json,match

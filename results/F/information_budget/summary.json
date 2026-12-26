@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "source": "probe",
+   "audit": "model_audit",
+   "input": "EEG",
+   "n": 580,
+   "K": 51,
+   "top1": 0.03793103448275862,
+   "ci95_conditional": [
+    0.01425898310236415,
+    0.06689536878216124
+   ]
+  },
+  {
+   "source": "probe",
+   "audit": "model_audit",
+   "input": "ET",
+   "n": 602,
+   "K": 51,
+   "top1": 0.17275747508305647,
+   "ci95_conditional": [
+    0.11861401347110642,
+    0.23268566388658554
+   ]
+  },
+  {
+   "source": "probe",
+   "audit": "public_audit",
+   "input": "EEG",
+   "n": 371,
+   "K": 40,
+   "top1": 0.029649595687331536,
+   "ci95_conditional": [
+    0.0027100271002710027,
+    0.07267460074605117
+   ]
+  },
+  {
+   "source": "probe",
+   "audit": "public_audit",
+   "input": "ET",
+   "n": 371,
+   "K": 40,
+   "top1": 0.1752021563342318,
+   "ci95_conditional": [
+    0.1111111111111111,
+    0.2493534482758618
+   ]
+  },
+  {
+   "source": "probe_extended",
+   "audit": "model_audit",
+   "input": "EEG",
+   "n": 580,
+   "K": 51,
+   "top1": 0.03793103448275862,
+   "ci95_conditional": [
+    0.01425898310236415,
+    0.06689536878216124
+   ]
+  },
+  {
+   "source": "probe_extended",
+   "audit": "model_audit",
+   "input": "ET",
+   "n": 602,
+   "K": 51,
+   "top1": 0.17275747508305647,
+   "ci95_conditional": [
+    0.11861401347110642,
+    0.23268566388658554
+   ]
+  },
+  {
+   "source": "probe_extended",
+   "audit": "public_audit",
+   "input": "EEG",
+   "n": 371,
+   "K": 40,
+   "top1": 0.029649595687331536,
+   "ci95_conditional": [
+    0.0027100271002710027,
+    0.07267460074605117
+   ]
+  },
+  {
+   "source": "probe_extended",
+   "audit": "public_audit",
+   "input": "ET",
+   "n": 371,
+   "K": 40,
+   "top1": 0.1752021563342318,
+   "ci95_conditional": [
+    0.1111111111111111,
+    0.2493534482758618
+   ]
+  }
+ ],
+ "note": "Conditional CI for original transductive probe; bits retain original evaluation-tuned tau and are not MI."
+}

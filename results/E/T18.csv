@@ -1,0 +1,30 @@
+row,column,value,recomputed,source,check
+EEG,Ridge / raw,15.16,15.162065821105863,E/word_zuco2/results.csv,match
+Shuffle,Ridge / raw,15.28,15.2822680925143,E/word_zuco2/results.csv,match
+Length + position,Ridge / raw,23.86,23.862223327530465,E/word_zuco2/results.csv,match
+Δ (EEG − Shuffle),Ridge / raw,−0.12,-0.1202022714084372,E/word_zuco2/contrasts.csv,match
+95% CI,Ridge / raw,"[−0.66, 0.41]","[-0.6553605810565558, 0.40607740859096714]",E/word_zuco2/contrasts.csv,match
+Gate (linear 0.3%),Ridge / raw,92.3,92.31534444168116,E/word_zuco2/sensitivity.csv,match
+"Sign-flip gap, 3% (pp)",Ridge / raw,−0.3,-0.3398822846721411,E/word_zuco2/sensitivity.csv,match
+EEG,Ridge / res.,15.49,15.493658293956727,E/word_zuco2/results.csv,match
+Shuffle,Ridge / res.,14.28,14.275055956229792,E/word_zuco2/results.csv,match
+Length + position,Ridge / res.,17.26,17.25938821188759,E/word_zuco2/results.csv,match
+Δ (EEG − Shuffle),Ridge / res.,+1.22,1.2186023377269346,E/word_zuco2/contrasts.csv,match
+95% CI,Ridge / res.,"[−1.08, 3.70]","[-1.076269428799828, 3.699037699321914]",E/word_zuco2/contrasts.csv,match
+Gate (linear 0.3%),Ridge / res.,97.9,97.91096742103954,E/word_zuco2/sensitivity.csv,match
+"Sign-flip gap, 3% (pp)",Ridge / res.,+1.6,1.641382740611788,E/word_zuco2/sensitivity.csv,match
+EEG,MLP / raw,15.82,15.816960954986323,E/word_zuco2/results.csv,match
+Shuffle,MLP / raw,15.03,15.034955373179695,E/word_zuco2/results.csv,match
+Length + position,MLP / raw,33.74,33.74229738318273,E/word_zuco2/results.csv,match
+Δ (EEG − Shuffle),MLP / raw,+0.78,0.7820055818066255,E/word_zuco2/contrasts.csv,match
+95% CI,MLP / raw,"[−0.33, 2.02]","[-0.3287717836285935, 2.0191671583516433]",E/word_zuco2/contrasts.csv,match
+Gate (linear 0.3%),MLP / raw,93.3,93.31564840144796,E/word_zuco2/sensitivity.csv,match
+"Sign-flip gap, 3% (pp)",MLP / raw,+77.9,77.85514935477632,E/word_zuco2/sensitivity.csv,match
+EEG,MLP / res.,14.91,14.913371466467709,E/word_zuco2/results.csv,match
+Shuffle,MLP / res.,14.64,14.639807676365745,E/word_zuco2/results.csv,match
+Length + position,MLP / res.,17.15,17.151620658211062,E/word_zuco2/results.csv,match
+Δ (EEG − Shuffle),MLP / res.,+0.27,0.2735637901019652,E/word_zuco2/contrasts.csv,match
+95% CI,MLP / res.,"[−1.60, 2.20]","[-1.599357968590907, 2.199571638119541]",E/word_zuco2/contrasts.csv,match
+Gate (linear 0.3%),MLP / res.,98.1,98.1265025283926,E/word_zuco2/sensitivity.csv,match
+"Sign-flip gap, 3% (pp)",MLP / res.,+78.1,78.10660698002155,E/word_zuco2/sensitivity.csv,match
+Caption,chance (%),15.27,15.269833374782394,E/word_zuco2/results.csv,match

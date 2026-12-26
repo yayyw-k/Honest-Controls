@@ -1,0 +1,734 @@
+{
+ "results": [
+  {
+   "input": "eeg",
+   "nuisance_removed": false,
+   "target": "PCA4",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.12538724223247444,
+   "r2_lo": -0.1880868524173142,
+   "r2_hi": -0.08073450604562595,
+   "within_sentence_top1": 0.15462068965517242,
+   "within_sentence_top1_lo": 0.13596041656086538,
+   "within_sentence_top1_hi": 0.17793929226977728,
+   "vocab_mean_rank": 478.16301369863015,
+   "vocab_mean_rank_lo": 426.24022308050627,
+   "vocab_mean_rank_hi": 536.704372358478,
+   "vocab_top1": 0.0008219178082191781,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0030730109072960522
+  },
+  {
+   "input": "eeg",
+   "nuisance_removed": false,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.04013582587785014,
+   "r2_lo": -0.05997804911792965,
+   "r2_hi": -0.027343092878069575,
+   "within_sentence_top1": 0.15324137931034482,
+   "within_sentence_top1_lo": 0.13548434038364662,
+   "within_sentence_top1_hi": 0.17610572309830128,
+   "vocab_mean_rank": 631.8391780821918,
+   "vocab_mean_rank_lo": 583.397312761563,
+   "vocab_mean_rank_hi": 687.1194912961827,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "eeg",
+   "nuisance_removed": true,
+   "target": "PCA4",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.028625221074328078,
+   "r2_lo": -0.055131289832629424,
+   "r2_hi": -0.015365150663531802,
+   "within_sentence_top1": 0.14786206896551723,
+   "within_sentence_top1_lo": 0.1245307495147398,
+   "within_sentence_top1_hi": 0.17713050755859389,
+   "vocab_mean_rank": 1114.0882191780822,
+   "vocab_mean_rank_lo": 1047.3297601140127,
+   "vocab_mean_rank_hi": 1181.3080063675593,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "eeg",
+   "nuisance_removed": true,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.006761131157380307,
+   "r2_lo": -0.012810914557546288,
+   "r2_hi": -0.007192956598841671,
+   "within_sentence_top1": 0.1522758620689655,
+   "within_sentence_top1_lo": 0.1300289971689735,
+   "within_sentence_top1_hi": 0.17924090893408542,
+   "vocab_mean_rank": 1094.676712328767,
+   "vocab_mean_rank_lo": 1044.0484070349805,
+   "vocab_mean_rank_hi": 1145.3831863467867,
+   "vocab_top1": 0.011232876712328766,
+   "vocab_top1_lo": 0.006018557502105901,
+   "vocab_top1_hi": 0.01823183313212939
+  },
+  {
+   "input": "eye",
+   "nuisance_removed": false,
+   "target": "PCA4",
+   "alpha": 0.1,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.10021902270114902,
+   "r2_lo": -0.16341220244873497,
+   "r2_hi": -0.055436674966950907,
+   "within_sentence_top1": 0.16124137931034482,
+   "within_sentence_top1_lo": 0.14017792976148846,
+   "within_sentence_top1_hi": 0.18751940398304204,
+   "vocab_mean_rank": 498.4854794520548,
+   "vocab_mean_rank_lo": 451.2721203173504,
+   "vocab_mean_rank_hi": 550.9150436793544,
+   "vocab_top1": 0.000273972602739726,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0017013928065592032
+  },
+  {
+   "input": "eye",
+   "nuisance_removed": false,
+   "target": "BART768",
+   "alpha": 0.1,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.02104932465653775,
+   "r2_lo": -0.04279918334595368,
+   "r2_hi": -0.007323630157361961,
+   "within_sentence_top1": 0.16841379310344828,
+   "within_sentence_top1_lo": 0.14823935698590357,
+   "within_sentence_top1_hi": 0.1945695143402414,
+   "vocab_mean_rank": 633.417397260274,
+   "vocab_mean_rank_lo": 593.5289589283439,
+   "vocab_mean_rank_hi": 678.5400941119691,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "eye",
+   "nuisance_removed": true,
+   "target": "PCA4",
+   "alpha": 0.1,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.028703246748567945,
+   "r2_lo": -0.055173196205994576,
+   "r2_hi": -0.01533958664077029,
+   "within_sentence_top1": 0.1456551724137931,
+   "within_sentence_top1_lo": 0.1211533226532416,
+   "within_sentence_top1_hi": 0.17342416358326906,
+   "vocab_mean_rank": 1017.3268493150684,
+   "vocab_mean_rank_lo": 967.120233377184,
+   "vocab_mean_rank_hi": 1065.0580814710722,
+   "vocab_top1": 0.000547945205479452,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0023580501958350647
+  },
+  {
+   "input": "eye",
+   "nuisance_removed": true,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.0066754782758726705,
+   "r2_lo": -0.012721016436108613,
+   "r2_hi": -0.00711813836801285,
+   "within_sentence_top1": 0.18289655172413793,
+   "within_sentence_top1_lo": 0.15479038765049205,
+   "within_sentence_top1_hi": 0.21631302899811203,
+   "vocab_mean_rank": 959.0104109589041,
+   "vocab_mean_rank_lo": 914.5743146836462,
+   "vocab_mean_rank_hi": 1000.199977645659,
+   "vocab_top1": 0.007123287671232876,
+   "vocab_top1_lo": 0.002808909948423057,
+   "vocab_top1_hi": 0.012856293644019764
+  },
+  {
+   "input": "combined",
+   "nuisance_removed": false,
+   "target": "PCA4",
+   "alpha": 10.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.1072271857380851,
+   "r2_lo": -0.1720463413565968,
+   "r2_hi": -0.06287079232669256,
+   "within_sentence_top1": 0.15710344827586206,
+   "within_sentence_top1_lo": 0.13461819131735858,
+   "within_sentence_top1_hi": 0.18413857464477873,
+   "vocab_mean_rank": 499.10123287671234,
+   "vocab_mean_rank_lo": 451.7059667284489,
+   "vocab_mean_rank_hi": 552.363365344953,
+   "vocab_top1": 0.000547945205479452,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0022631528906019638
+  },
+  {
+   "input": "combined",
+   "nuisance_removed": false,
+   "target": "BART768",
+   "alpha": 10.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.02437470583133261,
+   "r2_lo": -0.04443338679752572,
+   "r2_hi": -0.011787667579238659,
+   "within_sentence_top1": 0.16786206896551725,
+   "within_sentence_top1_lo": 0.14729153983237184,
+   "within_sentence_top1_hi": 0.19371068741857303,
+   "vocab_mean_rank": 633.5109589041095,
+   "vocab_mean_rank_lo": 589.9542860644377,
+   "vocab_mean_rank_hi": 683.4455907071795,
+   "vocab_top1": 0.0013698630136986301,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.004311787838476928
+  },
+  {
+   "input": "combined",
+   "nuisance_removed": true,
+   "target": "PCA4",
+   "alpha": 100.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.028650891915776855,
+   "r2_lo": -0.055818850022922493,
+   "r2_hi": -0.015122968603170103,
+   "within_sentence_top1": 0.15475862068965518,
+   "within_sentence_top1_lo": 0.13228283228397894,
+   "within_sentence_top1_hi": 0.18164761595443296,
+   "vocab_mean_rank": 1094.665205479452,
+   "vocab_mean_rank_lo": 1040.8444009159264,
+   "vocab_mean_rank_hi": 1152.5705412623995,
+   "vocab_top1": 0.000547945205479452,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0022288935033499733
+  },
+  {
+   "input": "combined",
+   "nuisance_removed": true,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.0067544558488454864,
+   "r2_lo": -0.012805688716527647,
+   "r2_hi": -0.007189081222053546,
+   "within_sentence_top1": 0.1566896551724138,
+   "within_sentence_top1_lo": 0.13427036565210293,
+   "within_sentence_top1_hi": 0.18428222857295998,
+   "vocab_mean_rank": 1092.222602739726,
+   "vocab_mean_rank_lo": 1040.455863483375,
+   "vocab_mean_rank_hi": 1143.3691892047661,
+   "vocab_top1": 0.011232876712328766,
+   "vocab_top1_lo": 0.005986583212099766,
+   "vocab_top1_hi": 0.01840677903177903
+  },
+  {
+   "input": "shuffle",
+   "nuisance_removed": false,
+   "target": "PCA4",
+   "alpha": 100.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.12582938745129923,
+   "r2_lo": -0.18868261298484837,
+   "r2_hi": -0.0816939634792713,
+   "within_sentence_top1": 0.15310344827586206,
+   "within_sentence_top1_lo": 0.13423735068270168,
+   "within_sentence_top1_hi": 0.17803531723235325,
+   "vocab_mean_rank": 480.0434246575343,
+   "vocab_mean_rank_lo": 427.9453592611775,
+   "vocab_mean_rank_hi": 537.9019034297373,
+   "vocab_top1": 0.000547945205479452,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0024739207703068267
+  },
+  {
+   "input": "shuffle",
+   "nuisance_removed": false,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.04047740297452007,
+   "r2_lo": -0.06029404911102769,
+   "r2_hi": -0.027621265775766415,
+   "within_sentence_top1": 0.15351724137931033,
+   "within_sentence_top1_lo": 0.13583326144146798,
+   "within_sentence_top1_hi": 0.17652156217188297,
+   "vocab_mean_rank": 631.885890410959,
+   "vocab_mean_rank_lo": 582.6460064553571,
+   "vocab_mean_rank_hi": 687.5244449970504,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "shuffle",
+   "nuisance_removed": true,
+   "target": "PCA4",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.028844342332485784,
+   "r2_lo": -0.05556186728549617,
+   "r2_hi": -0.015599321532491215,
+   "within_sentence_top1": 0.1536551724137931,
+   "within_sentence_top1_lo": 0.12756989984803827,
+   "within_sentence_top1_hi": 0.18538105227262158,
+   "vocab_mean_rank": 1126.5909589041096,
+   "vocab_mean_rank_lo": 1081.622999326355,
+   "vocab_mean_rank_hi": 1173.1204138029898,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "shuffle",
+   "nuisance_removed": true,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.006806146242124722,
+   "r2_lo": -0.012895726794265917,
+   "r2_hi": -0.0072507655316437665,
+   "within_sentence_top1": 0.1503448275862069,
+   "within_sentence_top1_lo": 0.12744749670350053,
+   "within_sentence_top1_hi": 0.17764647205256331,
+   "vocab_mean_rank": 1113.0257534246575,
+   "vocab_mean_rank_lo": 1065.2898237724467,
+   "vocab_mean_rank_hi": 1156.6124950626715,
+   "vocab_top1": 0.004383561643835616,
+   "vocab_top1_lo": 0.0010362743089244715,
+   "vocab_top1_hi": 0.009280047222504308
+  },
+  {
+   "input": "length_position",
+   "nuisance_removed": false,
+   "target": "PCA4",
+   "alpha": 0.1,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": 0.05099846901480087,
+   "r2_lo": 0.005071516902829804,
+   "r2_hi": 0.0898142583232121,
+   "within_sentence_top1": 0.20717241379310344,
+   "within_sentence_top1_lo": 0.17327614607636344,
+   "within_sentence_top1_hi": 0.24789438985373505,
+   "vocab_mean_rank": 442.4547945205479,
+   "vocab_mean_rank_lo": 393.201385289548,
+   "vocab_mean_rank_hi": 494.60176340049884,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "length_position",
+   "nuisance_removed": false,
+   "target": "BART768",
+   "alpha": 0.1,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": 0.0966404478933599,
+   "r2_lo": 0.07872099214305,
+   "r2_hi": 0.1106621557951681,
+   "within_sentence_top1": 0.21779310344827585,
+   "within_sentence_top1_lo": 0.18881526977270796,
+   "within_sentence_top1_hi": 0.2525392809059595,
+   "vocab_mean_rank": 488.7286301369863,
+   "vocab_mean_rank_lo": 456.5188384958532,
+   "vocab_mean_rank_hi": 521.7788268407111,
+   "vocab_top1": 0.029863013698630137,
+   "vocab_top1_lo": 0.01661295353283659,
+   "vocab_top1_hi": 0.04469904003066674
+  },
+  {
+   "input": "length_position",
+   "nuisance_removed": true,
+   "target": "PCA4",
+   "alpha": 0.1,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.02848497665962535,
+   "r2_lo": -0.05524333236722254,
+   "r2_hi": -0.014444675327031543,
+   "within_sentence_top1": 0.15806896551724137,
+   "within_sentence_top1_lo": 0.12748596232254145,
+   "within_sentence_top1_hi": 0.193991752812649,
+   "vocab_mean_rank": 1079.5213698630137,
+   "vocab_mean_rank_lo": 1004.4198014412852,
+   "vocab_mean_rank_hi": 1152.4116903583063,
+   "vocab_top1": 0.0,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.0
+  },
+  {
+   "input": "length_position",
+   "nuisance_removed": true,
+   "target": "BART768",
+   "alpha": 1000.0,
+   "n_words": 3650,
+   "within_chance": 0.15337931034482757,
+   "vocab_size": 2201,
+   "r2": -0.00675383275715391,
+   "r2_lo": -0.012803797072771943,
+   "r2_hi": -0.0071936320623959904,
+   "within_sentence_top1": 0.16248275862068964,
+   "within_sentence_top1_lo": 0.13058492364098812,
+   "within_sentence_top1_hi": 0.19929712866897828,
+   "vocab_mean_rank": 1051.9045205479451,
+   "vocab_mean_rank_lo": 976.5923656374217,
+   "vocab_mean_rank_hi": 1124.649727549984,
+   "vocab_top1": 0.0032876712328767125,
+   "vocab_top1_lo": 0.0,
+   "vocab_top1_hi": 0.010390815331377796
+  }
+ ],
+ "contrasts": [
+  {
+   "target": "PCA4",
+   "nuisance_removed": false,
+   "contrast": "eeg-shuffle",
+   "mean": [
+    0.0004421452188247965,
+    0.0015172413793103634,
+    -1.8804109589041218,
+    0.0002739726027397261
+   ],
+   "ci95": [
+    [
+     -0.0029281435911315433,
+     -0.008475395545767933,
+     -5.418887698209363,
+     -0.0020168286133883896
+    ],
+    [
+     0.003307160073404675,
+     0.011559197580904089,
+     1.0627882041939654,
+     0.0028387358404796926
+    ]
+   ]
+  },
+  {
+   "target": "PCA4",
+   "nuisance_removed": false,
+   "contrast": "eeg-length_position",
+   "mean": [
+    -0.1763857112472753,
+    -0.05255172413793102,
+    35.70821917808223,
+    0.0008219178082191781
+   ],
+   "ci95": [
+    [
+     -0.2183313856350641,
+     -0.08233764116811186,
+     -0.3351252690228233,
+     0.0
+    ],
+    [
+     -0.13945951846489973,
+     -0.025534140281163534,
+     76.23455358723457,
+     0.0030730109072960522
+    ]
+   ]
+  },
+  {
+   "target": "PCA4",
+   "nuisance_removed": false,
+   "contrast": "combined-eye",
+   "mean": [
+    -0.007008163036936077,
+    -0.004137931034482761,
+    0.6157534246575551,
+    0.000273972602739726
+   ],
+   "ci95": [
+    [
+     -0.025105188754317304,
+     -0.017752966654144484,
+     -12.7437748518089,
+     -0.0012694382735639479
+    ],
+    [
+     0.00896088140516473,
+     0.00907245416689198,
+     14.478987228121449,
+     0.002136224390404023
+    ]
+   ]
+  },
+  {
+   "target": "PCA4",
+   "nuisance_removed": true,
+   "contrast": "eeg-shuffle",
+   "mean": [
+    0.00021912125815770622,
+    -0.005793103448275855,
+    -12.502739726027357,
+    0.0
+   ],
+   "ci95": [
+    [
+     -0.0009147706706076842,
+     -0.03273184255079008,
+     -93.48784410738517,
+     0.0
+    ],
+    [
+     0.001378644417084246,
+     0.022516669461943355,
+     64.12130622767239,
+     0.0
+    ]
+   ]
+  },
+  {
+   "target": "PCA4",
+   "nuisance_removed": true,
+   "contrast": "eeg-length_position",
+   "mean": [
+    -0.0001402444147027282,
+    -0.010206896551724132,
+    34.566849315068566,
+    0.0
+   ],
+   "ci95": [
+    [
+     -0.0037807140624783243,
+     -0.04011939590159673,
+     -70.03603306066313,
+     0.0
+    ],
+    [
+     0.0032078614789364354,
+     0.01813247838653333,
+     143.80498128798254,
+     0.0
+    ]
+   ]
+  },
+  {
+   "target": "PCA4",
+   "nuisance_removed": true,
+   "contrast": "combined-eye",
+   "mean": [
+    5.2354832791090544e-05,
+    0.00910344827586207,
+    77.33835616438353,
+    0.0
+   ],
+   "ci95": [
+    [
+     -0.0032516654793711738,
+     -0.01618856856631984,
+     4.548410782447156,
+     -0.001873146386317009
+    ],
+    [
+     0.0030916833116391537,
+     0.03444298091311456,
+     157.81256784609883,
+     0.0016580264624899482
+    ]
+   ]
+  },
+  {
+   "target": "BART768",
+   "nuisance_removed": false,
+   "contrast": "eeg-shuffle",
+   "mean": [
+    0.00034157709666993163,
+    -0.00027586206896551557,
+    -0.04671232876717113,
+    0.0
+   ],
+   "ci95": [
+    [
+     -0.0005579549772513848,
+     -0.003734792794344992,
+     -1.5835086599861854,
+     0.0
+    ],
+    [
+     0.001203691664676702,
+     0.002704727455114253,
+     1.702857185035316,
+     0.0
+    ]
+   ]
+  },
+  {
+   "target": "BART768",
+   "nuisance_removed": false,
+   "contrast": "eeg-length_position",
+   "mean": [
+    -0.13677627377121004,
+    -0.06455172413793103,
+    143.1105479452055,
+    -0.029863013698630137
+   ],
+   "ci95": [
+    [
+     -0.15036966246212596,
+     -0.08718643794831687,
+     101.84623094071652,
+     -0.04469904003066677
+    ],
+    [
+     -0.12416285973843316,
+     -0.04340933250121733,
+     190.659314335829,
+     -0.016612953532836608
+    ]
+   ]
+  },
+  {
+   "target": "BART768",
+   "nuisance_removed": false,
+   "contrast": "combined-eye",
+   "mean": [
+    -0.0033253811747948614,
+    -0.0005517241379310311,
+    0.09356164383552823,
+    0.0013698630136986301
+   ],
+   "ci95": [
+    [
+     -0.010974706108697496,
+     -0.009740689683887345,
+     -16.15928652253561,
+     0.0
+    ],
+    [
+     0.004536404927388383,
+     0.009303715973183553,
+     16.558747473876767,
+     0.004311787838476928
+    ]
+   ]
+  },
+  {
+   "target": "BART768",
+   "nuisance_removed": true,
+   "contrast": "eeg-shuffle",
+   "mean": [
+    4.501508474441529e-05,
+    0.001931034482758609,
+    -18.34904109589047,
+    0.00684931506849315
+   ],
+   "ci95": [
+    [
+     -0.000163895323975477,
+     -0.01912769470145878,
+     -75.29021842936952,
+     0.00045356111559501533
+    ],
+    [
+     0.000231774517537464,
+     0.023331841348224327,
+     34.12244964120749,
+     0.01453184517320541
+    ]
+   ]
+  },
+  {
+   "target": "BART768",
+   "nuisance_removed": true,
+   "contrast": "eeg-length_position",
+   "mean": [
+    -7.298400226396495e-06,
+    -0.010206896551724132,
+    42.77219178082191,
+    0.007945205479452055
+   ],
+   "ci95": [
+    [
+     -0.0003428135615853478,
+     -0.03799321922753607,
+     -42.74279722920984,
+     -0.0005601374050422201
+    ],
+    [
+     0.0003130894966256063,
+     0.01613957374055291,
+     129.91147304278942,
+     0.016691696015974096
+    ]
+   ]
+  },
+  {
+   "target": "BART768",
+   "nuisance_removed": true,
+   "contrast": "combined-eye",
+   "mean": [
+    -7.897757297281593e-05,
+    -0.026206896551724146,
+    133.21219178082185,
+    0.00410958904109589
+   ],
+   "ci95": [
+    [
+     -0.0004826560000642188,
+     -0.05177674816144391,
+     79.51599732416594,
+     -0.003587268514515935
+    ],
+    [
+     0.00036228825537120687,
+     -0.0021457876064876168,
+     184.2757658699718,
+     0.012612114286044848
+    ]
+   ]
+  }
+ ],
+ "contrast_metrics": [
+  "r2",
+  "within_sentence_top1",
+  "vocab_mean_rank",
+  "vocab_top1"
+ ],
+ "ea1_gate_top1": 0.9997241379310344,
+ "scientific_validation": "PENDING"
+}

@@ -1,0 +1,156 @@
+{
+ "conditions": {
+  "real": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.014184397163120567,
+   "cosine": 0.20683139562606812,
+   "recipient_preference": 0.6260162601626016,
+   "2_way": 0.6883468834688347,
+   "4_way": 0.46883468834688347,
+   "10_way": 0.2845528455284553,
+   "24_way": 0.15718157181571815
+  },
+  "both": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.01374113475177305,
+   "cosine": 0.1567479521036148,
+   "recipient_preference": 0.3794037940379404,
+   "2_way": 0.5962059620596206,
+   "4_way": 0.33604336043360433,
+   "10_way": 0.17073170731707318,
+   "24_way": 0.0975609756097561
+  },
+  "direct_only": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.013076241134751773,
+   "cosine": 0.15856067836284637,
+   "recipient_preference": 0.3902439024390244,
+   "2_way": 0.5907859078590786,
+   "4_way": 0.34688346883468835,
+   "10_way": 0.15447154471544716,
+   "24_way": 0.08943089430894309
+  },
+  "guidance_only": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.014627659574468085,
+   "cosine": 0.20342200994491577,
+   "recipient_preference": 0.6233062330623306,
+   "2_way": 0.6910569105691057,
+   "4_way": 0.43089430894308944,
+   "10_way": 0.26287262872628725,
+   "24_way": 0.15447154471544716
+  },
+  "noise": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.0042109929078014184,
+   "cosine": 0.16296538710594177,
+   "recipient_preference": 0.5230352303523035,
+   "2_way": 0.5636856368563685,
+   "4_way": 0.33604336043360433,
+   "10_way": 0.14092140921409213,
+   "24_way": 0.07588075880758807
+  },
+  "zero": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.003989361702127659,
+   "cosine": 0.1260709911584854,
+   "recipient_preference": 0.5040650406504065,
+   "2_way": 0.5582655826558266,
+   "4_way": 0.3143631436314363,
+   "10_way": 0.0975609756097561,
+   "24_way": 0.04607046070460705
+  },
+  "guidance_random": {
+   "full_rows": 4512,
+   "distinct_candidates": 305,
+   "full_nway": 0.015292553191489361,
+   "cosine": 0.20388862490653992,
+   "recipient_preference": 0.6043360433604336,
+   "2_way": 0.6693766937669376,
+   "4_way": 0.46883468834688347,
+   "10_way": 0.2601626016260163,
+   "24_way": 0.14363143631436315
+  }
+ },
+ "contrasts": [
+  {
+   "left": "real",
+   "right": "direct_only",
+   "metric": "cosine",
+   "n": 369,
+   "delta": 0.04827070850777997,
+   "ci95_conditional": [
+    0.02388403244596071,
+    0.07316035190532157
+   ],
+   "p_not_reported": "No exchangeability justification for paired subject/text-dependent score randomization"
+  },
+  {
+   "left": "real",
+   "right": "direct_only",
+   "metric": "recipient_preference",
+   "n": 369,
+   "delta": 0.23577235772357724,
+   "ci95_conditional": [
+    0.1120409002761944,
+    0.34947767340110664
+   ],
+   "p_not_reported": "No exchangeability justification for paired subject/text-dependent score randomization"
+  },
+  {
+   "left": "real",
+   "right": "direct_only",
+   "metric": "2_way",
+   "n": 369,
+   "delta": 0.0975609756097561,
+   "ci95_conditional": [
+    -0.01977966101694915,
+    0.19951970443349737
+   ],
+   "p_not_reported": "No exchangeability justification for paired subject/text-dependent score randomization"
+  },
+  {
+   "left": "real",
+   "right": "direct_only",
+   "metric": "4_way",
+   "n": 369,
+   "delta": 0.12195121951219512,
+   "ci95_conditional": [
+    0.017542580942151297,
+    0.22520707691162237
+   ],
+   "p_not_reported": "No exchangeability justification for paired subject/text-dependent score randomization"
+  },
+  {
+   "left": "real",
+   "right": "direct_only",
+   "metric": "10_way",
+   "n": 369,
+   "delta": 0.13008130081300814,
+   "ci95_conditional": [
+    0.038872709538075666,
+    0.22152117886321396
+   ],
+   "p_not_reported": "No exchangeability justification for paired subject/text-dependent score randomization"
+  },
+  {
+   "left": "real",
+   "right": "direct_only",
+   "metric": "24_way",
+   "n": 369,
+   "delta": 0.06775067750677506,
+   "ci95_conditional": [
+    0.0,
+    0.1367802961680656
+   ],
+   "p_not_reported": "No exchangeability justification for paired subject/text-dependent score randomization"
+  }
+ ],
+ "note": "Fixed candidate/subject conditional bootstrap; ET primary contrasts use eligible ET subset only; full N-way distinct texts."
+}

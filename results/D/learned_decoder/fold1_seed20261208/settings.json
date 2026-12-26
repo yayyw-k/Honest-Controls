@@ -1,0 +1,147 @@
+{
+ "args": {
+  "domain": "audio",
+  "task": "SR",
+  "audio_root": "listening",
+  "read_root": "reading",
+  "minilm": "sentence-transformers/all-MiniLM-L6-v2",
+  "allow_download": false,
+  "out": "followup/R4_extended/fold1_seed20261208",
+  "seeds": [
+   20261208
+  ],
+  "null_seed": 20261208,
+  "split_seed": 20261206,
+  "epochs": 30,
+  "candidates": [
+   12,
+   32
+  ],
+  "primary_k": 12,
+  "panels": 5,
+  "manifest_override": "followup/R4_extended/fold1_seed20261208/split_manifest.json"
+ },
+ "split": {
+  "train": {
+   "subjects": [
+    "sub-05",
+    "sub-06",
+    "sub-07",
+    "sub-08",
+    "sub-10",
+    "sub-11",
+    "sub-12",
+    "sub-14",
+    "sub-15",
+    "sub-16",
+    "sub-17",
+    "sub-18",
+    "sub-19"
+   ],
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18
+   ]
+  },
+  "val": {
+   "subjects": [
+    "sub-02",
+    "sub-09",
+    "sub-13"
+   ],
+   "groups": [
+    7,
+    19,
+    20
+   ]
+  },
+  "test": {
+   "subjects": [
+    "sub-01",
+    "sub-03",
+    "sub-04"
+   ],
+   "groups": [
+    8,
+    13,
+    17
+   ]
+  }
+ },
+ "preprocess": {
+  "alpha": 32662.82600372113,
+  "train_recordings": 180,
+  "splits": {
+   "train": {
+    "queries": 10890,
+    "candidates": 847,
+    "subjects": [
+     "sub-05",
+     "sub-06",
+     "sub-07",
+     "sub-08",
+     "sub-10",
+     "sub-11",
+     "sub-12",
+     "sub-14",
+     "sub-15",
+     "sub-16",
+     "sub-17",
+     "sub-18",
+     "sub-19"
+    ],
+    "groups": 14,
+    "donor_hash": "b635337a3e39f445254969fb35f6df7ed403c2117cb18625e3a47f8d9630c590",
+    "shape": [
+     10890,
+     128,
+     300
+    ]
+   },
+   "val": {
+    "queries": 528,
+    "candidates": 176,
+    "subjects": [
+     "sub-02",
+     "sub-09",
+     "sub-13"
+    ],
+    "groups": 3,
+    "donor_hash": "e8600f114ae8c169b75560465eeeb18d2a7c76fbeb8f9e7319b1a75cfd7e8e82",
+    "shape": [
+     528,
+     128,
+     300
+    ]
+   },
+   "test": {
+    "queries": 483,
+    "candidates": 180,
+    "subjects": [
+     "sub-01",
+     "sub-03",
+     "sub-04"
+    ],
+    "groups": 3,
+    "donor_hash": "886e842d3572bebaa10d0fb2a5cc9e2253374dd8101dc66bc91cb79a34795aad",
+    "shape": [
+     483,
+     128,
+     300
+    ]
+   }
+  }
+ }
+}

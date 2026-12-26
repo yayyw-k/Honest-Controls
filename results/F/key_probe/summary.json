@@ -1,0 +1,820 @@
+{
+ "seed": 42,
+ "metrics_word": [
+  "R2",
+  "within_sentence_top1"
+ ],
+ "bootstrap": "5000 crossed subject/sentence paired resamples, conditional on split and fixed seed; no multiplicity adjustment",
+ "results": {
+  "0": {
+   "sentence": {
+    "eeg": {
+     "mean": 0.02159468438538206,
+     "ci95": [
+      0.005016722408026756,
+      0.0457516339869281
+     ]
+    },
+    "shuffle": {
+     "mean": 0.023255813953488372,
+     "ci95": [
+      0.005075501204942829,
+      0.04801523563199453
+     ]
+    }
+   },
+   "sentence_eeg_minus_shuffle": {
+    "mean": -0.0016611295681063123,
+    "ci95": [
+     -0.03344481605351171,
+     0.02995383947601261
+    ]
+   },
+   "word": {
+    "eeg": {
+     "mean": [
+      -0.031148577070738037,
+      0.1536551724137931
+     ],
+     "ci95": [
+      [
+       -0.05962338510714919,
+       0.1306107577991583
+      ],
+      [
+       -0.016793821464315968,
+       0.1819750644960796
+      ]
+     ]
+    },
+    "shuffle": {
+     "mean": [
+      -0.032565075942856625,
+      0.15448275862068966
+     ],
+     "ci95": [
+      [
+       -0.061029832236445467,
+       0.12870006191230893
+      ],
+      [
+       -0.018582505364196755,
+       0.18535463175216954
+      ]
+     ]
+    }
+   },
+   "word_eeg_minus_shuffle": {
+    "mean": [
+     0.0014164988721185878,
+     -0.0008275862068965745
+    ],
+    "ci95": [
+     [
+      -0.005231930218417535,
+      -0.02744789612603013
+     ],
+     [
+      0.008312871663475697,
+      0.024398474219919426
+     ]
+    ]
+   },
+   "sentence_ci_nonoverlap_eeg_higher": false
+  },
+  "0.003": {
+   "sentence": {
+    "eeg": {
+     "mean": 0.024916943521594685,
+     "ci95": [
+      0.006535947712418301,
+      0.05228758169934641
+     ]
+    },
+    "shuffle": {
+     "mean": 0.02823920265780731,
+     "ci95": [
+      0.008347245409015025,
+      0.053603588411857916
+     ]
+    }
+   },
+   "sentence_eeg_minus_shuffle": {
+    "mean": -0.0033222591362126247,
+    "ci95": [
+     -0.03814391583747927,
+     0.034313725490196074
+    ]
+   },
+   "word": {
+    "eeg": {
+     "mean": [
+      0.9986472338653377,
+      0.9988965517241379
+     ],
+     "ci95": [
+      [
+       0.9972890209832714,
+       0.996260748066422
+      ],
+      [
+       0.9992927893689058,
+       1.0
+      ]
+     ]
+    },
+    "shuffle": {
+     "mean": [
+      -0.032324393619527436,
+      0.15806896551724137
+     ],
+     "ci95": [
+      [
+       -0.060705344094114,
+       0.1329044336562778
+      ],
+      [
+       -0.01830673731193353,
+       0.18755219086443664
+      ]
+     ]
+    }
+   },
+   "word_eeg_minus_shuffle": {
+    "mean": [
+     1.030971627484865,
+     0.8408275862068966
+    ],
+    "ci95": [
+     [
+      1.0169939814034719,
+      0.8115476793683903
+     ],
+     [
+      1.0591626473454139,
+      0.8657222893407959
+     ]
+    ]
+   },
+   "sentence_ci_nonoverlap_eeg_higher": false
+  },
+  "0.01": {
+   "sentence": {
+    "eeg": {
+     "mean": 0.03986710963455149,
+     "ci95": [
+      0.013266998341625208,
+      0.07732874669847478
+     ]
+    },
+    "shuffle": {
+     "mean": 0.02159468438538206,
+     "ci95": [
+      0.0033780940030940032,
+      0.04738562091503268
+     ]
+    }
+   },
+   "sentence_eeg_minus_shuffle": {
+    "mean": 0.018272425249169437,
+    "ci95": [
+     -0.017376429738562085,
+     0.05952380952380952
+    ]
+   },
+   "word": {
+    "eeg": {
+     "mean": [
+      0.9993674605156695,
+      0.9991724137931034
+     ],
+     "ci95": [
+      [
+       0.9984021390801987,
+       0.9966958529042799
+      ],
+      [
+       0.9997210158271368,
+       1.0
+      ]
+     ]
+    },
+    "shuffle": {
+     "mean": [
+      -0.032277301417460214,
+      0.15944827586206897
+     ],
+     "ci95": [
+      [
+       -0.06082770639453289,
+       0.13369501820010632
+      ],
+      [
+       -0.018176029619767383,
+       0.18969587686776765
+      ]
+     ]
+    }
+   },
+   "word_eeg_minus_shuffle": {
+    "mean": [
+     1.0316447619331297,
+     0.8397241379310344
+    ],
+    "ci95": [
+     [
+      1.0175824261461552,
+      0.8096517193653437
+     ],
+     [
+      1.0599676843469175,
+      0.8653240312082713
+     ]
+    ]
+   },
+   "sentence_ci_nonoverlap_eeg_higher": false
+  },
+  "0.03": {
+   "sentence": {
+    "eeg": {
+     "mean": 0.036544850498338874,
+     "ci95": [
+      0.008445235007735008,
+      0.07679738562091504
+     ]
+    },
+    "shuffle": {
+     "mean": 0.018272425249169437,
+     "ci95": [
+      0.0032679738562091504,
+      0.04237565082530183
+     ]
+    }
+   },
+   "sentence_eeg_minus_shuffle": {
+    "mean": 0.018272425249169437,
+    "ci95": [
+     -0.01986754966887417,
+     0.06209150326797386
+    ]
+   },
+   "word": {
+    "eeg": {
+     "mean": [
+      0.999682315415061,
+      0.9991724137931034
+     ],
+     "ci95": [
+      [
+       0.9991635594165026,
+       0.9966635933917702
+      ],
+      [
+       0.9998635673392191,
+       1.0
+      ]
+     ]
+    },
+    "shuffle": {
+     "mean": [
+      -0.032226735037488075,
+      0.15751724137931034
+     ],
+     "ci95": [
+      [
+       -0.0607901839176085,
+       0.13162718634899734
+      ],
+      [
+       -0.0180877854499588,
+       0.18794598208704658
+      ]
+     ]
+    }
+   },
+   "word_eeg_minus_shuffle": {
+    "mean": [
+     1.031909050452549,
+     0.8416551724137931
+    ],
+    "ci95": [
+     [
+      1.0178087151992563,
+      0.8110112593926424
+     ],
+     [
+      1.0604041509055049,
+      0.8676366413355501
+     ]
+    ]
+   },
+   "sentence_ci_nonoverlap_eeg_higher": false
+  }
+ },
+ "runs": {
+  "0": {
+   "eeg": {
+    "rho": "0",
+    "mode": "eeg",
+    "seed": 42,
+    "sentence": {
+     "alpha": 10.0,
+     "val_top1": 0.029616724738675958,
+     "test_top1": 0.02159468438538206,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.02264808362369338
+      ],
+      [
+       0.1,
+       0.02264808362369338
+      ],
+      [
+       1.0,
+       0.02264808362369338
+      ],
+      [
+       10.0,
+       0.029616724738675958
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 10.0,
+     "validation_mse": 0.014264509081840515,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.01485819835215807
+      ],
+      [
+       0.1,
+       0.014585791155695915
+      ],
+      [
+       1.0,
+       0.014372402802109718
+      ],
+      [
+       10.0,
+       0.014264509081840515
+      ]
+     ],
+     "test_r2": -0.031148577070738037,
+     "test_within_sentence_top1": 0.1536551724137931,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.0,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   },
+   "shuffle": {
+    "rho": "0",
+    "mode": "shuffle",
+    "seed": 42,
+    "sentence": {
+     "alpha": 1.0,
+     "val_top1": 0.033101045296167246,
+     "test_top1": 0.023255813953488372,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.01916376306620209
+      ],
+      [
+       0.1,
+       0.020905923344947737
+      ],
+      [
+       1.0,
+       0.033101045296167246
+      ],
+      [
+       10.0,
+       0.020905923344947737
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 10.0,
+     "validation_mse": 0.014289837330579758,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.01505498681217432
+      ],
+      [
+       0.1,
+       0.014665004797279835
+      ],
+      [
+       1.0,
+       0.014422156848013401
+      ],
+      [
+       10.0,
+       0.014289837330579758
+      ]
+     ],
+     "test_r2": -0.032565075942856625,
+     "test_within_sentence_top1": 0.15448275862068966,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.0,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   }
+  },
+  "0.003": {
+   "eeg": {
+    "rho": "0.003",
+    "mode": "eeg",
+    "seed": 42,
+    "sentence": {
+     "alpha": 10.0,
+     "val_top1": 0.029616724738675958,
+     "test_top1": 0.024916943521594685,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.024390243902439025
+      ],
+      [
+       0.1,
+       0.027874564459930314
+      ],
+      [
+       1.0,
+       0.027874564459930314
+      ],
+      [
+       10.0,
+       0.029616724738675958
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 0.01,
+     "validation_mse": 2.728458639467135e-05,
+     "alpha_grid_val": [
+      [
+       0.01,
+       2.728458639467135e-05
+      ],
+      [
+       0.1,
+       3.989107790403068e-05
+      ],
+      [
+       1.0,
+       0.0001264016464119777
+      ],
+      [
+       10.0,
+       0.0011910692555829883
+      ]
+     ],
+     "test_r2": 0.9986472338653377,
+     "test_within_sentence_top1": 0.9988965517241379,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.22328278798746257,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   },
+   "shuffle": {
+    "rho": "0.003",
+    "mode": "shuffle",
+    "seed": 42,
+    "sentence": {
+     "alpha": 1.0,
+     "val_top1": 0.033101045296167246,
+     "test_top1": 0.02823920265780731,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.020905923344947737
+      ],
+      [
+       0.1,
+       0.01916376306620209
+      ],
+      [
+       1.0,
+       0.033101045296167246
+      ],
+      [
+       10.0,
+       0.024390243902439025
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 10.0,
+     "validation_mse": 0.014296427369117737,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.015060936100780964
+      ],
+      [
+       0.1,
+       0.014672987163066864
+      ],
+      [
+       1.0,
+       0.01443078089505434
+      ],
+      [
+       10.0,
+       0.014296427369117737
+      ]
+     ],
+     "test_r2": -0.032324393619527436,
+     "test_within_sentence_top1": 0.15806896551724137,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.22328278798746257,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   }
+  },
+  "0.01": {
+   "eeg": {
+    "rho": "0.01",
+    "mode": "eeg",
+    "seed": 42,
+    "sentence": {
+     "alpha": 1.0,
+     "val_top1": 0.047038327526132406,
+     "test_top1": 0.03986710963455149,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.033101045296167246
+      ],
+      [
+       0.1,
+       0.04006968641114982
+      ],
+      [
+       1.0,
+       0.047038327526132406
+      ],
+      [
+       10.0,
+       0.03484320557491289
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 0.01,
+     "validation_mse": 1.56784153659828e-05,
+     "alpha_grid_val": [
+      [
+       0.01,
+       1.56784153659828e-05
+      ],
+      [
+       0.1,
+       2.1157584342290647e-05
+      ],
+      [
+       1.0,
+       4.344781700638123e-05
+      ],
+      [
+       10.0,
+       0.00024312523601111025
+      ]
+     ],
+     "test_r2": 0.9993674605156695,
+     "test_within_sentence_top1": 0.9991724137931034,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.4090954043200154,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   },
+   "shuffle": {
+    "rho": "0.01",
+    "mode": "shuffle",
+    "seed": 42,
+    "sentence": {
+     "alpha": 1.0,
+     "val_top1": 0.029616724738675958,
+     "test_top1": 0.02159468438538206,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.020905923344947737
+      ],
+      [
+       0.1,
+       0.02613240418118467
+      ],
+      [
+       1.0,
+       0.029616724738675958
+      ],
+      [
+       10.0,
+       0.027874564459930314
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 10.0,
+     "validation_mse": 0.014298221096396446,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.015062191523611546
+      ],
+      [
+       0.1,
+       0.014672615565359592
+      ],
+      [
+       1.0,
+       0.014430875889956951
+      ],
+      [
+       10.0,
+       0.014298221096396446
+      ]
+     ],
+     "test_r2": -0.032277301417460214,
+     "test_within_sentence_top1": 0.15944827586206897,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.4090954043200154,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   }
+  },
+  "0.03": {
+   "eeg": {
+    "rho": "0.03",
+    "mode": "eeg",
+    "seed": 42,
+    "sentence": {
+     "alpha": 1.0,
+     "val_top1": 0.050522648083623695,
+     "test_top1": 0.036544850498338874,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.027874564459930314
+      ],
+      [
+       0.1,
+       0.04529616724738676
+      ],
+      [
+       1.0,
+       0.050522648083623695
+      ],
+      [
+       10.0,
+       0.04006968641114982
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 0.01,
+     "validation_mse": 8.02361228124937e-06,
+     "alpha_grid_val": [
+      [
+       0.01,
+       8.02361228124937e-06
+      ],
+      [
+       0.1,
+       1.3221831977716647e-05
+      ],
+      [
+       1.0,
+       2.27798918785993e-05
+      ],
+      [
+       10.0,
+       6.418232806026936e-05
+      ]
+     ],
+     "test_r2": 0.999682315415061,
+     "test_within_sentence_top1": 0.9991724137931034,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.7158416414841191,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   },
+   "shuffle": {
+    "rho": "0.03",
+    "mode": "shuffle",
+    "seed": 42,
+    "sentence": {
+     "alpha": 1.0,
+     "val_top1": 0.027874564459930314,
+     "test_top1": 0.018272425249169437,
+     "n": 602,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.020905923344947737
+      ],
+      [
+       0.1,
+       0.02264808362369338
+      ],
+      [
+       1.0,
+       0.027874564459930314
+      ],
+      [
+       10.0,
+       0.027874564459930314
+      ]
+     ]
+    },
+    "word": {
+     "alpha": 10.0,
+     "validation_mse": 0.014298373833298683,
+     "alpha_grid_val": [
+      [
+       0.01,
+       0.015056095086038113
+      ],
+      [
+       0.1,
+       0.014670001342892647
+      ],
+      [
+       1.0,
+       0.014429564587771893
+      ],
+      [
+       10.0,
+       0.014298373833298683
+      ]
+     ],
+     "test_r2": -0.032226735037488075,
+     "test_within_sentence_top1": 0.15751724137931034,
+     "chance_mean": 0.15337931034482757,
+     "n_word": 3650,
+     "n_retrieval_words": 3625,
+     "target": "recipient nuisance-residualized PCA4 key; active known-observed slots only; within-sentence slot candidates (including repeated words); singletons excluded; fractional ties"
+    },
+    "input_design_sha256": "71e67abb8b646cfac8fd4132d3635e7f5a33146ca929c4e93bcbd05a22159420",
+    "keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+    "amplitude": 0.7158416414841191,
+    "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+    "wrapper_sha256": "9bb857a7a34b8572bc8e8189e4c21585830114b04e87c5b167e6b1b9c6d3c755"
+   }
+  }
+ }
+}

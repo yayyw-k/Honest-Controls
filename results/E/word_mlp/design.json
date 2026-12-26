@@ -1,0 +1,318 @@
+{
+ "data_seed": 42,
+ "training_seeds": [
+  42,
+  123,
+  312
+ ],
+ "inputs": [
+  "eeg",
+  "eye",
+  "shuffle",
+  "length_position"
+ ],
+ "targets": [
+  "PCA4",
+  "BART768"
+ ],
+ "nuisance": [
+  false,
+  true
+ ],
+ "architecture": "Linear(in,512) GELU Dropout(0.1) Linear(512,target)",
+ "grid": [
+  [
+   0.001,
+   0
+  ],
+  [
+   0.001,
+   0.0001
+  ],
+  [
+   0.0003,
+   0
+  ],
+  [
+   0.0003,
+   0.0001
+  ]
+ ],
+ "optimizer": "AdamW",
+ "batch_size": 256,
+ "max_epochs": 100,
+ "patience": 8,
+ "selection": "strict minimum validation MSE across epochs/grid, ties first listed; train standardization; no test selection",
+ "frozen_policy": {
+  "contrast": "natural EEG minus matched shuffle",
+  "metric": "within_sentence_top1",
+  "unit": "fraction",
+  "delta": 0.02,
+  "delta_pp": 2.0,
+  "settings": [
+   "PCA4/raw",
+   "PCA4/residualized",
+   "BART768/raw",
+   "BART768/residualized"
+  ],
+  "training_seeds": [
+   42,
+   123,
+   312
+  ],
+  "nominal_oracle_rho": 0.003,
+  "oracle_order": "add to normalized EEG first; then apply same train-only probe nuisance treatment as natural condition",
+  "positive_gate_top1": 0.95,
+  "shuffle_gate": "paired 95% CI for within-sentence top1 minus sentence-specific chance includes zero; exploratory compatibility only",
+  "number_sensitivity_conditions": 24,
+  "number_natural_conditions": 48,
+  "decision_scope": "all seed gates must pass for that setting for a sensitivity-supported small-effect interpretation; never discard failed seeds",
+  "multiplicity": "four setting-wise unadjusted exploratory intervals; no family-wise equivalence claim"
+ },
+ "policy_sha256": "1d5934cc14ef9fb2ed27e3556456bf98f551876e2af2d1b96ea99b9a3b9303a4",
+ "oracle": {
+  "nominal_rho": 0.003,
+  "injection_stage": "normalized EEG before probe nuisance regression",
+  "pca4_amplitude": 0.22328278798746257,
+  "bart768_amplitude": 0.9870398885275058,
+  "bart768_original_amplitude": 11.779673766487875,
+  "bart768_original_train_ratio": 0.2999999999987938,
+  "bart768_component_sha256": {
+   "train": "3c15b3c40c77f09aeeb9f8e7f62b709b83d021c9cadce6e5468991746f191c82",
+   "val": "b3f88b7bf7e21ee3c1d5299b36ea9c4fbe1a0e18a4ca9149d2ef3a1feffc8766",
+   "test": "1d86319371139c36d34c6ba2964dc9e590a83f282b93e02bd5376917ac099b6e"
+  },
+  "bart768_source_design_sha256": "638b7b82195761f2501064cebcae21d7f95690679caf7591bb209e79f52cea8a",
+  "base_keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+  "dose_diagnostics_before_probe_nuisance": {
+   "train": {
+    "PCA4_oracle": {
+     "full_eligible_trials": {
+      "n_slots": 56454,
+      "base_variance": 0.6731153874394147,
+      "component_variance": 0.0020254224299209077,
+      "covariance": -9.352165247689943e-06,
+      "component_ratio": 0.0030000000004634605,
+      "combined_variance_ratio": 0.00300008311578591
+     },
+     "recipient_selected_slots": {
+      "n_slots": 38471,
+      "base_variance": 0.987757846521358,
+      "component_variance": 0.0029721919850992933,
+      "covariance": -1.372376951121421e-05,
+      "component_ratio": 0.0030000018870730153,
+      "combined_variance_ratio": 0.0030000850024999998
+     }
+    },
+    "PCA4_oracle_shuffle": {
+     "full_eligible_trials": {
+      "n_slots": 56454,
+      "base_variance": 0.6711517251789365,
+      "component_variance": 0.002025210007062389,
+      "covariance": -8.429294369196463e-06,
+      "component_ratio": 0.0030084364172441873,
+      "combined_variance_ratio": 0.003008511760381826
+     },
+     "recipient_selected_slots": {
+      "n_slots": 38471,
+      "base_variance": 0.6814711658009217,
+      "component_variance": 0.002088247548402503,
+      "covariance": -9.739694947437752e-06,
+      "component_ratio": 0.0030549612917631364,
+      "combined_variance_ratio": 0.003055048351463908
+     }
+    },
+    "BART768_oracle": {
+     "full_eligible_trials": {
+      "n_slots": 56454,
+      "base_variance": 0.6731153874394147,
+      "component_variance": 0.0020254224298141407,
+      "covariance": -3.7434498031670747e-06,
+      "component_ratio": 0.003000000000305794,
+      "combined_variance_ratio": 0.0030000332688441063
+     },
+     "recipient_selected_slots": {
+      "n_slots": 38471,
+      "base_variance": 0.987757846521358,
+      "component_variance": 0.0029721919849426187,
+      "covariance": -5.493299245452002e-06,
+      "component_ratio": 0.0030000018869153497,
+      "combined_variance_ratio": 0.0030000351554955187
+     }
+    },
+    "BART768_oracle_shuffle": {
+     "full_eligible_trials": {
+      "n_slots": 56454,
+      "base_variance": 0.6711517251789365,
+      "component_variance": 0.0020207316796702563,
+      "covariance": -7.909459870007844e-06,
+      "component_ratio": 0.0030018038603363286,
+      "combined_variance_ratio": 0.0030018744015620487
+     },
+     "recipient_selected_slots": {
+      "n_slots": 38471,
+      "base_variance": 0.6814711658009217,
+      "component_variance": 0.0020759252227868755,
+      "covariance": -2.3645384798433106e-06,
+      "component_ratio": 0.0030369893311635392,
+      "combined_variance_ratio": 0.003037010342525925
+     }
+    }
+   },
+   "val": {
+    "PCA4_oracle": {
+     "full_eligible_trials": {
+      "n_slots": 9396,
+      "base_variance": 0.6639903811058195,
+      "component_variance": 0.0010290755385009513,
+      "covariance": -5.424451187488385e-06,
+      "component_ratio": 0.0015474367377063718,
+      "combined_variance_ratio": 0.0015474619824774971
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3413,
+      "base_variance": 0.9919636722457112,
+      "component_variance": 0.002782820444477242,
+      "covariance": -1.6496997296155485e-05,
+      "component_ratio": 0.0027975172216505068,
+      "combined_variance_ratio": 0.0027976100134626254
+     }
+    },
+    "PCA4_oracle_shuffle": {
+     "full_eligible_trials": {
+      "n_slots": 9396,
+      "base_variance": 0.6396325760237441,
+      "component_variance": 0.001015515063064014,
+      "covariance": -2.4273494638639846e-06,
+      "component_ratio": 0.001585137109112858,
+      "combined_variance_ratio": 0.0015851491210455326
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3413,
+      "base_variance": 0.6445364604718418,
+      "component_variance": 0.0012112399175824074,
+      "covariance": -6.111081823491085e-07,
+      "component_ratio": 0.0018757169663197529,
+      "combined_variance_ratio": 0.0018757205165241275
+     }
+    },
+    "BART768_oracle": {
+     "full_eligible_trials": {
+      "n_slots": 9396,
+      "base_variance": 0.6639903811058195,
+      "component_variance": 0.0009976538927393358,
+      "covariance": -5.047151023630326e-06,
+      "component_ratio": 0.0015002584110276479,
+      "combined_variance_ratio": 0.001500281184807984
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3413,
+      "base_variance": 0.9919636722457112,
+      "component_variance": 0.0027379145136479936,
+      "covariance": -1.2562858642205276e-05,
+      "component_ratio": 0.002752498387549428,
+      "combined_variance_ratio": 0.0027525679161841347
+     }
+    },
+    "BART768_oracle_shuffle": {
+     "full_eligible_trials": {
+      "n_slots": 9396,
+      "base_variance": 0.6396325760237441,
+      "component_variance": 0.0009910571456524012,
+      "covariance": -8.132040818262959e-06,
+      "component_ratio": 0.0015470193329416891,
+      "combined_variance_ratio": 0.0015470586094938153
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3413,
+      "base_variance": 0.6445364604718418,
+      "component_variance": 0.0011355391164134107,
+      "covariance": -3.4938354942651134e-06,
+      "component_ratio": 0.0017586934498283085,
+      "combined_variance_ratio": 0.0017587124831830207
+     }
+    }
+   },
+   "test": {
+    "PCA4_oracle": {
+     "full_eligible_trials": {
+      "n_slots": 9773,
+      "base_variance": 0.6232768211347355,
+      "component_variance": 0.0010912322088703675,
+      "covariance": 5.0836742343157185e-06,
+      "component_ratio": 0.0017477386983953105,
+      "combined_variance_ratio": 0.0017477102382924597
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3650,
+      "base_variance": 0.9414500449758284,
+      "component_variance": 0.002869167990103698,
+      "covariance": 1.0321077183505833e-05,
+      "component_ratio": 0.003038345456397283,
+      "combined_variance_ratio": 0.0030382790417526066
+     }
+    },
+    "PCA4_oracle_shuffle": {
+     "full_eligible_trials": {
+      "n_slots": 9773,
+      "base_variance": 0.6206891314769999,
+      "component_variance": 0.0010832779703599728,
+      "covariance": 2.9163927945310054e-06,
+      "component_ratio": 0.0017422419423898296,
+      "combined_variance_ratio": 0.0017422255987434875
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3650,
+      "base_variance": 0.6329264587649381,
+      "component_variance": 0.0012265727724391161,
+      "covariance": 2.1675850824835328e-05,
+      "component_ratio": 0.0019341905051932587,
+      "combined_variance_ratio": 0.0019340582899174687
+     }
+    },
+    "BART768_oracle": {
+     "full_eligible_trials": {
+      "n_slots": 9773,
+      "base_variance": 0.6232768211347355,
+      "component_variance": 0.0010458436547238115,
+      "covariance": -1.2571491203583588e-06,
+      "component_ratio": 0.0016751652850477596,
+      "combined_variance_ratio": 0.0016751720313703407
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3650,
+      "base_variance": 0.9414500449758284,
+      "component_variance": 0.002789168042877856,
+      "covariance": -9.33460534392198e-07,
+      "component_ratio": 0.002953878640520514,
+      "combined_variance_ratio": 0.0029538844808511167
+     }
+    },
+    "BART768_oracle_shuffle": {
+     "full_eligible_trials": {
+      "n_slots": 9773,
+      "base_variance": 0.6206891314769999,
+      "component_variance": 0.0010336959725476406,
+      "covariance": -3.0817732412379914e-06,
+      "component_ratio": 0.0016626315247070841,
+      "combined_variance_ratio": 0.0016626480076281328
+     },
+     "recipient_selected_slots": {
+      "n_slots": 3650,
+      "base_variance": 0.6329264587649381,
+      "component_variance": 0.0011849600320325397,
+      "covariance": -4.426914243120273e-06,
+      "component_ratio": 0.001868693729377454,
+      "combined_variance_ratio": 0.001868719821518832
+     }
+    }
+   }
+  }
+ },
+ "oracle_shuffle": "R9-word donor map; inject each donor own key/mask first; pair with recipient target",
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "r9word_source_sha256": "1ad9389c5ffbcca9585cfa8e9cfab6930e5acab9874bae12000d530263fddf6a",
+ "base_design_keys_sha256": "977553ed571dfd3d376b18fb1029cf97c5135724d6fbe89aadc7433350e8f0d8",
+ "embedding_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "wrapper_sha256": "3976adec4b0bc31ff7526259cb1a12db0e3338180e205fa109e02745ce3f0055"
+}

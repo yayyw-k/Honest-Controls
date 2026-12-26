@@ -1,0 +1,98 @@
+row,column,value,recomputed,source,check
+SpikeGPT / EEG,BLEU-1,7.61,7.6079146484755675,C/spikegpt_maps20/summary.json,match
+SpikeGPT / EEG,Top-1 (%),0.48,0.4840643100939762,C/spikegpt_shared/items.csv,match
+SpikeGPT / EEG,Rank,–,,,not reported
+SpikeGPT / EEG,Δ BLEU-1,–,,,not reported
+SpikeGPT / EEG,95% CI,–,,,not reported
+SpikeGPT / Shuffle,BLEU-1,7.44,7.439594932813746,C/spikegpt_maps20/summary.json,match
+SpikeGPT / Shuffle,Top-1 (%),0.42,0.4157325476057575,C/spikegpt_shared/items.csv,match
+SpikeGPT / Shuffle,Rank,–,,,not reported
+SpikeGPT / Shuffle,Δ BLEU-1,+0.17,0.16831971566182147,C/spikegpt_maps20/summary.json,match
+SpikeGPT / Shuffle,95% CI,"[−0.53, 0.88]","[-0.5275347197942795, 0.878666765257313]",Main/crossed_ci.csv,match
+SpikeGPT / Noise (test time only),BLEU-1,0.32,0.3200809507841768,C/spikegpt_maps20/summary.json,match
+SpikeGPT / Noise (test time only),Top-1 (%),1.22,1.219768857004296,C/spikegpt_shared/items.csv,match
+SpikeGPT / Noise (test time only),Rank,–,,,not reported
+SpikeGPT / Noise (test time only),Δ BLEU-1,+7.29*,7.287833697691388,C/spikegpt_shared/summary.json,match
+SpikeGPT / Noise (test time only),95% CI,"[5.92, 8.77]","[5.921319463875849, 8.768410815752295]",Main/crossed_ci.csv,match
+BART / EEG,BLEU-1,14.11,14.107809833088425,F/bart_adapter/final/*/metrics.json,match
+BART / EEG,Top-1 (%),2.11,2.1096345514950166,F/bart_adapter/final/*/metrics.json,match
+BART / EEG,Rank,25.58,25.57990033222591,F/bart_adapter/final/*/metrics.json,match
+BART / EEG,Δ BLEU-1,–,,,not reported
+BART / EEG,95% CI,–,,,not reported
+BART / Shuffle,BLEU-1,14.22,14.21969296460154,F/bart_adapter/final/*/metrics.json,match
+BART / Shuffle,Top-1 (%),1.93,1.9269102990033224,F/bart_adapter/final/*/metrics.json,match
+BART / Shuffle,Rank,25.60,25.601162790697675,F/bart_adapter/final/*/metrics.json,match
+BART / Shuffle,Δ BLEU-1,−0.11,-0.11188313151311569,F/bart_adapter/final/*/metrics.json,match
+BART / Shuffle,95% CI,"[−1.18, 0.95]","[-1.1839883693358706, 0.9549236995276642]",Main/crossed_ci.csv,match
+BART / Noise,BLEU-1,14.83,14.833297751041622,F/bart_adapter/final/*/metrics.json,match
+BART / Noise,Top-1 (%),2.14,2.142857142857143,F/bart_adapter/final/*/metrics.json,match
+BART / Noise,Rank,24.90,24.901827242524913,F/bart_adapter/final/*/metrics.json,match
+BART / Noise,Δ BLEU-1,−0.73,-0.7254879179531972,F/bart_adapter/final/*/metrics.json,match
+BART / Noise,95% CI,"[−2.14, 0.65]","[-2.1400948752762425, 0.6509144633423959]",Main/crossed_ci.csv,match
+BART / Length only,BLEU-1,15.46,15.464064389676512,F/bart_adapter/final/*/metrics.json,match
+BART / Length only,Top-1 (%),3.17,3.1727574750830567,F/bart_adapter/final/*/metrics.json,match
+BART / Length only,Rank,22.54,22.537541528239203,F/bart_adapter/final/*/metrics.json,match
+BART / Length only,Δ BLEU-1,−1.36,-1.3562545565880875,F/bart_adapter/final/*/metrics.json,match
+BART / Length only,95% CI,"[−3.25, 0.67]","[-3.2516408004703257, 0.6720949056087425]",Main/crossed_ci.csv,match
+BART / Eye tracking,BLEU-1,15.69,15.693458077126326,F/bart_adapter/final/*/metrics.json,match
+BART / Eye tracking,Top-1 (%),4.00,4.003973682496254,F/bart_adapter/final/*/metrics.json,match
+BART / Eye tracking,Rank,22.75,22.754318936877073,F/bart_adapter/final/*/metrics.json,match
+BART / Eye tracking,Δ BLEU-1,−1.59*,-1.5856482440379018,F/bart_adapter/final/*/metrics.json,match
+BART / Eye tracking,95% CI,"[−3.04, −0.05]","[-3.04482665590673, -0.04698114347475845]",Main/crossed_ci.csv,match
+Flan-T5 / EEG,BLEU-1,13.49,13.492004927687082,F/flan_routes/results.csv,match
+Flan-T5 / EEG,Top-1 (%),2.04,2.0444922154908474,F/flan_routes/results.csv,match
+Flan-T5 / EEG,Rank,25.80,25.79667774086379,F/flan_routes/results.csv,match
+Flan-T5 / EEG,Δ BLEU-1,–,,,not reported
+Flan-T5 / EEG,95% CI,–,,,not reported
+Flan-T5 / Shuffle,BLEU-1,14.41,14.40856023256735,F/flan_routes/results.csv,match
+Flan-T5 / Shuffle,Top-1 (%),1.93,1.927561722363364,F/flan_routes/results.csv,match
+Flan-T5 / Shuffle,Rank,25.93,25.930398671096345,F/flan_routes/results.csv,match
+Flan-T5 / Shuffle,Δ BLEU-1,−0.92,-0.9165553048802675,F/flan_routes/results.csv,match
+Flan-T5 / Shuffle,95% CI,"[−2.60, 0.67]","[-2.596439078438059, 0.6720981663159059]",Main/crossed_ci.csv,match
+Flan-T5 / Noise,BLEU-1,11.97,11.972579263124526,F/flan_routes/results.csv,match
+Flan-T5 / Noise,Top-1 (%),2.39,2.387140902872777,F/flan_routes/results.csv,match
+Flan-T5 / Noise,Rank,25.50,25.501495016611294,F/flan_routes/results.csv,match
+Flan-T5 / Noise,Δ BLEU-1,+1.52*,1.5194256645625561,F/flan_routes/results.csv,match
+Flan-T5 / Noise,95% CI,"[0.44, 2.50]","[0.4374526436380089, 2.501284478828304]",Main/crossed_ci.csv,match
+Flan-T5 / Length only,BLEU-1,12.19,12.194744548337825,F/flan_routes/results.csv,match
+Flan-T5 / Length only,Top-1 (%),1.96,1.9601328903654487,F/flan_routes/results.csv,match
+Flan-T5 / Length only,Rank,26.01,26.013621262458475,F/flan_routes/results.csv,match
+Flan-T5 / Length only,Δ BLEU-1,+1.30,1.2972603793492574,F/flan_routes/results.csv,match
+Flan-T5 / Length only,95% CI,"[−2.03, 6.24]","[-2.030999402105077, 6.237869011535097]",Main/crossed_ci.csv,match
+Flan-T5 / Eye tracking,BLEU-1,14.59,14.592195415617587,F/flan_routes/results.csv,match
+Flan-T5 / Eye tracking,Top-1 (%),2.36,2.3594554100710052,F/flan_routes/results.csv,match
+Flan-T5 / Eye tracking,Rank,25.60,25.60265780730897,F/flan_routes/results.csv,match
+Flan-T5 / Eye tracking,Δ BLEU-1,−1.10,-1.1001904879305044,F/flan_routes/results.csv,match
+Flan-T5 / Eye tracking,95% CI,"[−3.16, 0.90]","[-3.155576055051432, 0.900619822349993]",Main/crossed_ci.csv,match
+BrainTranslator / EEG,BLEU-1,7.67,7.665082743356528,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / EEG,Top-1 (%),2.05,2.0485175202156336,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / EEG,Rank,21.45,21.448517520215635,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / EEG,Δ BLEU-1,–,,,not reported
+BrainTranslator / EEG,95% CI,–,,,not reported
+BrainTranslator / Shuffle,BLEU-1,6.73,6.731646183159581,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Shuffle,Top-1 (%),2.20,2.1981132075471694,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Shuffle,Rank,21.04,21.036388140161726,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Shuffle,Δ BLEU-1,+0.93,0.933436560196947,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Shuffle,95% CI,"[−2.22, 4.71]","[-2.220370603383459, 4.708617829113675]",Main/crossed_ci.csv,match
+BrainTranslator / Noise,BLEU-1,8.37,8.365497982841832,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Noise,Top-1 (%),2.05,2.0485175202156336,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Noise,Rank,21.10,21.095956873315362,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Noise,Δ BLEU-1,−0.70,-0.700415239485304,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Noise,95% CI,"[−2.44, 1.44]","[-2.4376452942272167, 1.4419432899103215]",Main/crossed_ci.csv,match
+BrainTranslator / Eye tracking,BLEU-1,7.94,7.936831962019984,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Eye tracking,Top-1 (%),2.39,2.3935309973045817,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Eye tracking,Rank,21.15,21.154986522911052,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Eye tracking,Δ BLEU-1,−0.27,-0.271749218663456,F/braintranslator/results_extended_30ep/*/metrics.json,match
+BrainTranslator / Eye tracking,95% CI,"[−2.22, 1.55]","[-2.224962594725631, 1.5529037578296505]",Main/crossed_ci.csv,match
+Caption / SpikeGPT,queries,"1,061",1061,C/spikegpt_shared/matched_design.json,match
+Caption / SpikeGPT,candidates,103,103,C/spikegpt_maps20/bootstrap_design.json,match
+Caption / SpikeGPT,checkpoints,1,1,C/spikegpt_shared/source_hashes.json,match
+Caption / BART,queries,602,602,F/bart_adapter/final/,match
+Caption / BART,candidates,51,51,F/bart_adapter/final/,match
+Caption / BART,seeds,5,5,F/bart_adapter/final/,match
+Caption / BrainTranslator,queries,371,371,F/braintranslator/results_extended_30ep/,match
+Caption / BrainTranslator,candidates,40,40,F/braintranslator/results_extended_30ep/,match
+Caption / BrainTranslator,seeds,5,5,F/braintranslator/results_extended_30ep/,match
+Caption / Flan-T5,queries,602,602,F/flan_routes/items.csv,match
+Caption / Flan-T5,candidates,51,51,F/flan_routes/items.csv,match
+Caption / Flan-T5,seeds,5,5,F/flan_routes/items.csv,match

@@ -1,0 +1,111 @@
+{
+ "seed": 312,
+ "rho": 0.01,
+ "amplitude": 1.8057089141843772,
+ "embedding": "facebook/bart-base pretrained shared input embeddings, mean BPE per lowercased train-vocab word with leading space",
+ "projection": "EA4 right inverse, initial alignment only",
+ "projection_sha256": "21ef8c770a9f0894b94814b83af52c43058f96ae45c83dd531bdae26447b21b5",
+ "embedding_sha256": "8286cea727b084cb0e97c5ce372fe8f2d1868d6115b05de649fce0e09d3dd683",
+ "unmasked_inverse_error": 4.312147158770203e-15,
+ "alignment": {
+  "train": {
+   "projection_cosine": 0.9996869341691345,
+   "relative_l2_error": 0.025021272922851834,
+   "projected_to_key_rms_ratio": 0.999512443014714,
+   "scaled_projected_to_key_rms_ratio": 1.8048285281898733
+  },
+  "val": {
+   "projection_cosine": 0.9997534656223457,
+   "relative_l2_error": 0.022204246771251955,
+   "projected_to_key_rms_ratio": 0.9996099436047232,
+   "scaled_projected_to_key_rms_ratio": 1.8050045858743913
+  },
+  "test": {
+   "projection_cosine": 0.999825845694915,
+   "relative_l2_error": 0.018662471019279363,
+   "projected_to_key_rms_ratio": 0.9997281517990746,
+   "scaled_projected_to_key_rms_ratio": 1.8052180354646612
+  }
+ },
+ "diagnostics": {
+  "train": {
+   "eeg": {
+    "base_variance": 0.6731153874394147,
+    "component_variance": 0.00679914532748349,
+    "covariance": -1.8797414318142592e-06,
+    "component_ratio": 0.009999999999727184,
+    "combined_variance_ratio": 0.010000055293495297,
+    "nuisance_cross_norm": 1.5860458234033723e-09
+   },
+   "shuffle": {
+    "base_variance": 0.6714429483938155,
+    "component_variance": 0.006806158830124169,
+    "covariance": -2.524480220103869e-06,
+    "component_ratio": 0.010034895376392966,
+    "combined_variance_ratio": 0.010034970077806358,
+    "nuisance_cross_norm": 0.004482069671679128
+   }
+  },
+  "val": {
+   "eeg": {
+    "base_variance": 0.6639903811058195,
+    "component_variance": 0.0033608299272354755,
+    "covariance": -7.98672561423971e-06,
+    "component_ratio": 0.005036073766964376,
+    "combined_variance_ratio": 0.005036194311293776,
+    "nuisance_cross_norm": 0.061308659121294455
+   },
+   "shuffle": {
+    "base_variance": 0.6646953380110057,
+    "component_variance": 0.003335076304190073,
+    "covariance": 6.48620993673075e-07,
+    "component_ratio": 0.00499240189177448,
+    "combined_variance_ratio": 0.004992392197094962,
+    "nuisance_cross_norm": 0.06208656285821582
+   }
+  },
+  "test": {
+   "eeg": {
+    "base_variance": 0.6232768211347355,
+    "component_variance": 0.003521616380663823,
+    "covariance": 3.5490928215295605e-06,
+    "component_ratio": 0.005618419207653661,
+    "combined_variance_ratio": 0.005618355582525476,
+    "nuisance_cross_norm": 0.07007654078559836
+   },
+   "shuffle": {
+    "base_variance": 0.6093525289698676,
+    "component_variance": 0.003506748024805274,
+    "covariance": 1.4508778291255195e-05,
+    "component_ratio": 0.005721946548645873,
+    "combined_variance_ratio": 0.00572167563972297,
+    "nuisance_cross_norm": 0.07129929824744738
+   }
+  }
+ },
+ "coverage": {
+  "train": {
+   "known_observed_slots": 38471,
+   "eligible_slots": 56454
+  },
+  "val": {
+   "known_observed_slots": 3413,
+   "eligible_slots": 9396
+  },
+  "test": {
+   "known_observed_slots": 3650,
+   "eligible_slots": 9773
+  }
+ },
+ "base_keys_sha256": "bb242edb9d356cbab25c1523a858abd8e1b84adf5c86940e043998dc8c428978",
+ "base_design_sha256": "e33a2d45d06cc3aaed499a71bd71cb8f68fe92b9c79b50f5e897cce29ffe5231",
+ "component_sha256": {
+  "train": "6b9757b19116ee6482cf5028096ba06f3f861f95fbb0d8c6c65804f607672594",
+  "val": "81523eb1a9290478c84963e7c0d9abd975949aa28358a12171c83228b1fb910f",
+  "test": "2a6e8c52ed6422c71c44e5e4919a47f3ca2d522419336c6428166aae8017cb7d"
+ },
+ "wrapper_sha256": "389bbfbedcfc54ca8de6ca594bebda9058fd76f19913b0edf818f3a236664a0a",
+ "source_sha256": "20df1dc0843bbf733f5c5d0ad731a0b62b828a464a02b237cd48efa2131a7a03",
+ "vocab_embeddings_sha256": "d42ffb4d81ab0944c48a9674a7ef346638f8c9324b519ff9d6803e63b37a89b8",
+ "alignment_parameters_sha256": "201d964a923f4a5c1e0262995c0ce5a80398d5f2c6ef6c10fedb5397f660cde5"
+}
