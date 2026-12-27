@@ -94,7 +94,7 @@ Unchanged: `controls/spikegpt/decision.py`, `controls/spikegpt/decision_policy.j
 - `baselines/setup.sh`, `baselines/patches/`: third-party code
 - `LICENSE`, `THIRD_PARTY_NOTICES.md`
 
-## Added later: `probes/template/injection_NR_TSR/`
+## `injection_NR_TSR/`
 
 Injection tests for NR and TSR, run after the scripts above had been copied. `y5_task.py` and `y9_task.py` are `y5.py` and `y9.py` with the reading
 task and the output folder as arguments; `y5_task.py` skips the reader-specific waveforms, and `y9_task.py` can stop after one condition for the replay check.

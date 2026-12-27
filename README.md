@@ -1,8 +1,10 @@
-# Does EEG-to-text read the EEG? Controls, probes and injection tests
+# Information, Not Models: Honest Controls for Auditing EEG-to-Text
 
-Anonymous code and results for a paper under review. The repository audits EEG-to-text generators and EEG probes with
-matched controls: every claim compares the true EEG with EEG of another sentence that has the same length and mask, and
-a known code is injected to show whether a method could have found word information at all.
+Anonymous code and results for a paper under review.
+
+This repository asks what the score gap between EEG and a control input measures.
+It contains matched controls for reading and listening EEG, probes that are checked
+with injected signals, and audits of four EEG-to-text generators and SemKey.
 
 ## Rebuild the tables
 
