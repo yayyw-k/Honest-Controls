@@ -30,7 +30,9 @@ for name in "${@:-eeg-to-text semkey}"; do for target in $name; do
       mkdir -p "$WORK"
       [[ -e "$WORK/semkey" ]] || ln -s "$HERE/SemKey" "$WORK/semkey" ;;
     spikegpt-backbone)
-      git clone --quiet https://github.com/ridgerchu/SpikeGPT "$HERE/SpikeGPT" ;;
+      git clone --quiet https://github.com/ridgerchu/SpikeGPT "$HERE/SpikeGPT"
+      mkdir -p "$HERE/spikegpt_eeg2text/code/external"
+      [[ -e "$HERE/spikegpt_eeg2text/code/external/SpikeGPT" ]] || ln -s ../../../SpikeGPT "$HERE/spikegpt_eeg2text/code/external/SpikeGPT" ;;
     *) echo "unknown target: $target" >&2; exit 2 ;;
   esac
   echo "ready: $target"

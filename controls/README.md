@@ -8,7 +8,7 @@
 | `spikegpt/y2.py` | trains the generator on noise and evaluates the 2 x 2 design | T07, T08 |
 | `decision_rules/y10.py` | false alarms and power of each decision rule, on the simulations of `listening/followup_v5.py R1` | T05, T12 |
 
-The `spikegpt/` scripts need code and weights that are not included:
+The `spikegpt/` scripts use the model code in `baselines/spikegpt_eeg2text/code/` and need weights that are not included:
 [baselines/spikegpt_eeg2text/README.md](../baselines/spikegpt_eeg2text/README.md).
 
 **Matched shuffle:** each query receives the EEG of a different sentence from the same participant and task, with the same

@@ -83,6 +83,15 @@ No formula, seed, threshold, model setting or data rule was changed. The changed
 
 Unchanged: `controls/spikegpt/decision.py`, `controls/spikegpt/decision_policy.json`, `data/listening/download_openneuro.py`, `evaluation/bart_bootstrap.py`, `evaluation/braintranslator_bootstrap.py`, `evaluation/semkey_crossed_bootstrap.py`, `evaluation/semkey_reaggregate.py`, `evaluation/spikegpt_matched_shuffle_f1.py`, `generators/semkey/r2_word_controls.py`, `generators/semkey/semkey_shuffle.py`, `listening/prepare_language.py`, `listening/trf_injection.py`, `controls/spikegpt/ee_frozen_hashes.json`.
 
+## `baselines/spikegpt_eeg2text/code/`
+
+The parts of the SpikeGPT-EEG2Text code that T01 and T06-T08 use: model, data, training, evaluation and one configuration.
+Comments, docstrings and messages were translated into English, the default configuration name became `configs/run2_film_only.yaml`,
+and `spikegpt_backbone.py` got a licence notice. The code is otherwise identical token by token, and the configuration has the same
+values. The two hash constants in `controls/spikegpt/ee_original.py` and `ee_continued.py` follow the translated files. The
+hash of the configuration in `ee_frozen_hashes.json` is a record of the original run and was not changed. These files are not
+counted in the table, and the experiments were not run again with them.
+
 ## New files
 
 - `paths.py`, `reviewed_hashes.json`, `listening/matched_source.sha256`, `probes/scaling/scaling_source.sha256`: locations and current hashes

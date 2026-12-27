@@ -5,8 +5,8 @@ the data (data/README.md) and usually one GPU, and they were NOT executed again 
 W is the working folder (`python paths.py WORK`). Set CUDA_VISIBLE_DEVICES to one free GPU before each command; scripts
 that start several runs themselves carry their GPU numbers inside and say so in their folder's README.
 """
-_NEEDS_SPIKEGPT = """# Not possible from this repository alone: the SpikeGPT-EEG2Text code and checkpoint are not included
-# (baselines/spikegpt_eeg2text/README.md). With SPIKEGPT_ROOT and SPIKEGPT_CKPT set:
+_NEEDS_SPIKEGPT = """# The SpikeGPT-EEG2Text code is in baselines/spikegpt_eeg2text/code; its checkpoints and the archived outputs that
+# some scripts check are not included (baselines/spikegpt_eeg2text/README.md). With those files in place:
 """
 _STAGE = "mkdir -p $W/stage $W/followup"
 _BART_DATA = """python data/zuco1/download_zuco1.py && python data/zuco1/extract.py SR

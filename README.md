@@ -59,7 +59,7 @@ they depend on, so editing one of those stops the next one on purpose.
 | T03 | reading probes | `probes/word/`, `probes/template/` |
 | T04, T21, T22, T31 | injection into the BART and Flan-T5 adapters | `injection/`, `generators/flan_t5/` |
 | T05, T12 | decision rules on simulated data | `listening/`, `controls/decision_rules/` |
-| T06, T07, T08 | SpikeGPT-based generator | `controls/spikegpt/` |
+| T06, T07, T08 | SpikeGPT-based generator | `controls/spikegpt/`, `baselines/spikegpt_eeg2text/` |
 | T09, T10, T11 | listening EEG | `listening/` |
 | T13, T14, T18 | word probes | `probes/word/` |
 | T15, T16, T17 | template probes | `probes/template/` |
@@ -74,11 +74,13 @@ they depend on, so editing one of those stops the next one on purpose.
 
 ## Limits
 
-- The code and checkpoint of the SpikeGPT-based generator are not included, so T06-T08 and its rows in T01 can be
-  rebuilt from stored results but not run again ([details](baselines/spikegpt_eeg2text/README.md)).
+- The code of the SpikeGPT-based generator is included, but its trained checkpoints are not. T06-T08 and its rows in T01 can
+  be rebuilt from stored results; the original runs cannot be repeated exactly without the checkpoints and the archived
+  outputs ([details](baselines/spikegpt_eeg2text/README.md)).
 - Generated sentences, sentence splits and word lists contain corpus text and are left out. Per-query numbers replace them.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). Three small patches contain lines of other projects and keep the terms of those projects:
+MIT, see [LICENSE](LICENSE). It does not cover the SpikeGPT-EEG2Text code in `baselines/spikegpt_eeg2text/code/`, which is
+included with the permission of its author, or the lines of other projects in that code and in three small patches:
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

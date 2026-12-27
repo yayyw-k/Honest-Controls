@@ -17,8 +17,8 @@ ROOT=_paths.SPIKEGPT_ROOT
 CK=_paths.SPIKEGPT_CKPT
 CFG=ROOT/'configs/run2_film_only.yaml'
 PY=_paths.PYTHON_LEGACY
-EXPECTED={'src/eval.py':'4de2bad660ad72ac290e1f851ab98eba83eb0f1e162d53447e5a8c5fd971cbd4',
-          'src/data/dataset.py':'417155ca2fdcddae734eb2e2a1457a3607237cb0884899a3cd04bb6d9d28508f'}
+EXPECTED={'src/eval.py':'f3a346c84e5bfdce4843451492bcf60af5a78bd412668dd1251db534b1314dc4',
+          'src/data/dataset.py':'00d810136555e3572892151b33f231a36374de288aaf73a023111934ebffea88'}
 FILELIST=['task1-SR-dataset.pickle','task2-NR-dataset.pickle','task2-NR-2.0-dataset.pickle']
 EXPECTED_COUNTS={'train':10842,'dev':1352,'test':1421}
 HIST={

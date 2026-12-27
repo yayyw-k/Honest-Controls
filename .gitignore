@@ -2,7 +2,10 @@
 /baselines/EEG-To-Text/
 /baselines/SemKey/
 /baselines/SpikeGPT/
-/baselines/spikegpt_eeg2text/code/
+/baselines/spikegpt_eeg2text/code/external/
+/baselines/spikegpt_eeg2text/code/data/
+/baselines/spikegpt_eeg2text/code/checkpoints/
+/baselines/spikegpt_eeg2text/code/results/
 __pycache__/
 *.pyc
 *.pt

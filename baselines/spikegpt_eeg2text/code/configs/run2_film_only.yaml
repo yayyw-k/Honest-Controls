@@ -1,0 +1,74 @@
+# =============================================================================
+# SpikeGPT-EEG2Text configuration of the audited model (backbone frozen, FiLM conditioning at every step)
+# -----------------------------------------------------------------------------
+# Relative paths start at this folder's parent (SPIKEGPT_ROOT in paths.py).
+# To evaluate a checkpoint, pass the configuration it was trained with (--config);
+# otherwise the state_dict keys do not match.
+# =============================================================================
+
+project:
+  name: spikegpt-eeg2text
+  seed: 312                      # same seed as Wang & Ji
+  output_dir: ./results
+  ckpt_dir: ./checkpoints
+
+# --- data ---
+data:
+  zuco_root: ./data/zuco
+  # task combination of Wang & Ji (SR v1.0 + NR v1.0 + NR v2.0)
+  task_combo: [SR_v1, NR_v1, NR_v2]
+  eeg_dim: 840                   # 8 frequency band x 105
+  split: [0.8, 0.1, 0.1]         # train / dev / test (by unique sentence)
+  max_eeg_len: 56                # maximum length of the word-level EEG sequence
+  max_text_len: 56               # maximum number of text tokens
+  eeg_norm: per_band             # global | per_band
+
+# --- model ---
+model:
+  backbone: spikegpt_216m
+  spikegpt:
+    n_layer: 18                  # 216M: 18 layers
+    n_embd: 768                  # 216M: d = 768
+    ctx_len: 1024
+    weights: ./external/SpikeGPT/SpikeGPT-216M.pth
+    tokenizer: ./external/SpikeGPT/20B_tokenizer.json
+    use_cuda_kernel: auto        # auto | true | false  (false: plain PyTorch)
+  eeg_encoder:                   # MTE: Multi-layer Transformer Encoder
+    n_layer: 2                   # Phase 1: 6 -> 2 (MTE capacity )
+    n_head: 8
+    d_ff: 1024                   # feed-forward size
+  conditioning: prefix           # the EEG embedding is given as a prefix
+  film: true                     # FiLM conditioning at every step; false = prefix only
+  lora:                          # low-rank adapters on the top blocks (not used here)
+    enable: false
+    n_top_blocks: 6              # only the top 6 blocks (12-17)
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    targets: [att, ffn]
+
+# --- training ---
+train:
+  batch_size: 32
+  num_epochs: 12
+  lr_encoder: 5.0e-5             # EEG encoder (trained from scratch)
+  lr_backbone: 1.0e-5            # SpikeGPT backbone (head etc.)
+  lr_lora: 3.0e-4               # LoRA adapters
+  weight_decay: 0.05
+  warmup_ratio: 0.05            # linear warmup over 5% of the steps, then cosine decay
+  grad_clip: 1.0                # gradient norm clipping
+  precision: bf16               # no GradScaler needed
+  device: cuda
+  freeze_backbone: true         # backbone frozen except the head; FiLM is trained
+  freeze_bottom_layers: null    # null = freeze the whole backbone
+  num_workers: 4
+  log_interval: 20              # log every N steps
+
+# --- evaluation ---
+eval:
+  teacher_forcing: [true, false] # both are measured (recommended by Jo et al.)
+  noise_scenarios: true          # four scenarios, EEG and random input
+  beam_size: 5
+  repetition_penalty: 5.0
+  no_repeat_ngram_size: 2
+  metrics: [bleu, rouge1, wer]
