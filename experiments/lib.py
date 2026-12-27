@@ -33,6 +33,18 @@ def pick(table, **keys):
     return hit[0]
 
 
+def gate_dose(table, **keys):
+    """Gate mark of a template: the smallest dose such that it and every larger tested dose are detected."""
+    doses = sorted((float(r["rho"]), r["detected"] == "True") for r in table
+                   if float(r["rho"]) > 0 and all(r[k] == v for k, v in keys.items()))
+    best = None
+    for rho, detected in reversed(doses):
+        if not detected:
+            break
+        best = rho
+    return "×" if best is None else "✓" if best == 0.001 else f"✓ ({100 * best:g}%)"
+
+
 def mean(values):
     values = list(values)
     return sum(values) / len(values)
@@ -65,8 +77,8 @@ def same(reported, value):
 class Table:
     """One table of the paper: every cell keeps the reported value, the recomputed value and the file it came from."""
 
-    def __init__(self, name, group, title, status="FINAL"):
-        self.name, self.group, self.title, self.status = name, group, title, status
+    def __init__(self, name, group, title):
+        self.name, self.group, self.title = name, group, title
         self.cells = []
 
     def _add(self, row, col, reported, value, src, check):
@@ -105,9 +117,6 @@ class Table:
         """A judgement or a definition, not a number."""
         self._add(row, col, reported, "", src, "definition")
 
-    def pending(self, row, col, why):
-        self._add(row, col, "PENDING", "", why, "PENDING")
-
     def check(self, expected=None):
         keys = [(c["row"], c["column"]) for c in self.cells]
         assert len(keys) == len(set(keys)), "duplicate cell"
@@ -121,8 +130,7 @@ class Table:
         return out
 
     def path(self):
-        suffix = "" if self.status == "FINAL" else "_" + self.status
-        return RESULTS / self.group / f"{self.name}{suffix}.csv"
+        return RESULTS / self.group / f"{self.name}.csv"
 
     def write(self):
         self.path().parent.mkdir(parents=True, exist_ok=True)
@@ -134,8 +142,6 @@ class Table:
 
     def show(self, verbose=False):
         print(f"{self.name}: {self.title}")
-        if self.status != "FINAL":
-            print(f"*** {self.status}: cells marked PENDING are not settled. Do not cite them. ***")
         cols = list(dict.fromkeys(c["column"] for c in self.cells))
         width = max(len(c["row"]) for c in self.cells)
         if verbose:

@@ -1,0 +1,33 @@
+{
+ "experiment": "Y5 time-domain oracle, frozen v3 1220",
+ "post_hoc": true,
+ "task": "TSR",
+ "seeds": [
+  20261222,
+  20261223,
+  20261224
+ ],
+ "rhos": [
+  0.001,
+  0.003,
+  0.01,
+  0.03
+ ],
+ "data": "original E-B TSR common keys and archived 20 donor maps; first 10 sorted subjects; raw path only",
+ "candidate_panel": "original master4 fixed disjoint 64-way blocks (seed 20261201), 9 other subjects mean",
+ "waveform": "per lowercased word; rank1 Gaussian 105-channel spatial vector times Gaussian 300-sample temporal vector filtered 0.5-15 Hz with original 4th-order Butterworth, 500Hz; support 0-600ms; shared or independently generated for each subject; sorted lexical vocabulary and subject order",
+ "dose": "per-subject calibration epochs from raw same-task occurrences outside ALL sentences in archived common keys (no shared train split in original template probe); pre-fixed minimum 64 calibration epochs each, otherwise STOP. Per-channel temporal variance averaged across calibration epochs; rho=comp/(base+comp) before downstream filtering, amplitude sqrt(rho/(1-rho)*base_var/code_var)",
+ "injection": "isolated epoch oracle added before original sentence-length zero-phase filter. Exploit linearity: embed waveform in zeros at the true fixation, filter full sentence-length component, baseline-correct and bin; add to original filtered FRP. Equivalent to independently injecting each target epoch into its original raw sentence then filtering; not simultaneous continuous multiple-word injection. No deconvolution.",
+ "normalization": "original master4 within-subject z over all common keys, identical for observed and each shuffled condition",
+ "null": "20 exact archived subjectwise bijective donor maps applied to injected data before templates, no recomputation of maps",
+ "metric": "top1 fractional ties; no bits. Observed minus donor-mean null",
+ "bootstrap": "5000 paired crossed subject x lexical-word-type x waveform seed (equal seed weight); natural reference has no waveform seed; fixed candidate panel and donor ensemble",
+ "bootstrap_seed": 20261215,
+ "decision": "95% CI lower>0 detected; minimum tested shared rho passing; subject-specific null is consistent with limitation of shared templates, not proof of absence",
+ "reference_sha256": "30a0bc71309243f7f5ace3c4f4a9be2b25270f6cf9d14b1e74e1950d6916b623",
+ "source_sha256": {
+  "frp_extract_matched.py": "0431760e423a863313afbe4db39086fd79da6384ad36a27a327fea6893c5cf60",
+  "master5_artifact_controls.py": "0c1066c6b1c851ab2836f497121561a8dfecce12eceae47bb177109307090607",
+  "y5_task.py": "0b4b43471102e0c9d4dd9c8bcc5efe0fb135f335387a0d280f765ed2c814a4cb"
+ }
+}

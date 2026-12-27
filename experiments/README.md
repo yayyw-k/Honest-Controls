@@ -9,7 +9,6 @@ Cell states:
 - **match**: the recomputed value rounds to the reported one.
 - **definition**: a classification that follows from the design, not from a number.
 - **not reported**: the table shows a dash.
-- **PENDING**: not settled; do not cite.
 - **DIFFERENT**: a mismatch.
 
 Each value is rounded once, from the unrounded number, half up.

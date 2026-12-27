@@ -53,6 +53,7 @@ python probes/template/eb_partial.py SR; python probes/template/eb_partial_calre
 python probes/template/x1.py                              # TSR, top-1 only"""
 _TEMPLATE_CONTROLS = """python probes/template/y5.py $W/followup/E_B_reading_floor/time_oracle_1220   # injected waveform, SR
 python probes/template/y9.py                              # shuffled labels before deconvolution"""
+_TEMPLATE_NR_TSR = """bash probes/template/injection_NR_TSR/run.sh              # injected waveform, NR and TSR; replays SR first, CPU only"""
 _LISTEN = """# Dryad files first (data/README.md), then
 python data/listening/download_openneuro.py ds004408 $W/reading/data/broderick stimuli && python data/listening/broderick_extract.py stim
 python data/listening/broderick_dryad_extract.py fwd; python data/listening/broderick_dryad_extract.py rev
@@ -82,8 +83,7 @@ python evaluation/spikegpt_matched_shuffle_f1.py $W/followup/spikegpt_shared"""
 RERUN = {
     "T01": "\n".join([_BART, _FLAN, _BT_DATA, _BT30, _SPIKE_SHARED, "python -m evaluation.crossed_bootstrap      # intervals, from results/"]),
     "T02": "# Classification of the designs in the other tables; nothing separate to run. See T06, T09, T12 and T15-T17.",
-    "T03": "\n".join([_MLP, _SIGN, _ZUCO2, _TEMPLATES, _TEMPLATE_CONTROLS,
-                      "# Gate cells of raw TSR and of deconvolved NR and TSR: the 0.1% injection was never run, so no command exists (PENDING)."]),
+    "T03": "\n".join([_MLP, _SIGN, _ZUCO2, _TEMPLATES, _TEMPLATE_CONTROLS, _TEMPLATE_NR_TSR]),
     "T04": _ROUTES + "\n" + _FLAN,
     "T05": _RULES,
     "T06": _SPIKE_SHARED,
@@ -105,9 +105,9 @@ python listening/followup_v5.py aggregate                 # writes R7; reports R
     "T12": _RULES,
     "T13": _MLP,
     "T14": _MLP + "\n" + _SIGN,
-    "T15": _FRP + "\n" + _TEMPLATE_CONTROLS,
+    "T15": "\n".join([_TEMPLATES, _TEMPLATE_CONTROLS, _TEMPLATE_NR_TSR]),
     "T16": _TEMPLATES + "\n" + _TEMPLATE_CONTROLS + "\nfor t in SR NR TSR; do python probes/sentence/reading_followup.py R13 --task $t; done",
-    "T17": _TEMPLATES + "\n" + _TEMPLATE_CONTROLS,
+    "T17": "\n".join([_TEMPLATES, _TEMPLATE_CONTROLS, _TEMPLATE_NR_TSR]),
     "T18": _RIDGE + "\n" + _ZUCO2,
     "T19": """python data/zuco1/frp_extract.py SR                       # needs the 5- and 10-epoch runs of T24 and T26
 (cd $W/reading && python $REPO/probes/sentence/matched_information_budget.py && python $REPO/probes/sentence/matched_information_budget_extended.py)

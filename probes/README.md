@@ -12,6 +12,7 @@
 | | `x1.py` | TSR, top-1 only | T03, T17 |
 | | `y5.py` | injected waveform, SR | T03, T15, T17 |
 | | `y9.py` | labels shuffled before deconvolution | T03, T15, T16, T17 |
+| | `injection_NR_TSR/run.sh` | the injections of `y5.py` and `y9.py` for TSR and NR | T03, T15, T17 |
 | `sentence/` | `matched_information_budget.py`, `..._extended.py`, `reading_followup.py R11` | sentence probe on the generators' inputs | T19 |
 | | `reading_followup.py R12`, `R13` | random channel sets, template bits | T30, T16 |
 | `scaling/` | `zuco_word_scaling_v2.py`, `r6_followup.py` | retrieval against the amount of training data | T20 |
@@ -23,4 +24,5 @@ Things to know before a new run:
 - `eb_partial.py`, `eb_partial_calrefs_v2.py`, `x1.py` and `y5.py` check the SHA-256 of `reading/results/master4_reading.json`,
   the output of `master5_artifact_controls.py reading`. A fresh output has another hash; compare it and update the constant.
 - The floor of the raw TSR template could not be obtained (T16 shows a dash).
-- The 0.1% waveform was injected for SR only. The gate cells of raw TSR and of deconvolved NR and TSR in T03 are therefore PENDING.
+- The waveform tests of NR and TSR were added post hoc, with rules fixed before the runs ([protocol](template/injection_NR_TSR/PROTOCOL.md)). Raw NR was not tested.
+- `injection_NR_TSR/run.sh` first replays SR and stops if the outputs of `y5.py` and `y9.py` are not reproduced.

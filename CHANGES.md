@@ -93,3 +93,10 @@ Unchanged: `controls/spikegpt/decision.py`, `controls/spikegpt/decision_policy.j
 - `generators/flan_t5/run_schedule.py`: replaces three controllers; order, pilot grid and selection rules are the same. On the stored pilot results it selects the stored schedules.
 - `baselines/setup.sh`, `baselines/patches/`: third-party code
 - `LICENSE`, `THIRD_PARTY_NOTICES.md`
+
+## Added later: `probes/template/injection_NR_TSR/`
+
+Injection tests for NR and TSR, run after the scripts above had been copied. `y5_task.py` and `y9_task.py` are `y5.py` and `y9.py` with the reading
+task and the output folder as arguments; `y5_task.py` skips the reader-specific waveforms, and `y9_task.py` can stop after one condition for the replay check.
+`compare.py` and `run.sh` are new. As for the other scripts, only locations and pinned hashes differ from the files that were run.
+The tests were not run again from this repository. These files are not counted in the table.

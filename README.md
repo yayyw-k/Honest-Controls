@@ -22,9 +22,6 @@ python -m evaluation.crossed_bootstrap    # 95% intervals of T01, T04 (no-code r
 python -m injection.rms_cosine            # T31
 ```
 
-**Three cells of T03 are PENDING:** the gate of the template rows raw TSR, deconvolved NR and deconvolved TSR. The 0.1%
-injection was never run for them. All other cells of T03 are final.
-
 ## Repeat the experiments
 
 1. `pip install -r requirements.txt` (Python 3.11). SemKey and SpikeGPT scripts use `requirements-legacy.txt` (Python 3.10).
@@ -57,7 +54,7 @@ they depend on, so editing one of those stops the next one on purpose.
 |---|---|---|
 | T01 | generators, EEG against controls | `generators/`, `controls/spikegpt/`, `evaluation/` |
 | T02 | what each control satisfies | definitions, `listening/`, `probes/template/` |
-| T03 | reading probes (3 gate cells **PENDING**) | `probes/word/`, `probes/template/` |
+| T03 | reading probes | `probes/word/`, `probes/template/` |
 | T04, T21, T22, T31 | injection into the BART and Flan-T5 adapters | `injection/`, `generators/flan_t5/` |
 | T05, T12 | decision rules on simulated data | `listening/`, `controls/decision_rules/` |
 | T06, T07, T08 | SpikeGPT-based generator | `controls/spikegpt/` |

@@ -1,5 +1,5 @@
 """Tables 1-5 (main text)."""
-from ..lib import SEEDS, Table, js, mean, pick, rows
+from ..lib import SEEDS, Table, gate_dose, js, mean, pick, rows
 
 X5 = "C/spikegpt_maps20/"
 EE = "C/spikegpt_shared/"
@@ -135,8 +135,7 @@ def t02():
 
 
 def t03():
-    """PENDING: three template gate cells (raw TSR, deconvolved NR and TSR). All other cells are settled."""
-    t = Table("T03", "Main", "Reading EEG: EEG − matched shuffle, within-sentence top-1 (pp)", status="PENDING")
+    t = Table("T03", "Main", "Reading EEG: EEG − matched shuffle, within-sentence top-1 (pp)")
     G, D, C, M = "Gate", "Δ top-1 (pp)", "95% CI", "Within ±2 pp"
     inside = lambda lo, hi: -0.02 < float(lo) and float(hi) < 0.02
 
@@ -185,25 +184,23 @@ def t03():
         t.flag(row, G, "✓", x["all_seed_sensitivity_passed"] == "True", f)
         body(row, d, ci, x["mean"], x["ci_low"], x["ci_high"], f)
         margin(row, "×", x["ci_low"], x["ci_high"], f)
-    untested = "no sensitivity test at the 0.1% dose for this reading task"
+    new = "E/template_injection_NR_TSR/"
     f = "E/template_injection/contrasts.csv"
     x = pick(rows(f), kind="natural", rho="0.0")
     row = "Template / SR / ZuCo 1.0 / raw"
-    t.flag(row, G, "✓", pick(rows(f), kind="shared", rho="0.001")["detected"] == "True", f)
+    t.eq(row, G, "✓", gate_dose(rows(f), kind="shared"), f)
     body(row, "+0.08", "[−0.60, 0.90]", x["mean"], x["ci_low"], x["ci_high"], f)
     t.dash(row, M)
-    f, row = "E/template_tsr/results.csv", "Template / TSR / ZuCo 1.0 / raw"
-    x = pick(rows(f), condition="raw_shuffle")
-    t.pending(row, G, untested)
-    body(row, "+0.22", "[−0.58, 1.09]", x["observed_minus_null"], x["ci_low"], x["ci_high"], f)
+    f, row = new + "raw_TSR/contrasts.csv", "Template / TSR / ZuCo 1.0 / raw"
+    x = pick(rows(f), kind="natural", rho="0.0")
+    t.eq(row, G, "✓", gate_dose(rows(f), kind="shared"), f)
+    body(row, "+0.22", "[−0.96, 1.70]", x["mean"], x["ci_low"], x["ci_high"], f)
     t.dash(row, M)
     for task, d, ci in (("SR", "+0.14", "[−0.60, 1.02]"), ("NR", "−0.12", "[−1.18, 1.23]"), ("TSR", "+0.75", "[−0.64, 2.59]")):
         f, row = f"E/template_label_null/{task}_contrasts.csv", f"Template / {task} / ZuCo 1.0 / dec."
         x = pick(rows(f), rho="0.0", metric="top1")
-        if task == "SR":
-            t.flag(row, G, "✓", pick(rows(f), rho="0.001", metric="top1")["detected"] == "True", f)
-        else:
-            t.pending(row, G, untested)
+        g = f if task == "SR" else f"{new}dec_{task}/contrasts.csv"
+        t.eq(row, G, "✓" if task == "SR" else "✓ (0.3%)", gate_dose(rows(g), metric="top1"), g)
         body(row, d, ci, x["mean"], x["ci_low"], x["ci_high"], f)
         t.dash(row, M)
     return t.check(60)

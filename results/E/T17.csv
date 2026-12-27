@@ -26,7 +26,7 @@ NR / dec.,Obs. − LP null 95% CI,"[−1.18, 1.23]","[-1.1808042635658944, 1.232
 TSR / raw,Observed (%),1.80,1.7968749999999998,E/template_tsr/results.csv,match
 TSR / raw,Floor (%),1.57,1.57421875,E/template_tsr/results.csv,match
 TSR / raw,Obs. − floor (pp),+0.22,0.22265625000000003,E/template_tsr/results.csv,match
-TSR / raw,Obs. − floor 95% CI,"[−0.58, 1.09]","[-0.58203125, 1.09375]",E/template_tsr/results.csv,match
+TSR / raw,Obs. − floor 95% CI,"[−0.96, 1.70]","[-0.9649162046370979, 1.7000595238095197]",E/template_injection_NR_TSR/raw_TSR/contrasts.csv,match
 TSR / raw,Obs. − LP null (pp),–,,,not reported
 TSR / raw,Obs. − LP null 95% CI,–,,,not reported
 TSR / dec.,Observed (%),2.27,2.265625,E/template_tsr/results.csv,match

@@ -1,0 +1,32 @@
+{
+ "post_hoc": true,
+ "tasks": [
+  "SR",
+  "NR",
+  "TSR"
+ ],
+ "source_sha256": {
+  "master5_artifact_controls.py": "0c1066c6b1c851ab2836f497121561a8dfecce12eceae47bb177109307090607",
+  "frp_deconv_matched.py": "2456afb71c68162ed18a01381643b0b4bf66098aa6386879b056167e5c5851a8",
+  "y9_task.py": "64666702d15a0f304489002a72fa4ceb720899eb29d4cd64f8073393716c42b0"
+ },
+ "donor_maps": 20,
+ "seed": 20261222,
+ "length_bins": "character count 1–3, 4–6, 7–9, 10+; within subject and common eligible stimulus occurrences; maximal lexical swaps; fixed maps across doses",
+ "scope": "permute occurrence identity and lexical label, not EEG, fixation timing, duration, covariates or event grouping; outside common scoring pool unchanged",
+ "deconv": "same original code and ridge; label not a design covariate. Re-solve identical normal equations for each 20 donor labels, verify equal beta, reuse corrected waveform (mathematically identical) and rebuild templates each map",
+ "positive": "TSR only, Y5 shared rank-one waveform construction, seeds 20261222–24; newly generated table from sorted full same-task lexical vocabulary; add at all measured fixations simultaneously before filter, sum overlaps, re-fit deconv and recompute ocular channel statistic; no timing re-detection after injection",
+ "calibration": "per subject, disjoint sentence texts outside common evaluation keys; continuous raw-signal and summed component variance averaged over sentences; shared code table and train amplitude only",
+ "rho": [
+  0.001,
+  0.003,
+  0.01
+ ],
+ "metrics": [
+  "top1",
+  "opposite-fold calibrated log-score"
+ ],
+ "bootstrap": "5000 crossed paired subjects x lexical word type; logscore conditional on fixed opposite-fold calibration; positive seeds crossed",
+ "decision": "paired observed minus mean donor null CI lower>0; no equivalence claim",
+ "limits": "scope restricted to eligible common occurrences and positive control; repeated solve rather than redundant identical waveform extraction; waveform family same as Y5 but table vocabulary may differ"
+}

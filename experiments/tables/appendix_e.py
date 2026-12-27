@@ -80,23 +80,30 @@ def t14():
 
 
 def t15():
-    t = Table("T15", "E", "Template probe sensitivity: matched − shuffled top-1 (pp) after a waveform injection")
-    f5, f9 = "E/template_injection/contrasts.csv", "E/template_label_null/SR_contrasts.csv"
+    t = Table("T15", "E", "Template probe sensitivity by reading task: matched − shuffled top-1 (pp) after a waveform injection")
+    f5, new = "E/template_injection/contrasts.csv", "E/template_injection_NR_TSR/"
+    label = "E/template_label_null/{}_contrasts.csv"
     doses = {"0 (natural)": "0.0", "0.1%": "0.001", "0.3%": "0.003", "1%": "0.01", "3%": "0.03"}
-    for row, kind, v in (
-            ("Shared / raw", "shared", "+0.08 [−0.60, 0.90]|+1.87* [0.84, 3.06]|+3.22* [1.98, 4.58]|+9.65* [7.27, 12.15]|+26.38* [22.28, 30.54]"),
-            ("Shared / dec.", "dec", "+0.14 [−0.60, 1.02]|+1.12* [0.22, 2.16]|+2.27* [1.13, 3.52]|+7.51* [5.26, 9.98]|"),
-            ("Reader-specific / raw", "subject_specific", "|+0.05 [−0.66, 0.87]|+0.08 [−0.62, 0.90]|+0.13 [−0.55, 0.93]|+0.14 [−0.53, 0.88]")):
+    # row, kind (None: deconvolved path), file with the injected doses, file with the natural dose, reported values
+    for row, kind, f, f0, v in (
+            ("SR / Shared / raw", "shared", f5, f5, "+0.08 [−0.60, 0.90]|+1.87* [0.84, 3.06]|+3.22* [1.98, 4.58]|+9.65* [7.27, 12.15]|+26.38* [22.28, 30.54]"),
+            ("SR / Shared / dec.", None, label.format("SR"), label.format("SR"), "+0.14 [−0.60, 1.02]|+1.12* [0.22, 2.16]|+2.27* [1.13, 3.52]|+7.51* [5.26, 9.98]|"),
+            ("SR / Reader-specific / raw", "subject_specific", f5, f5, "|+0.05 [−0.66, 0.87]|+0.08 [−0.62, 0.90]|+0.13 [−0.55, 0.93]|+0.14 [−0.53, 0.88]"),
+            ("TSR / Shared / raw", "shared", new + "raw_TSR/contrasts.csv", new + "raw_TSR/contrasts.csv",
+             "+0.22 [−0.96, 1.70]|+2.70* [0.77, 4.96]|+4.62* [2.10, 7.79]|+11.56* [7.54, 16.36]|+28.06* [21.40, 35.31]"),
+            ("NR / Shared / dec.", None, new + "dec_NR/contrasts.csv", label.format("NR"), "−0.12 [−1.18, 1.23]|+1.43 [−0.05, 3.30]|+2.32* [0.52, 4.47]|+6.87* [3.57, 10.96]|"),
+            ("TSR / Shared / dec.", None, new + "dec_TSR/contrasts.csv", label.format("TSR"), "+0.75 [−0.64, 2.59]|+1.69 [−0.02, 3.69]|+3.04* [0.97, 5.51]|+8.75* [4.99, 13.11]|")):
         for (dose, rho), s in zip(doses.items(), v.split("|")):
             if not s:
                 t.dash(row, dose + " Δ", dose + " 95% CI")
                 continue
             d, ci = s.split(" ", 1)
-            f = f9 if kind == "dec" else f5
-            x = pick(rows(f9), rho=rho, metric="top1") if kind == "dec" else pick(rows(f5), kind="natural" if rho == "0.0" else kind, rho=rho)
-            t.num(row, dose + " Δ", d, 100 * float(x["mean"]), f)
-            t.ci(row, dose + " 95% CI", ci, 100 * float(x["ci_low"]), 100 * float(x["ci_high"]), f)
-    return t.check(30)
+            g = f0 if rho == "0.0" else f
+            x = pick(rows(g), rho=rho, metric="top1") if kind is None else pick(rows(g), kind="natural" if rho == "0.0" else kind, rho=rho)
+            assert d.endswith("*") == (float(x["ci_low"]) > 0 or float(x["ci_high"]) < 0), (row, dose)
+            t.num(row, dose + " Δ", d, 100 * float(x["mean"]), g)
+            t.ci(row, dose + " 95% CI", ci, 100 * float(x["ci_low"]), 100 * float(x["ci_high"]), g)
+    return t.check(60)
 
 
 def t16():
@@ -128,7 +135,7 @@ def t17():
     for task, path, obs, floor, d, ci, lp, lp_ci in (
             ("SR", "raw", "1.69", "1.61", "+0.08", "[−0.60, 0.90]", None, None), ("SR", "dec.", "1.72", "1.55", "+0.16", "[−0.26, 0.55]", "+0.14", "[−0.60, 1.02]"),
             ("NR", "raw", "1.48", "1.53", "−0.05", "[−0.71, 0.63]", None, None), ("NR", "dec.", "1.56", "1.55", "+0.01", "[−0.66, 0.76]", "−0.12", "[−1.18, 1.23]"),
-            ("TSR", "raw", "1.80", "1.57", "+0.22", "[−0.58, 1.09]", None, None), ("TSR", "dec.", "2.27", "1.68", "+0.59", "[−0.30, 1.54]", "+0.75", "[−0.64, 2.59]")):
+            ("TSR", "raw", "1.80", "1.57", "+0.22", "[−0.96, 1.70]", None, None), ("TSR", "dec.", "2.27", "1.68", "+0.59", "[−0.30, 1.54]", "+0.75", "[−0.64, 2.59]")):
         f = "E/template_tsr/results.csv" if task == "TSR" else f"E/template_floor/{task}/results.csv"
         x = pick(rows(f), condition="raw_shuffle" if path == "raw" else "post_deconv_shuffle", metric="top1")
         row = f"{task} / {path}"
@@ -136,8 +143,8 @@ def t17():
         t.num(row, "Floor (%)", floor, 100 * float(x["null_mean"]), f)
         t.num(row, "Obs. − floor (pp)", d, 100 * float(x["observed_minus_null"]), f)
         lo, hi = x["ci_low"], x["ci_high"]
-        if row == "SR / raw":  # item-level scores exist for this row only, so its interval also resamples word types
-            f = "E/template_injection/contrasts.csv"
+        if row in ("SR / raw", "TSR / raw"):  # item-level scores exist for these rows only, so their intervals also resample word types
+            f = "E/template_injection/contrasts.csv" if task == "SR" else "E/template_injection_NR_TSR/raw_TSR/contrasts.csv"
             y = pick(rows(f), kind="natural", rho="0.0")
             assert abs(float(y["mean"]) - float(x["observed_minus_null"])) < 1e-9
             lo, hi = y["ci_low"], y["ci_high"]
