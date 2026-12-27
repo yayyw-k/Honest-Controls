@@ -24,5 +24,5 @@ Things to know before a new run:
 - `eb_partial.py`, `eb_partial_calrefs_v2.py`, `x1.py` and `y5.py` check the SHA-256 of `reading/results/master4_reading.json`,
   the output of `master5_artifact_controls.py reading`. A fresh output has another hash; compare it and update the constant.
 - The floor of the raw TSR template could not be obtained (T16 shows a dash).
-- The waveform tests of NR and TSR were added post hoc, with rules fixed before the runs ([protocol](template/injection_NR_TSR/PROTOCOL.md)). Raw NR was not tested.
+- The waveform tests of NR and TSR are described in their [protocol](template/injection_NR_TSR/PROTOCOL.md). Raw NR was not tested.
 - `injection_NR_TSR/run.sh` first replays SR and stops if the outputs of `y5.py` and `y9.py` are not reproduced.

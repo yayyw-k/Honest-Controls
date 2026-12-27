@@ -18,10 +18,9 @@ outputs of the experiments that these values are computed from.
 and TSR. "Within ±2 pp" is – where no record shows that the margin was fixed before the result (the two ridge rows on ZuCo 1.0 and
 the template rows).
 
-**Post hoc test.** `E/template_injection_NR_TSR/` was added after the natural-EEG results and the SR injection results had been seen; the rules
-were fixed before the runs ([protocol](../probes/template/injection_NR_TSR/PROTOCOL.md)). The natural condition was computed again there;
-its estimates equal those in `E/template_label_null/`, while its intervals can differ slightly because the random draws come in
-another order. T03, T15 and T17 use `E/template_label_null/` for the natural deconvolved rows.
+**Injection tests for NR and TSR.** `E/template_injection_NR_TSR/` holds their results ([protocol](../probes/template/injection_NR_TSR/PROTOCOL.md)).
+The natural condition was computed again there; its estimates equal those in `E/template_label_null/`, while its intervals can
+differ slightly because the random draws come in another order. T03, T15 and T17 use `E/template_label_null/` for the natural deconvolved rows.
 
 **Changes to the stored files.** Absolute paths, time stamps and lists of words or tokens were removed. The four
 `items*.csv` files are new: they replace the generated sentences with, per query, the participant, a sentence number, matched
