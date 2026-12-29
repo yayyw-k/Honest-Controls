@@ -1,6 +1,10 @@
 # Honest Controls for EEG-to-Text Decoding
 
-Anonymous code and results for a paper under review.
+Beomjun Kim¹\*, Yewon Kim¹\*, Hoonki Lee², Sangyeob Kim¹†
+
+¹ Yonsei University, ² Agency for Defense Development. \* Equal contribution. † Corresponding author.
+
+Code and results for the paper.
 
 This repository asks what the score gap between EEG and a control input measures.
 It contains matched controls for reading and listening EEG, probes that are checked
