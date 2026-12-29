@@ -103,6 +103,16 @@ counted in the table, and the experiments were not run again with them.
 - `baselines/setup.sh`, `baselines/patches/`: third-party code
 - `LICENSE`, `THIRD_PARTY_NOTICES.md`
 
+## `generators/substitution/`
+
+Five more BART seeds and the tests with the input replaced at test time, added after the scripts above had been copied. `run_first_seeds.py` and
+`run_later_seeds.py` differ from the files that were run only in locations, file names in messages and pinned hashes. `train_later_seeds.py` is the
+training call of the original script without the encoder probe that followed it. `PROTOCOL.md` is an English translation of the original plans.
+The experiments were not run again from this repository. These files are not counted in the table.
+
+With them, T01 changed from five to ten BART seeds and gained the rows for inputs replaced at test time and for the SpikeGPT-based generator
+retrained on noise. The marks of T02 and the units in T29 follow the final version of the paper.
+
 ## `injection_NR_TSR/`
 
 Injection tests for NR and TSR, run after the scripts above had been copied. `y5_task.py` and `y9_task.py` are `y5.py` and `y9.py` with the reading

@@ -1,10 +1,10 @@
 row,column,value,recomputed,source,check
 BART / Flan-T5 adapter,Held-out units,"602 queries, 51 sentences, 12 subjects",602; 51; 12,F/bart_adapter/items.csv,match
-BART / Flan-T5 adapter,Replication,5 seeds,5,F/flan_routes/results.csv,match
-BART / Flan-T5 adapter,Contrast,retrain,,design of the experiment,definition
+BART / Flan-T5 adapter,Replication,10 / 5 seeds,10; 5,F/bart_adapter/; F/flan_routes/results.csv,match
+BART / Flan-T5 adapter,Contrast,retrain; substitute,,design of the experiment,definition
 BrainTranslator,Held-out units,"371 queries, 40 sentences",371; 40,F/braintranslator/results_extended_30ep/,match
 BrainTranslator,Replication,"5 seeds, 2 schedules",5; 2,F/braintranslator/,match
-BrainTranslator,Contrast,retrain,,design of the experiment,definition
+BrainTranslator,Contrast,retrain; substitute (30 epochs only),,design of the experiment,definition
 SpikeGPT-based generator,Held-out units,"1,061 eligible of 1,421; 103 references",1061; 1421; 103,C/spikegpt_shared/matched_design.json,match
 SpikeGPT-based generator,Replication,"1 checkpoint, 20 maps",1; 20,C/spikegpt_maps20/summary.json,match
 SpikeGPT-based generator,Contrast,substitute,,design of the experiment,definition
@@ -15,7 +15,7 @@ SpikeGPT noise retraining,Contrast,retrain,,design of the experiment,definition
 "SemKey, strict / relaxed",Replication,"1 checkpoint, 20 maps",1; 20,H/semkey_strict_20maps/summary.json,match
 "SemKey, strict / relaxed",Contrast,substitute,,design of the experiment,definition
 Injection into adapters,Held-out units,602 queries,602,F/bart_adapter/final/,match
-Injection into adapters,Replication,5 seeds,5,F/bart_routes/summary.json,match
+Injection into adapters,Replication,5 seeds (Key: 3),5; 3,F/bart_routes/summary.json; F/key_dose/summary.json,match
 Injection into adapters,Contrast,retrain,,design of the experiment,definition
 Ridge / MLP word probes,Held-out units,"3,650 slots, 51 sentences",3650; 51,E/word_linear/design.json,match
 Ridge / MLP word probes,Replication,1 / 3 seeds,1; 3,E/word_mlp/design.json,match

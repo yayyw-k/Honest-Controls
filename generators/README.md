@@ -7,6 +7,8 @@
 | | `y7.py GPU` | 10 epochs with and without injection, 5 seeds | T24 |
 | `flan_t5/` | `run_schedule.py x3`, `x3b`, `y3` | Flan-T5 adapter: schedule, 3 seeds, 2 more seeds | T01, T04, T22, T23 |
 | `braintranslator/` | `run_required_5ep_group.sh`, `run_gpu.sh` | BrainTranslator, 5 and 30 epochs | T01, T25, T26 |
+| `substitution/` | `train_later_seeds.py` | BART adapter, five more seeds, 5 inputs | T01 |
+| | `run_later_seeds.py`, `run_first_seeds.py` | models trained on EEG, input replaced at test time ([protocol](substitution/PROTOCOL.md)) | T01 |
 | `semkey/` | `semkey_shuffle.py`, `semkey_followup.py` | SemKey with one matched donor map | T27, T28 |
 | | `y1.py`, `y1b.py`, `y8.py` | 20 strict maps, 20 relaxed maps, by sentence length | T28 |
 | | `r2_word_controls.py`, `r2_epoch_audit.py` | optional word intervals, training history | not in a table |

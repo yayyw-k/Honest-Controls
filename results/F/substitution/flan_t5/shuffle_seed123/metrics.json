@@ -1,0 +1,29 @@
+{
+ "mode": "shuffle",
+ "seed": 123,
+ "epochs": 3,
+ "teacher_forcing_eval": false,
+ "bleu1": 12.374392220421393,
+ "token_f1": 0.1332356321223029,
+ "retrieval_top1": 0.022425249169435217,
+ "retrieval_mean_rank": 25.580564784053156,
+ "retrieval_candidates": 51,
+ "test_samples": 602,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 4.115661585508888,
+   "val_loss": 3.351422521803114
+  },
+  {
+   "epoch": 2,
+   "train_loss": 3.307962416416377,
+   "val_loss": 3.2855098181300693
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.969813778625792,
+   "val_loss": 3.313553068372938
+  }
+ ]
+}

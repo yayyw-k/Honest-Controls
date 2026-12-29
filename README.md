@@ -1,4 +1,4 @@
-# Information, Not Models: Honest Controls for Auditing EEG-to-Text
+# Honest Controls for EEG-to-Text Decoding
 
 Anonymous code and results for a paper under review.
 
@@ -52,25 +52,27 @@ they depend on, so editing one of those stops the next one on purpose.
 
 ## Tables
 
-| Table | Content | Code |
-|---|---|---|
-| T01 | generators, EEG against controls | `generators/`, `controls/spikegpt/`, `evaluation/` |
-| T02 | what each control satisfies | definitions, `listening/`, `probes/template/` |
-| T03 | reading probes | `probes/word/`, `probes/template/` |
-| T04, T21, T22, T31 | injection into the BART and Flan-T5 adapters | `injection/`, `generators/flan_t5/` |
-| T05, T12 | decision rules on simulated data | `listening/`, `controls/decision_rules/` |
-| T06, T07, T08 | SpikeGPT-based generator | `controls/spikegpt/`, `baselines/spikegpt_eeg2text/` |
-| T09, T10, T11 | listening EEG | `listening/` |
-| T13, T14, T18 | word probes | `probes/word/` |
-| T15, T16, T17 | template probes | `probes/template/` |
-| T19 | sentence probe next to generator scores | `probes/sentence/`, `generators/` |
-| T20 | amount of training data | `probes/scaling/` |
-| T23 | choice of the Flan-T5 schedule | `generators/flan_t5/` |
-| T24 | longer BART training | `generators/bart/`, `injection/bart/` |
-| T25, T26 | BrainTranslator, 5 and 30 epochs | `generators/braintranslator/` |
-| T27, T28 | SemKey | `generators/semkey/` |
-| T29 | units and repeats of every experiment | `experiments/tables/` |
-| T30 | eye channels removed | `probes/ocular/` |
+The scripts use the names T01 to T31. The second column gives the table number in the paper, in the same order.
+
+| Table | In the paper | Content | Code |
+|---|---|---|---|
+| T01 | 2 | generators, EEG against controls: input replaced at test time, or one model per input | `generators/`, `generators/substitution/`, `controls/spikegpt/`, `evaluation/` |
+| T02 | 1 | what each control satisfies | definitions, `listening/`, `probes/template/` |
+| T03 | 12 | reading probes | `probes/word/`, `probes/template/` |
+| T04, T21, T22, T31 | 22; 23; 24; 25 | injection into the BART and Flan-T5 adapters | `injection/`, `generators/flan_t5/` |
+| T05, T12 | 3; 11 | decision rules on simulated data | `listening/`, `controls/decision_rules/` |
+| T06, T07, T08 | 5; 6; 7 | SpikeGPT-based generator | `controls/spikegpt/`, `baselines/spikegpt_eeg2text/` |
+| T09, T10, T11 | 8; 9; 10 | listening EEG | `listening/` |
+| T13, T14, T18 | 13, 14; 15; 17 | word probes | `probes/word/` |
+| T15, T16, T17 | 16; 18; 19 | template probes | `probes/template/` |
+| T19 | 26 | sentence probe next to generator scores | `probes/sentence/`, `generators/` |
+| T20 | 20 | amount of training data | `probes/scaling/` |
+| T23 | 27 | choice of the Flan-T5 schedule | `generators/flan_t5/` |
+| T24 | 30 | longer BART training | `generators/bart/`, `injection/bart/` |
+| T25, T26 | 28; 29 | BrainTranslator, 5 and 30 epochs | `generators/braintranslator/` |
+| T27, T28 | 31; 32 | SemKey | `generators/semkey/` |
+| T29 | 4 | units and repeats of every experiment | `experiments/tables/` |
+| T30 | 21 | eye channels removed | `probes/ocular/` |
 
 ## Limits
 

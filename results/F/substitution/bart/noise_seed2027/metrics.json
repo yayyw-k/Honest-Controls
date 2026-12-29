@@ -1,0 +1,13 @@
+{
+ "mode": "noise",
+ "seed": 2027,
+ "epochs": 1,
+ "teacher_forcing_eval": false,
+ "bleu1": 15.305637418005514,
+ "token_f1": 0.1504599110698788,
+ "retrieval_top1": 0.019933554817275746,
+ "retrieval_mean_rank": 25.95016611295681,
+ "retrieval_candidates": 51,
+ "test_samples": 602,
+ "history": []
+}

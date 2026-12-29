@@ -1,7 +1,9 @@
-"""Crossed bootstrap intervals of Table 1, the no-code row of Table 4 and the top-1 column of Table 6.
+"""Crossed bootstrap intervals of T01, the no-code row of T04 and the top-1 column of T06.
 
 Participants, reference sentences and training seeds are resampled with replacement; every input uses the same draw.
 The SpikeGPT-based generator has one checkpoint, so it has no seed axis, and its shuffle is the mean over 20 donor maps.
+"BART" is the first five training seeds, "BART, later seeds" the other five and "BART, ten seeds" all ten. "..., substitution":
+models trained on EEG that receive the other input at test time only.
 100,000 draws, numpy default_rng(0), restarted for each generator; 2.5 and 97.5 percentiles. CPU, under a minute.
 
     python -m evaluation.crossed_bootstrap            recompute and compare with results/Main/crossed_ci.csv
@@ -19,6 +21,7 @@ from paths import RESULTS  # noqa: E402
 
 EXTRA = 2_000  # spare draws, used when a draw selects no query
 SEEDS = [42, 123, 312, 2026, 3407]
+LATER_SEEDS = [101, 503, 907, 1613, 2027]
 MAPS = range(20261217, 20261237)
 LABEL = dict(shuffle="Shuffle", noise="Noise", zero_length="Length only", eye="Eye tracking")
 
@@ -34,6 +37,12 @@ def load(path, inputs, seeds, pad):
     keys = [k for k, _ in table[seeds[0], inputs[0]]]
     assert all([k for k, _ in table[s, m]] == keys for s in seeds for m in inputs)
     return keys, np.array([[[x for _, x in table[s, m]] for m in inputs] for s in seeds], float)
+
+
+def join(parts, axis):
+    """Joins arrays of load() that hold the same queries, along the seeds (0) or the inputs (1)."""
+    assert all(k == parts[0][0] for k, _ in parts)
+    return parts[0][0], np.concatenate([a for _, a in parts], axis)
 
 
 def bootstrap(A, keys, draws):
@@ -76,6 +85,22 @@ def run(draws):
             add(family, "EEG - " + LABEL[m], "BLEU-1", point[0, 0] - point[j, 0], V[:, 0, 0] - V[:, j, 0])
         if family == "BART":
             add(family, "EEG - Shuffle", "Top-1", point[0, 1] - point[1, 1], V[:, 0, 1] - V[:, 1, 1])
+    first, later = [str(s) for s in SEEDS], [str(s) for s in LATER_SEEDS]
+    old, new = load("F/bart_adapter/items.csv", adapter, first, False), load("F/bart_adapter/items_later_seeds.csv", adapter, later, False)
+    ten = join([old, new], 0)
+    for family, (keys, A) in (("BART, later seeds", new), ("BART, ten seeds", ten)):
+        point, V = bootstrap(A, keys, draws)
+        for j, m in enumerate(adapter[1:], 1):
+            add(family, "EEG - " + LABEL[m], "BLEU-1", point[0, 0] - point[j, 0], V[:, 0, 0] - V[:, j, 0])
+    other = ["shuffle", "noise"]
+    for family, eeg, folder, seeds, pad in (
+            ("BART", (ten[0], ten[1][:, :1]), "bart", first + later, False),
+            ("Flan-T5", load("F/flan_routes/items.csv", ["eeg"], first, False), "flan_t5", first, False),
+            ("BrainTranslator", load("F/braintranslator/items_30ep.csv", ["eeg"], first, True), "braintranslator", first, True)):
+        keys, A = join([eeg, load(f"F/substitution/{folder}/items.csv", other, seeds, pad)], 1)
+        point, V = bootstrap(A, keys, draws)
+        for j, m in enumerate(other, 1):
+            add(family + ", substitution", "EEG - " + LABEL[m], "BLEU-1", point[0, 0] - point[j, 0], V[:, 0, 0] - V[:, j, 0])
     keys, A = load("C/spikegpt_shared/items.csv", ["eeg", "noise"] + [f"shuffle_{s}" for s in MAPS], [None], True)
     point, V = bootstrap(A, keys, draws)
     for i, metric in enumerate(("BLEU-1", "Top-1")):
@@ -96,7 +121,7 @@ def main():
         s = stored[r["family"], r["contrast"], r["metric"]]
         gap = max(abs(r[k] - float(s[k])) for k in ("difference", "ci_low", "ci_high"))
         worst = max(worst, gap)
-        print(f"{r['family']:16s} {r['contrast']:24s} {r['metric']:7s} {r['difference']:+.4f} [{r['ci_low']:+.4f}, {r['ci_high']:+.4f}]")
+        print(f"{r['family']:30s} {r['contrast']:24s} {r['metric']:7s} {r['difference']:+.4f} [{r['ci_low']:+.4f}, {r['ci_high']:+.4f}]")
     if a.draws != 100_000:
         return 0
     print(f"largest gap to the stored values: {worst:.2e}")

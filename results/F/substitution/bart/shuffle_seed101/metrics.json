@@ -1,0 +1,13 @@
+{
+ "mode": "shuffle",
+ "seed": 101,
+ "epochs": 1,
+ "teacher_forcing_eval": false,
+ "bleu1": 15.152372865364658,
+ "token_f1": 0.15427836771156123,
+ "retrieval_top1": 0.02574750830564784,
+ "retrieval_mean_rank": 24.973421926910298,
+ "retrieval_candidates": 51,
+ "test_samples": 602,
+ "history": []
+}

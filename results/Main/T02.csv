@@ -3,17 +3,17 @@ Noise at test time,R1,×,,follows from the definition of the control,definition
 Noise at test time,R2,✓,,follows from the definition of the control,definition
 Noise at test time,R3,✓,,follows from the definition of the control,definition
 Shuffle → subtract,R1,✓,,follows from the definition of the control,definition
-Shuffle → subtract,R2,×,,follows from the definition of the control,definition
+Shuffle → subtract,R2,✓,,follows from the definition of the control,definition
 Shuffle → subtract,R3,×,,follows from the definition of the control,definition
 Deconvolve → shuffle,R1,✓,,follows from the definition of the control,definition
 Deconvolve → shuffle,R2,✓,,follows from the definition of the control,definition
-Deconvolve → shuffle,R3,∼,,follows from the definition of the control,definition
+Deconvolve → shuffle,R3,?,,follows from the definition of the control,definition
 Matched shuffle,R1,✓,,follows from the definition of the control,definition
-Matched shuffle,R2,∼,,follows from the definition of the control,definition
+Matched shuffle,R2,✓,,follows from the definition of the control,definition
 Matched shuffle,R3,∼,,follows from the definition of the control,definition
 Subtract → shuffle,R1,✓,,follows from the definition of the control,definition
 Subtract → shuffle,R2,✓,,follows from the definition of the control,definition
-Subtract → shuffle,R3,✓,,follows from the definition of the control,definition
+Subtract → shuffle,R3,∼,,follows from the definition of the control,definition
 Nested comparison,R1,✓,,follows from the definition of the control,definition
 Nested comparison,R2,✓,,follows from the definition of the control,definition
 Nested comparison,R3,✓,,follows from the definition of the control,definition

@@ -11,6 +11,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 from paths import RESULTS  # noqa: E402
 
 SEEDS = [42, 123, 312, 2026, 3407]
+LATER_SEEDS = [101, 503, 907, 1613, 2027]  # BART adapter only
 DASH = "–"
 
 

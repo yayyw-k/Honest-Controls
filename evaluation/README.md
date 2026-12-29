@@ -12,5 +12,5 @@
 Only `crossed_bootstrap.py` runs from this repository as it is. The others read generated sentences or per-query files with
 corpus text, which are not included.
 
-**Intervals of T01.** Participants, sentences and seeds are drawn with replacement, 100,000 draws, `numpy.random.default_rng(0)`,
+**Intervals of T01.** Each family uses its own seeds: ten for BART, five for Flan-T5 and BrainTranslator. Participants, sentences and seeds are drawn with replacement, 100,000 draws, `numpy.random.default_rng(0)`,
 the same draw for every input. The SpikeGPT-based generator has one checkpoint and therefore no seed axis.

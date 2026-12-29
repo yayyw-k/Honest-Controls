@@ -4,7 +4,7 @@ import re
 from ..lib import Table, js, pick, rows, text
 from .appendix_d import LD, LT, RULES
 from .appendix_f import BT30, ROUTES
-from .main import BART, EE, FLAN, X5, runs
+from .main import BART, EE, FLAN, X5, bart_runs, runs
 
 SK = "H/semkey_strict/"
 
@@ -107,12 +107,13 @@ def t29():
     row, m = "BART / Flan-T5 adapter", runs(BART + "final/", "eeg")
     subjects = len({r["subject"] for r in rows(BART + "items.csv")})
     unit(row, H, "602 queries, 51 sentences, 12 subjects", [m[0]["test_samples"], m[0]["retrieval_candidates"], subjects], BART + "items.csv")
-    unit(row, REP, "5 seeds", [len({r["seed"] for r in rows(FLAN + "results.csv") if r["route"] == "natural"})], FLAN + "results.csv")
-    contrast(row, "retrain")
+    unit(row, REP, "10 / 5 seeds", [len({r["seed"] for r in bart_runs("eeg")}), len({r["seed"] for r in rows(FLAN + "results.csv") if r["route"] == "natural"})],
+         BART + "; " + FLAN + "results.csv")
+    contrast(row, "retrain; substitute")
     row, m = "BrainTranslator", runs(BT30, "eeg")
     unit(row, H, "371 queries, 40 sentences", [m[0]["test_samples"], m[0]["candidates"]], BT30)
     unit(row, REP, "5 seeds, 2 schedules", [len(m), 2], "F/braintranslator/")
-    contrast(row, "retrain")
+    contrast(row, "retrain; substitute (30 epochs only)")
     row, n_ref = "SpikeGPT-based generator", js(X5 + "bootstrap_design.json")["n_normalized_references"]
     d = js(EE + "matched_design.json")
     unit(row, H, "1,061 eligible of 1,421; 103 references", [d["eligible"], js(EE + "matched_design.json")["n"], n_ref], EE + "matched_design.json")
@@ -129,7 +130,7 @@ def t29():
     contrast(row, "substitute")
     row = "Injection into adapters"
     unit(row, H, "602 queries", [runs(BART + "final/", "eeg")[0]["test_samples"]], BART + "final/")
-    unit(row, REP, "5 seeds", [len(js(ROUTES + "summary.json")["seeds"])], ROUTES + "summary.json")
+    unit(row, REP, "5 seeds (Key: 3)", [len(js(ROUTES + "summary.json")["seeds"]), len(js("F/key_dose/summary.json")["seeds"])], ROUTES + "summary.json; F/key_dose/summary.json")
     contrast(row, "retrain")
     row, w = "Ridge / MLP word probes", js("E/word_linear/design.json")
     unit(row, H, "3,650 slots, 51 sentences", [w["n_slots"]["test"], w["n_sentences"]["test"]], "E/word_linear/design.json")

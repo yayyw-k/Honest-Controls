@@ -1,11 +1,13 @@
 """Tables 1-5 (main text)."""
-from ..lib import SEEDS, Table, gate_dose, js, mean, pick, rows
+from ..lib import LATER_SEEDS, SEEDS, Table, gate_dose, js, mean, pick, rows
 
 X5 = "C/spikegpt_maps20/"
 EE = "C/spikegpt_shared/"
 BART = "F/bart_adapter/"
 FLAN = "F/flan_routes/"
 BT = "F/braintranslator/results_extended_30ep/"
+SUB = "F/substitution/"
+NOISE = "C/spikegpt_noise_training/"
 CROSSED = "Main/crossed_ci.csv"
 
 
@@ -25,18 +27,24 @@ def crossed(family, contrast, metric="BLEU-1"):
     return r["ci_low"], r["ci_high"]
 
 
-def runs(folder, mode):
-    return [js(f"{folder}{mode}_seed{s}/metrics.json") for s in SEEDS]
+def runs(folder, mode, seeds=SEEDS):
+    return [js(f"{folder}{mode}_seed{s}/metrics.json") for s in seeds]
+
+
+def bart_runs(mode):
+    """All ten training seeds of the BART adapter."""
+    return runs(BART + "final/", mode) + runs(BART + "later_seeds/", mode, LATER_SEEDS)
 
 
 def t01():
-    t = Table("T01", "Main", "Generator audit: true EEG against control inputs")
+    t = Table("T01", "Main", "Generators on EEG and on control inputs: input substituted at test time, or a separate model per input")
+    S, R = "Substitution / ", "Retraining / "
     top = spikegpt_top1()
     q = js(X5 + "summary.json")["results"]["False"]["BLEU-1"]
     ee = js(EE + "summary.json")["primary_bleu1_delta_pp"]
     for name, bleu, top1, k, b in (("EEG", "7.61", "0.48", "eeg", "eeg"), ("Shuffle", "7.44", "0.42", "shuffle", "shuffle_mean"),
-                                   ("Noise (test time only)", "0.32", "1.22", "noise", "noise")):
-        row = "SpikeGPT / " + name
+                                   ("Noise", "0.32", "1.22", "noise", "noise")):
+        row = S + "SpikeGPT / " + name
         t.num(row, "BLEU-1", bleu, q[b], X5 + "summary.json")
         t.num(row, "Top-1 (%)", top1, top[k], EE + "items.csv")
         t.dash(row, "Rank")
@@ -49,8 +57,8 @@ def t01():
             t.num(row, "Δ BLEU-1", "+7.29*", ee["real_minus_noise"], EE + "summary.json")
             t.ci(row, "95% CI", "[5.92, 8.77]", *crossed("SpikeGPT", "EEG - Noise"), CROSSED)
 
-    def family(label, load, spec, rank, src):
-        """spec rows: input name, mode, BLEU-1, top-1, rank, delta, CI."""
+    def family(label, load, spec, rank, src, contrasts):
+        """spec rows: input name, mode, BLEU-1, top-1, rank, delta, CI. contrasts: family name in crossed_ci.csv."""
         eeg = mean(r["bleu1"] for r in load("eeg"))
         for name, mode, bleu, top1, rk, delta, ci in spec:
             row, runs_ = f"{label} / {name}", load(mode)
@@ -61,59 +69,93 @@ def t01():
                 t.dash(row, "Δ BLEU-1", "95% CI")
                 continue
             t.num(row, "Δ BLEU-1", delta, eeg - mean(r["bleu1"] for r in runs_), src)
-            t.ci(row, "95% CI", ci, *crossed(label, f"EEG - {name}"), CROSSED)
-
-    family("BART", lambda m: runs(BART + "final/", m), [
-        ("EEG", "eeg", "14.11", "2.11", "25.58", None, None),
-        ("Shuffle", "shuffle", "14.22", "1.93", "25.60", "−0.11", "[−1.18, 0.95]"),
-        ("Noise", "noise", "14.83", "2.14", "24.90", "−0.73", "[−2.14, 0.65]"),
-        ("Length only", "zero_length", "15.46", "3.17", "22.54", "−1.36", "[−3.25, 0.67]"),
-        ("Eye tracking", "eye", "15.69", "4.00", "22.75", "−1.59*", "[−3.04, −0.05]"),
-    ], "retrieval_mean_rank", BART + "final/*/metrics.json")
+            t.ci(row, "95% CI", ci, *crossed(contrasts, f"EEG - {name}"), CROSSED)
 
     stored = [r for r in rows(FLAN + "results.csv") if r["route"] == "natural"]
 
     def flan(mode):
-        out = [dict(bleu1=float(r["bleu1"]), retrieval_top1=float(r["retrieval_top1"]), mean_rank=float(r["mean_rank"]))
+        out = [dict(bleu1=float(r["bleu1"]), retrieval_top1=float(r["retrieval_top1"]), retrieval_mean_rank=float(r["mean_rank"]))
                for r in stored if r["mode"] == mode]
         assert len(out) == 5
         return out
 
-    family("Flan-T5", flan, [
+    # One model trained on EEG; the other inputs are given at test time only. The EEG rows are the EEG runs of the lower part.
+    def replaced(folder, seeds, eeg):
+        return lambda mode: eeg(mode) if mode == "eeg" else runs(SUB + folder, mode, seeds)
+
+    replay = js(SUB + "replay_check.json")
+    assert all(g["ok"] and g["rows_different"] == 0 for f in replay.values() for g in f.values())
+    family(S + "BART", replaced("bart/", SEEDS + LATER_SEEDS, bart_runs), [
+        ("EEG", "eeg", "14.09", "2.13", "25.48", None, None),
+        ("Shuffle", "shuffle", "14.02", "2.43", "25.67", "+0.07", "[−0.26, 0.42]"),
+        ("Noise", "noise", "14.62", "2.14", "25.27", "−0.52", "[−1.12, 0.11]"),
+    ], "retrieval_mean_rank", SUB + "bart/*/metrics.json", "BART, substitution")
+    family(S + "Flan-T5", replaced("flan_t5/", SEEDS, flan), [
+        ("EEG", "eeg", "13.49", "2.04", "25.80", None, None),
+        ("Shuffle", "shuffle", "13.42", "2.08", "25.85", "+0.08", "[−0.39, 0.54]"),
+        ("Noise", "noise", "13.07", "2.10", "25.82", "+0.42", "[−0.39, 1.29]"),
+    ], "retrieval_mean_rank", SUB + "flan_t5/*/metrics.json", "Flan-T5, substitution")
+    family(S + "BrainTranslator", replaced("braintranslator/", SEEDS, lambda m: runs(BT, m)), [
+        ("EEG", "eeg", "7.67", "2.05", "21.45", None, None),
+        ("Shuffle", "shuffle", "7.77", "2.21", "21.30", "−0.10", "[−0.50, 0.15]"),
+        ("Noise", "noise", "7.69", "2.10", "21.46", "−0.03", "[−0.62, 0.56]"),
+    ], "mean_rank", SUB + "braintranslator/*/metrics.json", "BrainTranslator, substitution")
+
+    f, g, row = NOISE + "results.csv", NOISE + "contrasts.csv", R + "SpikeGPT / EEG"
+    t.num(row, "BLEU-1", "7.61", pick(rows(f), cell="train-eeg_test-eeg", teacher_forcing="False")["BLEU-1"], f)
+    t.num(row, "Top-1 (%)", "0.48", top["eeg"], EE + "items.csv")
+    t.dash(row, "Rank", "Δ BLEU-1", "95% CI")
+    for name, seed, bleu, delta, ci in (("Noise, run 1", "312", "7.27", "+0.34", "[−0.73, 1.55]"), ("Noise, run 2", "42", "9.09", "−1.48*", "[−2.57, −0.36]")):
+        row = R + "SpikeGPT / " + name
+        x = pick(rows(g), noise_seed=seed, teacher_forcing="False", contrast="c1_noiseTrain_noiseTest_minus_eegTrain_eegTest", metric="BLEU-1")
+        t.num(row, "BLEU-1", bleu, pick(rows(f), cell=f"train-noise{seed}_test-noise", teacher_forcing="False")["BLEU-1"], f)
+        t.dash(row, "Top-1 (%)", "Rank")
+        t.num(row, "Δ BLEU-1", delta, -float(x["mean"]), g)  # stored as noise - EEG
+        t.ci(row, "95% CI", ci, -float(x["ci_high"]), -float(x["ci_low"]), g)
+
+    family(R + "BART", bart_runs, [
+        ("EEG", "eeg", "14.09", "2.13", "25.48", None, None),
+        ("Shuffle", "shuffle", "13.36", "1.85", "25.64", "+0.73", "[−0.30, 2.09]"),
+        ("Noise", "noise", "14.01", "2.43", "25.09", "+0.08", "[−1.15, 1.55]"),
+        ("Length only", "zero_length", "15.46", "3.65", "22.82", "−1.36", "[−2.81, 0.06]"),
+        ("Eye tracking", "eye", "15.53", "4.30", "22.83", "−1.43*", "[−2.71, −0.26]"),
+    ], "retrieval_mean_rank", BART + "{final,later_seeds}/*/metrics.json", "BART, ten seeds")
+
+    family(R + "Flan-T5", flan, [
         ("EEG", "eeg", "13.49", "2.04", "25.80", None, None),
         ("Shuffle", "shuffle", "14.41", "1.93", "25.93", "−0.92", "[−2.60, 0.67]"),
         ("Noise", "noise", "11.97", "2.39", "25.50", "+1.52*", "[0.44, 2.50]"),
         ("Length only", "zero_length", "12.19", "1.96", "26.01", "+1.30", "[−2.03, 6.24]"),
         ("Eye tracking", "eye", "14.59", "2.36", "25.60", "−1.10", "[−3.16, 0.90]"),
-    ], "mean_rank", FLAN + "results.csv")
+    ], "retrieval_mean_rank", FLAN + "results.csv", "Flan-T5")
 
-    family("BrainTranslator", lambda m: runs(BT, m), [
+    family(R + "BrainTranslator", lambda m: runs(BT, m), [
         ("EEG", "eeg", "7.67", "2.05", "21.45", None, None),
         ("Shuffle", "shuffle", "6.73", "2.20", "21.04", "+0.93", "[−2.22, 4.71]"),
         ("Noise", "noise", "8.37", "2.05", "21.10", "−0.70", "[−2.44, 1.44]"),
         ("Eye tracking", "eye", "7.94", "2.39", "21.15", "−0.27", "[−2.22, 1.55]"),
-    ], "mean_rank", BT + "*/metrics.json")
+    ], "mean_rank", BT + "*/metrics.json", "BrainTranslator")
 
-    t.eq("Caption / SpikeGPT", "queries", "1,061", js(EE + "matched_design.json")["eligible"], EE + "matched_design.json")
-    t.eq("Caption / SpikeGPT", "candidates", "103", js(X5 + "bootstrap_design.json")["n_normalized_references"], X5 + "bootstrap_design.json")
-    t.eq("Caption / SpikeGPT", "checkpoints", "1", len(js(EE + "source_hashes.json")), EE + "source_hashes.json")
-    for label, m, cand, n, k, src in (("BART", runs(BART + "final/", "eeg"), "retrieval_candidates", "602", "51", BART + "final/"),
-                                      ("BrainTranslator", runs(BT, "eeg"), "candidates", "371", "40", BT)):
-        t.eq("Caption / " + label, "queries", n, m[0]["test_samples"], src)
-        t.eq("Caption / " + label, "candidates", k, m[0][cand], src)
-        t.eq("Caption / " + label, "seeds", "5", len(m), src)
+    t.eq("Design / SpikeGPT", "queries", "1,061", js(EE + "matched_design.json")["eligible"], EE + "matched_design.json")
+    t.eq("Design / SpikeGPT", "candidates", "103", js(X5 + "bootstrap_design.json")["n_normalized_references"], X5 + "bootstrap_design.json")
+    t.eq("Design / SpikeGPT", "checkpoints", "1", len(js(EE + "source_hashes.json")), EE + "source_hashes.json")
+    for label, m, cand, n, k, seeds, src in (("BART", bart_runs("eeg"), "retrieval_candidates", "602", "51", "10", BART),
+                                             ("BrainTranslator", runs(BT, "eeg"), "candidates", "371", "40", "5", BT)):
+        t.eq("Design / " + label, "queries", n, m[0]["test_samples"], src)
+        t.eq("Design / " + label, "candidates", k, m[0][cand], src)
+        t.eq("Design / " + label, "seeds", seeds, len({r["seed"] for r in m}), src)
     items = rows(FLAN + "items.csv")
     first = [r for r in items if r["seed"] == "42" and r["input"] == "eeg"]
-    t.eq("Caption / Flan-T5", "queries", "602", len(first), FLAN + "items.csv")
-    t.eq("Caption / Flan-T5", "candidates", "51", len({r["sentence"] for r in first}), FLAN + "items.csv")
-    t.eq("Caption / Flan-T5", "seeds", "5", len({r["seed"] for r in items}), FLAN + "items.csv")
-    return t.check(97)
+    t.eq("Design / Flan-T5", "queries", "602", len(first), FLAN + "items.csv")
+    t.eq("Design / Flan-T5", "candidates", "51", len({r["sentence"] for r in first}), FLAN + "items.csv")
+    t.eq("Design / Flan-T5", "seeds", "5", len({r["seed"] for r in items}), FLAN + "items.csv")
+    return t.check(157)
 
 
 def t02():
     t = Table("T02", "Main", "Controls against the three requirements")
-    marks = {"Noise at test time": "×✓✓", "Shuffle → subtract": "✓××", "Deconvolve → shuffle": "✓✓∼", "Matched shuffle": "✓∼∼",
-             "Subtract → shuffle": "✓✓✓", "Nested comparison": "✓✓✓", "Label permutation": "✓✓✓"}
+    marks = {"Noise at test time": "×✓✓", "Shuffle → subtract": "✓✓×", "Deconvolve → shuffle": "✓✓?", "Matched shuffle": "✓✓∼",
+             "Subtract → shuffle": "✓✓∼", "Nested comparison": "✓✓✓", "Label permutation": "✓✓✓"}
     for row, m in marks.items():
         for col, mark in zip(("R1", "R2", "R3"), m):
             t.note(row, col, mark, "follows from the definition of the control")

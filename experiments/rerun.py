@@ -29,6 +29,10 @@ python injection/bart/x2.py                               # seeds 312, 2026, 340
 _FLAN = """python generators/flan_t5/run_schedule.py x3               # needs the BART injection runs of T04 (same designs)
 python generators/flan_t5/run_schedule.py x3b
 python generators/flan_t5/run_schedule.py y3"""
+_LATER_SEEDS = """for s in 101 503 907 1613 2027; do for m in eeg shuffle noise zero_length eye; do   # five more BART seeds
+  python generators/substitution/train_later_seeds.py $m $s; done; done"""
+_SUBSTITUTION = """python generators/substitution/run_later_seeds.py controller 0      # input replaced at test time, later BART seeds; argument: GPU
+python generators/substitution/run_first_seeds.py controller        # the same for BART, Flan-T5 and BrainTranslator, first seeds; GPUs 0 and 1"""
 _BT_DATA = """bash baselines/setup.sh eeg-to-text                        # then place the ZuCo Matlab files as its README says
 (cd baselines/EEG-To-Text && python util/construct_dataset_mat_to_pickle_v1.py -t task1-SR)
 python generators/braintranslator/prepare_audit_data.py"""
@@ -81,7 +85,9 @@ python controls/spikegpt/x5.py                            # 20 donor maps
 python evaluation/spikegpt_matched_shuffle_f1.py $W/followup/spikegpt_shared"""
 
 RERUN = {
-    "T01": "\n".join([_BART, _FLAN, _BT_DATA, _BT30, _SPIKE_SHARED, "python -m evaluation.crossed_bootstrap      # intervals, from results/"]),
+    "T01": "\n".join([_BART, _LATER_SEEDS, _FLAN, _BT_DATA, _BT30, _SUBSTITUTION, _SPIKE_SHARED,
+                      "# retraining on noise: commands of T08",
+                      "python -m evaluation.crossed_bootstrap      # intervals, from results/"]),
     "T02": "# Classification of the designs in the other tables; nothing separate to run. See T06, T09, T12 and T15-T17.",
     "T03": "\n".join([_MLP, _SIGN, _ZUCO2, _TEMPLATES, _TEMPLATE_CONTROLS, _TEMPLATE_NR_TSR]),
     "T04": _ROUTES + "\n" + _FLAN,
