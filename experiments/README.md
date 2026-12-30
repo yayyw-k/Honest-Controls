@@ -2,7 +2,6 @@
 
 `python -m experiments T05` recomputes a table and compares it with the paper. A cell that does not match is marked
 `DIFFERENT` and the exit code is 1. `definition` means the cell is not a number, `not reported` that the paper has a dash.
-`--write` updates the CSV in `results/`.
 
 | Name | Paper | Content | Code |
 |---|---|---|---|

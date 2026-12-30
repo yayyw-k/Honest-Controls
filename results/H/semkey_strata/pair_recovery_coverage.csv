@@ -1,9 +1,0 @@
-source,dataset,common_status,n_pairs
-Y1a,ZuCo1,fixations_unavailable,2440
-Y1a,ZuCo1,no_both_first_fixations_in_common_prefix,40
-Y1a,ZuCo1,ok,920
-Y1a,ZuCo2,not_ZuCo1,3980
-Y1b,ZuCo1,fixations_unavailable,19999
-Y1b,ZuCo1,no_both_first_fixations_in_common_prefix,235
-Y1b,ZuCo1,ok,12313
-Y1b,ZuCo2,not_ZuCo1,32326

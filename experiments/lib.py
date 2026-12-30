@@ -130,17 +130,6 @@ class Table:
             out[c["check"]] = out.get(c["check"], 0) + 1
         return out
 
-    def path(self):
-        return RESULTS / self.group / f"{self.name}.csv"
-
-    def write(self):
-        self.path().parent.mkdir(parents=True, exist_ok=True)
-        with self.path().open("w", newline="", encoding="utf-8") as f:
-            w = csv.writer(f, lineterminator="\n")
-            w.writerow(["row", "column", "value", "recomputed", "source", "check"])
-            for c in self.cells:
-                w.writerow([c["row"], c["column"], c["reported"], c["recomputed"], c["source"], c["check"]])
-
     def show(self, verbose=False):
         print(f"{self.name}: {self.title}")
         cols = list(dict.fromkeys(c["column"] for c in self.cells))

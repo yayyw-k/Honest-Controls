@@ -10,8 +10,7 @@ _STAGE = "mkdir -p $W/stage $W/followup"
 _BART_DATA = """python data/zuco1/download_zuco1.py && python data/zuco1/extract.py SR
 python data/zuco1/make_split.py && python data/zuco1/prepare_data_v2.py"""
 _BART = _BART_DATA + """
-bash generators/bart/run_final.sh                         # 8 inputs x 5 seeds, 1 epoch
-(cd $W/bart_adapter && python $REPO/evaluation/bart_bootstrap.py)"""
+bash generators/bart/run_final.sh                         # 8 inputs x 5 seeds, 1 epoch"""
 _BART_INJECTION = f"""{_STAGE}
 python injection/bart/EA_pilot_1pct_maskaware_v2.py       # needs the data steps of T24
 python injection/bart/EA_full_1214.py

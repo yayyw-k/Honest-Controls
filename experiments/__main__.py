@@ -23,7 +23,6 @@ def main():
     p.add_argument("table", help="T01 ... T31, text, or all")
     p.add_argument("--verbose", action="store_true")
     p.add_argument("--rerun", action="store_true")
-    p.add_argument("--write", action="store_true", help="also write results/<group>/<table>.csv")
     a = p.parse_args()
     names = list(BUILD) if a.table.lower() == "all" else [a.table.upper()]
     if any(n not in BUILD for n in names):
@@ -36,8 +35,6 @@ def main():
         t = BUILD[n]()
         t.show(a.verbose)
         different += t.counts().get("DIFFERENT", 0)
-        if a.write:
-            t.write()
     return 1 if different else 0
 
 

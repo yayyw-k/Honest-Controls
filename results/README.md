@@ -1,13 +1,12 @@
 # Results
 
-`<group>/Txx.csv` has one row per table cell with the reported value, the recomputed value and the source file. The rest are the
-outputs of the experiments. Absolute paths, time stamps and corpus text were removed; the `items*.csv` files give the
-per-query numbers instead of the generated sentences.
+Outputs of the experiments, from which `python -m experiments` computes the tables. Absolute paths, time stamps and corpus
+text were removed; the `items*.csv` files give per-query numbers instead of the generated sentences.
 
 | Folder | Tables |
 |---|---|
 | `Main/` | T01-T05, TEXT |
-| `A/` | T29 |
+| `A/` | TEXT (donors) |
 | `C/` | T06-T08 |
 | `D/` | T09-T12 |
 | `E/` | T13-T18, T20, T30 |

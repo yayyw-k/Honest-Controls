@@ -5,7 +5,7 @@ We do not include any EEG, audio or corpus text. Please check the terms of each 
 | Data | Source | How to get it |
 |---|---|---|
 | ZuCo 1.0 | OSF `q3zws` | `python data/zuco1/download_zuco1.py` |
-| ZuCo 2.0 | OSF `2urht` | by hand, see [zuco2/README.md](zuco2/README.md) |
+| ZuCo 2.0 | OSF `2urht` | by hand, see below |
 | Listening EEG | Dryad `doi:10.5061/dryad.070jc` | by hand, into `$W/reading/data/broderick_dryad/` |
 | Audiobook, word times | OpenNeuro `ds004408` | `python data/listening/download_openneuro.py ds004408 $W/reading/data/broderick stimuli` |
 
@@ -28,6 +28,13 @@ The original split script was lost; `make_split.py` gives the same 280/60/60 sen
 
 BrainTranslator uses the pickle from the EEG-To-Text repository, followed by `generators/braintranslator/prepare_audit_data.py`.
 SemKey has its own preprocessing.
+
+## ZuCo 2.0
+
+Only `probes/word/y11.py` uses it. Convert the Matlab files of the normal-reading task with
+`util/construct_dataset_mat_to_pickle_v2.py` from EEG-To-Text (`bash baselines/setup.sh eeg-to-text`), then put
+`task2-NR-2.0-dataset.pickle` and the ZuCo 1.0 file `task2-NR-dataset.pickle` in `$W/zuco2/pickle/`, or set `ZUCO2_PICKLE`.
+We used an existing copy of the pickle and have not compared it with a newly converted one.
 
 ## Listening EEG
 

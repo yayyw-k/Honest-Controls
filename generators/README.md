@@ -18,7 +18,7 @@
 **SemKey**
 - `semkey/semkey_shuffle.py`, `semkey_followup.py`: one shuffle (T27, T28)
 - `semkey/y1.py`, `y1b.py`, `y8.py`: 20 strict shuffles, 20 relaxed shuffles, by sentence length (T28)
-- `semkey/r2_word_controls.py`, `r2_epoch_audit.py`: extra checks, not in a table
+- `semkey/r2_word_controls.py`: used by `semkey_followup.py`
 
 GPU numbers are hard-coded in places: `run_final.sh` uses GPU 3, and the BrainTranslator scripts take 1, 2 or 3, which also
 selects the runs. `semkey_shuffle.py` runs inside the SemKey checkout and has the name of our stage-1 checkpoint in it;
