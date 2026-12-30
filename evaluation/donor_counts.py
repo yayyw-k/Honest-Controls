@@ -1,12 +1,11 @@
-"""Donors per test query and how often one recording serves as a donor (appendix A, "Intervals and donors").
+"""Count the donors per test query and how often one recording is used.
 
-Donors were not all stored during the runs. This script draws them again with the rule and the seeds of the training
-scripts. It needs the data, writes numbers only, and starts no training.
+Not all donors were stored during the runs, so they are drawn again with the same rule and seeds. Needs the data.
 
     python -m evaluation.donor_counts SPIKEGPT_MANIFEST [BART_DATA_DIR] [BRAINTRANSLATOR_PICKLE]
 
-SPIKEGPT_MANIFEST is matched_manifest.csv in the output folder of controls/spikegpt/ee_continued.py.
-Output: results/A/donors/{candidates,use}.csv and results/C/spikegpt_shared/test_queries.csv
+SPIKEGPT_MANIFEST is matched_manifest.csv from controls/spikegpt/ee_continued.py.
+Writes results/A/donors/{candidates,use}.csv and results/C/spikegpt_shared/test_queries.csv
 """
 import csv
 import pickle

@@ -1,6 +1,5 @@
-"""Single place for every location used in this repository.
+"""Paths used by all scripts. Set EEG2TEXT_WORK to change the working folder.
 
-All scripts read and write below WORK. Set EEG2TEXT_WORK to change it; nothing else has to be edited.
 Sub-folders of WORK:
   reading/          ZuCo features, FRP files and reading-probe results
   bart_adapter/     BART adapter data (data_v2/) and results
@@ -11,7 +10,7 @@ Sub-folders of WORK:
   listening_v1/, listening_remaining/   outputs of listening/final_audit.py and listening/remaining.py
   followup/, stage/                     outputs of the injection, probe and control experiments
 
-`python paths.py NAME` prints one location, for use in shell scripts.
+`python paths.py NAME` prints one path.
 """
 import os
 import sys

@@ -1,10 +1,7 @@
-"""Sentence split of the BART and Flan-T5 adapters (280 train / 60 validation / 60 test sentences of ZuCo 1.0 SR).
+"""Sentence split for the BART and Flan-T5 adapters (280/60/60 sentences of ZuCo 1.0 SR).
 
-The program that first wrote the split was not kept. This rule was recovered afterwards from the stored split and
-reproduces it exactly: unique sentences in order of first appearance over the sorted feature files, shuffled with
-random.Random(42). Run data/zuco1/extract.py SR first.
-
-    python data/zuco1/make_split.py        writes WORK/bart_split/zuco_sr_splits.json
+The original split script was lost. This gives the same split. Run data/zuco1/extract.py SR first.
+Writes WORK/bart_split/zuco_sr_splits.json
 """
 import json
 import pickle

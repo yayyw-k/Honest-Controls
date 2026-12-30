@@ -1,4 +1,4 @@
-"""Numbers that the paper gives in its text or captions and not in a table."""
+"""Numbers that appear only in the text of the paper."""
 from ..lib import LATER_SEEDS, SEEDS, Table, js, mean, pick, rows, sd
 from .main import BART, BT, CROSSED, EE, FLAN, X5, bart_runs, crossed, runs
 

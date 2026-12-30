@@ -1,13 +1,11 @@
-"""Run order and schedule selection of the Flan-T5 adapter experiments.
+"""Run the Flan-T5 adapter experiments. Set CUDA_VISIBLE_DEVICES to one GPU and run in this order:
 
-    python generators/flan_t5/run_schedule.py x3    first schedule    (seeds 42, 123, 312)
-    python generators/flan_t5/run_schedule.py x3b   sensitivity-gated schedule (seeds 42, 123, 312)
-    python generators/flan_t5/run_schedule.py y3    two more seeds (2026, 3407) with the x3b schedule, pooled over 5 seeds
+    python generators/flan_t5/run_schedule.py x3    first schedule (seeds 42, 123, 312)
+    python generators/flan_t5/run_schedule.py x3b   second schedule (same seeds)
+    python generators/flan_t5/run_schedule.py y3    seeds 2026 and 3407 with the x3b schedule
 
-Run them in this order on one visible GPU (CUDA_VISIBLE_DEVICES). This file replaces the original controllers, which
-also waited for a free GPU, took server-wide locks and packed the results. The order of the runs, the pilot grid and the
-selection rules are the same; the training code is in x3.py, x3b.py and y3.py. The selection functions were checked
-against the stored pilot table; this file itself has not been used for a full training run.
+Replaces the original job scripts. The selection was checked on the stored pilot results, but this file has not been
+used for a full training run.
 """
 import argparse
 import csv

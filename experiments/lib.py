@@ -1,4 +1,4 @@
-"""Helpers for the table scripts. They read files below results/ and compare them with the reported values."""
+"""Read files in results/ and compare them with the reported values."""
 import csv
 import io
 import json

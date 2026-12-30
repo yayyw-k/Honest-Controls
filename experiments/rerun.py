@@ -1,9 +1,7 @@
-"""Commands of the experiments behind each table, in order. Printed by `python -m experiments T05 --rerun`.
+"""Commands of the original experiments, printed by `python -m experiments T05 --rerun`.
 
-They are taken from the launch scripts and job records of the original runs, with only the locations changed. They need
-the data (data/README.md) and usually one GPU, and they were NOT executed again from this repository.
-W is the working folder (`python paths.py WORK`). Set CUDA_VISIBLE_DEVICES to one free GPU before each command; scripts
-that start several runs themselves carry their GPU numbers inside and say so in their folder's README.
+Only the paths were changed; we have not rerun them from this repository. W is the working folder
+(`python paths.py WORK`). Set CUDA_VISIBLE_DEVICES first; some scripts have GPU numbers inside (see the folder READMEs).
 """
 _NEEDS_SPIKEGPT = """# The SpikeGPT-EEG2Text code is in baselines/spikegpt_eeg2text/code; its checkpoints and the archived outputs that
 # some scripts check are not included (baselines/spikegpt_eeg2text/README.md). With those files in place:

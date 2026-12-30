@@ -1,17 +1,12 @@
 # Evaluation
 
-| Script | Input | Tables |
-|---|---|---|
-| `crossed_bootstrap.py` | per-query numbers in `results/` | T01, T04, T06 |
-| `donor_counts.py` | data and donor manifest | TEXT: donors per query, composition of the test set |
-| `bart_bootstrap.py` | generated sentences, run in `$EEG2TEXT_WORK/bart_adapter` | none; T01 uses `crossed_bootstrap.py` |
-| `braintranslator_bootstrap.py` | generated sentences, run in `$EEG2TEXT_WORK/braintranslator` | T26 |
-| `semkey_crossed_bootstrap.py` | output folder of `semkey_followup.py` | T27 |
-| `semkey_reaggregate.py` | zip of the output of `y1b.py` | T28 |
-| `spikegpt_matched_shuffle_f1.py` | output folder of `ee_continued.py` | T06 |
+`crossed_bootstrap.py` computes the intervals of T01, T04 (row without a code) and T06 (top-1) from `results/`. Participants, sentences and
+seeds are resampled (100,000 draws). There is only one SpikeGPT checkpoint, so its intervals have no seed axis.
 
-Only `crossed_bootstrap.py` runs from this repository as it is. The others read generated sentences or per-query files with
-corpus text, which are not included.
+The other scripts need generated sentences or data that are not included:
 
-**Intervals of T01.** Each family uses its own seeds: ten for BART, five for Flan-T5 and BrainTranslator. Participants, sentences and seeds are drawn with replacement, 100,000 draws, `numpy.random.default_rng(0)`,
-the same draw for every input. The SpikeGPT-based generator has one checkpoint and therefore no seed axis.
+- `donor_counts.py`: donors per query
+- `bart_bootstrap.py`: BART intervals, not used in the tables
+- `braintranslator_bootstrap.py`: T26
+- `semkey_crossed_bootstrap.py`: T27, `semkey_reaggregate.py`: T28
+- `spikegpt_matched_shuffle_f1.py`: T06

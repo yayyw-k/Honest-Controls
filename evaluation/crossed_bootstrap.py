@@ -1,13 +1,10 @@
-"""Crossed bootstrap intervals of T01, the no-code row of T04 and the top-1 column of T06.
+"""Crossed bootstrap over participants, sentences and seeds (T01, T04, T06).
 
-Participants, reference sentences and training seeds are resampled with replacement; every input uses the same draw.
-The SpikeGPT-based generator has one checkpoint, so it has no seed axis, and its shuffle is the mean over 20 donor maps.
-"BART" is the first five training seeds, "BART, later seeds" the other five and "BART, ten seeds" all ten. "..., substitution":
-models trained on EEG that receive the other input at test time only.
-100,000 draws, numpy default_rng(0), restarted for each generator; 2.5 and 97.5 percentiles. CPU, under a minute.
+"BART" is the first five seeds, "BART, later seeds" the other five, "BART, ten seeds" all ten.
+"..., substitution" are models trained on EEG with the input replaced at test time.
 
-    python -m evaluation.crossed_bootstrap            recompute and compare with results/Main/crossed_ci.csv
-    python -m evaluation.crossed_bootstrap --draws N  fewer draws, for a quick look (not compared)
+    python -m evaluation.crossed_bootstrap            compare with results/Main/crossed_ci.csv
+    python -m evaluation.crossed_bootstrap --draws N  fewer draws, no comparison
 """
 import argparse
 import csv

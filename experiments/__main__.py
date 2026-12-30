@@ -1,10 +1,10 @@
 """Rebuild the tables of the paper from the stored results.
 
     python -m experiments T05            one table
-    python -m experiments all            every table, then the numbers in the text
-    python -m experiments text           numbers that the paper gives only in its text
-    python -m experiments T05 --verbose  every cell with its recomputed value and source file
-    python -m experiments T05 --rerun    print the commands of the underlying experiments (nothing is started)
+    python -m experiments all            all tables
+    python -m experiments text           numbers that appear only in the text
+    python -m experiments T05 --verbose  with unrounded values and source files
+    python -m experiments T05 --rerun    print the commands of the experiments
 """
 import argparse
 import sys

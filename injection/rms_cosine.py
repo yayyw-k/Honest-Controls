@@ -1,7 +1,6 @@
-"""Size (RMS ratio) and direction (cosine) of the injected code after the adapter's input projection (Table 31).
+"""RMS ratio and cosine of the injected code after the input projection (T31).
 
-The values were stored when each injection was designed (ea4_original.py, ea5_original.py, x2.py, x3b.py, y3.py).
-This module only collects them per seed. `python -m injection.rms_cosine` prints them.
+Collects the values stored by ea4_original.py, ea5_original.py, x2.py, x3b.py and y3.py.
 """
 import csv
 import json
