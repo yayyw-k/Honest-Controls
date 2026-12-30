@@ -37,8 +37,8 @@ bash baselines/setup.sh              # third-party code
 
 Then prepare the data ([data/README.md](data/README.md)) and use the commands printed by `--rerun`.
 
-The scripts are the ones we used, but paths were changed for the release and we have not rerun them since
-([CHANGES.md](CHANGES.md)). Some of them check the SHA-256 of other scripts and stop if those were edited.
+The scripts are the ones we used, but paths were changed for the release and we have not rerun them since.
+Some of them check the SHA-256 of other scripts and stop if those were edited.
 
 ## Folders
 
