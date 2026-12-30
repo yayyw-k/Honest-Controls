@@ -98,6 +98,7 @@ counted in the table, and the experiments were not run again with them.
 - `experiments/`: one function per table, reading `results/`
 - `evaluation/crossed_bootstrap.py`: the intervals of T01, T04 and T06
 - `injection/rms_cosine.py`: T31
+- `evaluation/donor_counts.py`: donors per test query and the composition of the test set, written for the numbers in the text
 - `data/zuco1/make_split.py`: the split rule, recovered afterwards; it gives exactly the stored split
 - `generators/flan_t5/run_schedule.py`: replaces three controllers; order, pilot grid and selection rules are the same. On the stored pilot results it selects the stored schedules.
 - `baselines/setup.sh`, `baselines/patches/`: third-party code

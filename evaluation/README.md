@@ -3,6 +3,7 @@
 | Script | Input | Tables |
 |---|---|---|
 | `crossed_bootstrap.py` | per-query numbers in `results/` | T01, T04, T06 |
+| `donor_counts.py` | data and donor manifest | TEXT: donors per query, composition of the test set |
 | `bart_bootstrap.py` | generated sentences, run in `$EEG2TEXT_WORK/bart_adapter` | first intervals of the BART adapter |
 | `braintranslator_bootstrap.py` | generated sentences, run in `$EEG2TEXT_WORK/braintranslator` | T26 |
 | `semkey_crossed_bootstrap.py` | output folder of `semkey_followup.py` | T27 |

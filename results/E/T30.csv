@@ -17,11 +17,11 @@ SR / Eye tracking,R² Surprisal (×0.001),135.9,135.8912310224294,E/ocular/frp_d
 SR / Eye tracking,Top-1 (%),33.31,33.308521767119984,E/ocular/frp_deconv_SR_eye0.json,match
 SR / Eye tracking,Bits (×0.001),628,628.0432427643138,E/ocular/frp_deconv_SR_eye0.json,match
 SR / Eye tracking,Random > ocular,–,,,not reported
-SR / − 20 random,R² Length (×0.001),–,,,not reported
-SR / − 20 random,R² Frequency (×0.001),–,,,not reported
-SR / − 20 random,R² Surprisal (×0.001),–,,,not reported
+SR / − 20 random,R² Length (×0.001),2.87‡,2.8709313917792967,E/ocular/frp_deconv_SR_eye-20.json,match
+SR / − 20 random,R² Frequency (×0.001),4.11‡,4.105445810574149,E/ocular/frp_deconv_SR_eye-20.json,match
+SR / − 20 random,R² Surprisal (×0.001),1.63‡,1.6251618625896525,E/ocular/frp_deconv_SR_eye-20.json,match
 SR / − 20 random,Top-1 (%),9.56±0.05,9.55761648024463 ± 0.05013421659982032,E/ocular_random/SR,match
-SR / − 20 random,Bits (×0.001),1.24±0.09,1.2370165847952248 ± 0.09210206780324681,E/ocular_random/SR,match
+SR / − 20 random,Bits (×0.001),1.24±0.09,1.2370165847952246 ± 0.0921020678032468,E/ocular_random/SR,match
 SR / − 20 random,Random > ocular,–,,,not reported
 Caption,chance SR (%),8.83,8.827552908988492,E/ocular/frp_deconv_SR_eye0.json,match
 NR / All,R² Length (×0.001),3.60,3.5983735560563,E/ocular/frp_deconv_NR_eye0.json,match
@@ -42,10 +42,10 @@ NR / Eye tracking,R² Surprisal (×0.001),126.0,125.97153304385311,E/ocular/frp_
 NR / Eye tracking,Top-1 (%),28.28,28.28146143437077,E/ocular/frp_deconv_NR_eye0.json,match
 NR / Eye tracking,Bits (×0.001),582,581.5024464653715,E/ocular/frp_deconv_NR_eye0.json,match
 NR / Eye tracking,Random > ocular,–,,,not reported
-NR / − 20 random,R² Length (×0.001),–,,,not reported
-NR / − 20 random,R² Frequency (×0.001),–,,,not reported
-NR / − 20 random,R² Surprisal (×0.001),–,,,not reported
-NR / − 20 random,Top-1 (%),7.91±0.07,7.908753674583546 ± 0.06885840883061228,E/ocular_random/NR,match
+NR / − 20 random,R² Length (×0.001),0.95‡,0.9485738537434729,E/ocular/frp_deconv_NR_eye-20.json,match
+NR / − 20 random,R² Frequency (×0.001),4.21‡,4.2053505873220764,E/ocular/frp_deconv_NR_eye-20.json,match
+NR / − 20 random,R² Surprisal (×0.001),0.96‡,0.9578786940059869,E/ocular/frp_deconv_NR_eye-20.json,match
+NR / − 20 random,Top-1 (%),7.91±0.07,7.908753674583548 ± 0.06885840883061228,E/ocular_random/NR,match
 NR / − 20 random,Bits (×0.001),−0.21±0.11,-0.20555108921349058 ± 0.1091517114221923,E/ocular_random/NR,match
 NR / − 20 random,Random > ocular,–,,,not reported
 Caption,chance NR (%),7.60,7.59647239979469,E/ocular/frp_deconv_NR_eye0.json,match
@@ -67,11 +67,11 @@ TSR / Eye tracking,R² Surprisal (×0.001),96.0,95.97924835670779,E/ocular/frp_d
 TSR / Eye tracking,Top-1 (%),32.13,32.12890625,E/ocular/frp_deconv_TSR_eye0.json,match
 TSR / Eye tracking,Bits (×0.001),468,467.749511850314,E/ocular/frp_deconv_TSR_eye0.json,match
 TSR / Eye tracking,Random > ocular,–,,,not reported
-TSR / − 20 random,R² Length (×0.001),–,,,not reported
-TSR / − 20 random,R² Frequency (×0.001),–,,,not reported
-TSR / − 20 random,R² Surprisal (×0.001),–,,,not reported
+TSR / − 20 random,R² Length (×0.001),3.76‡,3.7559448126311956,E/ocular/frp_deconv_TSR_eye-20.json,match
+TSR / − 20 random,R² Frequency (×0.001),5.04‡,5.043774455785743,E/ocular/frp_deconv_TSR_eye-20.json,match
+TSR / − 20 random,R² Surprisal (×0.001),2.62‡,2.61812845987186,E/ocular/frp_deconv_TSR_eye-20.json,match
 TSR / − 20 random,Top-1 (%),11.11±0.07,11.114205025337837 ± 0.07231463503357663,E/ocular_random/TSR,match
-TSR / − 20 random,Bits (×0.001),1.21±0.12,1.213763769622046 ± 0.11996633562419427,E/ocular_random/TSR,match
+TSR / − 20 random,Bits (×0.001),1.21±0.12,1.2137637696220458 ± 0.11996633562419427,E/ocular_random/TSR,match
 TSR / − 20 random,Random > ocular,–,,,not reported
 Caption,chance TSR (%),10.30,10.301414695945946,E/ocular/frp_deconv_TSR_eye0.json,match
 Caption,channels removed,20,20,E/ocular/frp_deconv_SR_eye20.json,match

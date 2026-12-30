@@ -17,6 +17,7 @@ No data, GPU or extra package is needed; the numbers are computed from the store
 ```bash
 python -m experiments T05             # one table
 python -m experiments all             # all 31 tables, compared cell by cell with the reported values
+python -m experiments text            # numbers that the paper gives only in its text
 python -m experiments T05 --verbose   # every cell with its unrounded value and source file
 python -m experiments T05 --rerun     # commands of the underlying experiments (printed, not started)
 ```
@@ -77,6 +78,7 @@ The scripts use the names T01 to T31. The second column gives the table number i
 | T27, T28 | 31; 32 | SemKey | `generators/semkey/` |
 | T29 | 4 | units and repeats of every experiment | `experiments/tables/` |
 | T30 | 21 | eye channels removed | `probes/ocular/` |
+| TEXT | – | numbers in the text that are in no table | `evaluation/donor_counts.py` and the folders above |
 
 ## Limits
 

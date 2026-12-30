@@ -1,0 +1,12 @@
+{
+ "test_slots": 4040,
+ "test_sentences": 38,
+ "test_subjects": 18,
+ "test_queries": 633,
+ "seeds": [
+  42,
+  123,
+  312
+ ],
+ "margin_pp": 2
+}

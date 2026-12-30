@@ -1,0 +1,2035 @@
+generator,query,donors
+SpikeGPT,0,4
+SpikeGPT,2,2
+SpikeGPT,4,3
+SpikeGPT,5,4
+SpikeGPT,6,3
+SpikeGPT,7,1
+SpikeGPT,8,3
+SpikeGPT,10,4
+SpikeGPT,11,2
+SpikeGPT,12,3
+SpikeGPT,14,1
+SpikeGPT,15,3
+SpikeGPT,17,2
+SpikeGPT,18,3
+SpikeGPT,20,2
+SpikeGPT,23,1
+SpikeGPT,25,4
+SpikeGPT,26,2
+SpikeGPT,28,2
+SpikeGPT,29,3
+SpikeGPT,30,2
+SpikeGPT,31,4
+SpikeGPT,32,2
+SpikeGPT,33,1
+SpikeGPT,34,3
+SpikeGPT,35,3
+SpikeGPT,36,3
+SpikeGPT,37,2
+SpikeGPT,38,3
+SpikeGPT,39,3
+SpikeGPT,40,2
+SpikeGPT,42,3
+SpikeGPT,43,5
+SpikeGPT,45,3
+SpikeGPT,46,1
+SpikeGPT,47,6
+SpikeGPT,49,2
+SpikeGPT,50,2
+SpikeGPT,51,6
+SpikeGPT,52,2
+SpikeGPT,53,1
+SpikeGPT,54,5
+SpikeGPT,55,2
+SpikeGPT,56,3
+SpikeGPT,57,5
+SpikeGPT,58,2
+SpikeGPT,59,2
+SpikeGPT,60,2
+SpikeGPT,63,2
+SpikeGPT,65,5
+SpikeGPT,67,2
+SpikeGPT,68,6
+SpikeGPT,69,2
+SpikeGPT,70,5
+SpikeGPT,71,5
+SpikeGPT,72,6
+SpikeGPT,73,3
+SpikeGPT,74,6
+SpikeGPT,75,2
+SpikeGPT,77,6
+SpikeGPT,78,6
+SpikeGPT,79,5
+SpikeGPT,80,1
+SpikeGPT,81,6
+SpikeGPT,82,8
+SpikeGPT,84,6
+SpikeGPT,85,8
+SpikeGPT,88,5
+SpikeGPT,89,8
+SpikeGPT,90,6
+SpikeGPT,91,6
+SpikeGPT,92,6
+SpikeGPT,93,5
+SpikeGPT,94,4
+SpikeGPT,95,1
+SpikeGPT,97,1
+SpikeGPT,98,5
+SpikeGPT,100,4
+SpikeGPT,103,5
+SpikeGPT,104,4
+SpikeGPT,105,4
+SpikeGPT,106,8
+SpikeGPT,107,8
+SpikeGPT,108,1
+SpikeGPT,109,8
+SpikeGPT,110,8
+SpikeGPT,111,8
+SpikeGPT,112,4
+SpikeGPT,113,6
+SpikeGPT,114,5
+SpikeGPT,115,6
+SpikeGPT,116,8
+SpikeGPT,117,2
+SpikeGPT,118,1
+SpikeGPT,119,2
+SpikeGPT,121,2
+SpikeGPT,123,3
+SpikeGPT,126,2
+SpikeGPT,127,3
+SpikeGPT,128,1
+SpikeGPT,129,2
+SpikeGPT,130,3
+SpikeGPT,131,1
+SpikeGPT,132,4
+SpikeGPT,133,4
+SpikeGPT,134,4
+SpikeGPT,135,2
+SpikeGPT,136,1
+SpikeGPT,138,3
+SpikeGPT,139,2
+SpikeGPT,140,1
+SpikeGPT,141,3
+SpikeGPT,142,1
+SpikeGPT,143,1
+SpikeGPT,144,3
+SpikeGPT,145,4
+SpikeGPT,146,2
+SpikeGPT,147,3
+SpikeGPT,149,4
+SpikeGPT,150,1
+SpikeGPT,151,2
+SpikeGPT,152,3
+SpikeGPT,153,2
+SpikeGPT,155,1
+SpikeGPT,156,2
+SpikeGPT,158,2
+SpikeGPT,160,1
+SpikeGPT,161,3
+SpikeGPT,162,1
+SpikeGPT,163,2
+SpikeGPT,164,3
+SpikeGPT,165,2
+SpikeGPT,166,2
+SpikeGPT,167,1
+SpikeGPT,168,3
+SpikeGPT,170,2
+SpikeGPT,171,2
+SpikeGPT,172,1
+SpikeGPT,173,2
+SpikeGPT,176,2
+SpikeGPT,178,2
+SpikeGPT,181,3
+SpikeGPT,182,1
+SpikeGPT,183,3
+SpikeGPT,184,2
+SpikeGPT,185,1
+SpikeGPT,186,1
+SpikeGPT,187,2
+SpikeGPT,188,3
+SpikeGPT,189,3
+SpikeGPT,190,3
+SpikeGPT,191,2
+SpikeGPT,192,2
+SpikeGPT,193,2
+SpikeGPT,195,2
+SpikeGPT,197,1
+SpikeGPT,198,2
+SpikeGPT,201,1
+SpikeGPT,203,1
+SpikeGPT,204,2
+SpikeGPT,205,2
+SpikeGPT,206,1
+SpikeGPT,207,2
+SpikeGPT,209,1
+SpikeGPT,210,2
+SpikeGPT,211,2
+SpikeGPT,212,1
+SpikeGPT,213,1
+SpikeGPT,216,2
+SpikeGPT,218,2
+SpikeGPT,219,2
+SpikeGPT,220,1
+SpikeGPT,221,1
+SpikeGPT,222,2
+SpikeGPT,223,2
+SpikeGPT,224,2
+SpikeGPT,225,2
+SpikeGPT,226,1
+SpikeGPT,227,6
+SpikeGPT,228,1
+SpikeGPT,229,1
+SpikeGPT,231,1
+SpikeGPT,233,2
+SpikeGPT,234,1
+SpikeGPT,235,6
+SpikeGPT,236,1
+SpikeGPT,237,4
+SpikeGPT,238,2
+SpikeGPT,239,4
+SpikeGPT,240,4
+SpikeGPT,241,6
+SpikeGPT,242,6
+SpikeGPT,243,1
+SpikeGPT,244,6
+SpikeGPT,245,1
+SpikeGPT,246,1
+SpikeGPT,248,1
+SpikeGPT,249,6
+SpikeGPT,250,1
+SpikeGPT,252,2
+SpikeGPT,253,2
+SpikeGPT,255,2
+SpikeGPT,256,1
+SpikeGPT,257,2
+SpikeGPT,258,6
+SpikeGPT,259,4
+SpikeGPT,260,4
+SpikeGPT,261,1
+SpikeGPT,263,3
+SpikeGPT,265,2
+SpikeGPT,266,2
+SpikeGPT,267,5
+SpikeGPT,268,3
+SpikeGPT,270,1
+SpikeGPT,271,3
+SpikeGPT,273,2
+SpikeGPT,274,3
+SpikeGPT,275,2
+SpikeGPT,276,5
+SpikeGPT,277,3
+SpikeGPT,278,2
+SpikeGPT,279,5
+SpikeGPT,280,1
+SpikeGPT,281,3
+SpikeGPT,282,5
+SpikeGPT,283,3
+SpikeGPT,284,5
+SpikeGPT,285,1
+SpikeGPT,286,3
+SpikeGPT,287,1
+SpikeGPT,288,3
+SpikeGPT,289,5
+SpikeGPT,291,3
+SpikeGPT,292,3
+SpikeGPT,293,1
+SpikeGPT,294,1
+SpikeGPT,295,3
+SpikeGPT,296,3
+SpikeGPT,297,2
+SpikeGPT,298,3
+SpikeGPT,299,3
+SpikeGPT,300,3
+SpikeGPT,301,1
+SpikeGPT,302,1
+SpikeGPT,303,1
+SpikeGPT,305,2
+SpikeGPT,306,2
+SpikeGPT,308,2
+SpikeGPT,309,1
+SpikeGPT,310,2
+SpikeGPT,311,1
+SpikeGPT,312,1
+SpikeGPT,313,1
+SpikeGPT,315,4
+SpikeGPT,316,4
+SpikeGPT,317,2
+SpikeGPT,318,4
+SpikeGPT,319,2
+SpikeGPT,320,2
+SpikeGPT,321,2
+SpikeGPT,322,2
+SpikeGPT,326,2
+SpikeGPT,327,4
+SpikeGPT,328,2
+SpikeGPT,329,4
+SpikeGPT,330,1
+SpikeGPT,331,2
+SpikeGPT,333,2
+SpikeGPT,334,4
+SpikeGPT,335,4
+SpikeGPT,337,4
+SpikeGPT,338,4
+SpikeGPT,339,2
+SpikeGPT,341,4
+SpikeGPT,342,2
+SpikeGPT,343,4
+SpikeGPT,345,2
+SpikeGPT,346,1
+SpikeGPT,348,2
+SpikeGPT,350,2
+SpikeGPT,351,1
+SpikeGPT,352,1
+SpikeGPT,353,2
+SpikeGPT,354,3
+SpikeGPT,355,1
+SpikeGPT,356,2
+SpikeGPT,357,1
+SpikeGPT,358,3
+SpikeGPT,359,1
+SpikeGPT,360,4
+SpikeGPT,361,4
+SpikeGPT,362,2
+SpikeGPT,363,4
+SpikeGPT,366,3
+SpikeGPT,368,2
+SpikeGPT,369,1
+SpikeGPT,370,1
+SpikeGPT,371,1
+SpikeGPT,373,1
+SpikeGPT,374,2
+SpikeGPT,375,1
+SpikeGPT,376,2
+SpikeGPT,377,2
+SpikeGPT,378,2
+SpikeGPT,379,1
+SpikeGPT,380,3
+SpikeGPT,381,4
+SpikeGPT,382,2
+SpikeGPT,383,1
+SpikeGPT,384,1
+SpikeGPT,385,7
+SpikeGPT,386,1
+SpikeGPT,389,2
+SpikeGPT,390,2
+SpikeGPT,391,2
+SpikeGPT,392,2
+SpikeGPT,393,2
+SpikeGPT,394,3
+SpikeGPT,395,3
+SpikeGPT,396,7
+SpikeGPT,397,2
+SpikeGPT,398,2
+SpikeGPT,399,3
+SpikeGPT,400,2
+SpikeGPT,401,3
+SpikeGPT,402,2
+SpikeGPT,403,1
+SpikeGPT,405,3
+SpikeGPT,406,2
+SpikeGPT,407,2
+SpikeGPT,408,7
+SpikeGPT,409,2
+SpikeGPT,410,7
+SpikeGPT,411,3
+SpikeGPT,412,7
+SpikeGPT,413,7
+SpikeGPT,414,7
+SpikeGPT,415,2
+SpikeGPT,416,3
+SpikeGPT,417,3
+SpikeGPT,419,2
+SpikeGPT,420,2
+SpikeGPT,421,7
+SpikeGPT,422,4
+SpikeGPT,424,2
+SpikeGPT,425,3
+SpikeGPT,426,1
+SpikeGPT,427,3
+SpikeGPT,428,3
+SpikeGPT,430,1
+SpikeGPT,431,3
+SpikeGPT,432,1
+SpikeGPT,433,2
+SpikeGPT,434,3
+SpikeGPT,435,4
+SpikeGPT,436,3
+SpikeGPT,437,3
+SpikeGPT,438,1
+SpikeGPT,439,3
+SpikeGPT,440,4
+SpikeGPT,441,3
+SpikeGPT,442,3
+SpikeGPT,445,2
+SpikeGPT,446,2
+SpikeGPT,447,4
+SpikeGPT,448,3
+SpikeGPT,449,3
+SpikeGPT,450,3
+SpikeGPT,451,2
+SpikeGPT,452,3
+SpikeGPT,453,3
+SpikeGPT,454,3
+SpikeGPT,456,3
+SpikeGPT,457,3
+SpikeGPT,458,4
+SpikeGPT,459,2
+SpikeGPT,460,3
+SpikeGPT,461,3
+SpikeGPT,462,1
+SpikeGPT,466,3
+SpikeGPT,467,1
+SpikeGPT,469,1
+SpikeGPT,472,1
+SpikeGPT,474,1
+SpikeGPT,475,3
+SpikeGPT,476,3
+SpikeGPT,477,1
+SpikeGPT,478,2
+SpikeGPT,479,1
+SpikeGPT,481,1
+SpikeGPT,482,1
+SpikeGPT,483,3
+SpikeGPT,484,1
+SpikeGPT,486,1
+SpikeGPT,487,1
+SpikeGPT,489,2
+SpikeGPT,491,2
+SpikeGPT,492,3
+SpikeGPT,494,1
+SpikeGPT,496,1
+SpikeGPT,497,1
+SpikeGPT,498,1
+SpikeGPT,499,1
+SpikeGPT,500,1
+SpikeGPT,503,1
+SpikeGPT,505,3
+SpikeGPT,506,4
+SpikeGPT,507,3
+SpikeGPT,508,1
+SpikeGPT,509,3
+SpikeGPT,511,1
+SpikeGPT,512,1
+SpikeGPT,513,4
+SpikeGPT,514,1
+SpikeGPT,515,1
+SpikeGPT,517,4
+SpikeGPT,519,4
+SpikeGPT,521,4
+SpikeGPT,522,3
+SpikeGPT,523,1
+SpikeGPT,524,2
+SpikeGPT,525,1
+SpikeGPT,526,3
+SpikeGPT,527,1
+SpikeGPT,528,1
+SpikeGPT,529,1
+SpikeGPT,530,1
+SpikeGPT,531,2
+SpikeGPT,532,2
+SpikeGPT,533,1
+SpikeGPT,534,2
+SpikeGPT,535,2
+SpikeGPT,536,2
+SpikeGPT,537,2
+SpikeGPT,538,2
+SpikeGPT,539,2
+SpikeGPT,540,2
+SpikeGPT,541,2
+SpikeGPT,542,3
+SpikeGPT,543,2
+SpikeGPT,544,1
+SpikeGPT,545,2
+SpikeGPT,546,3
+SpikeGPT,547,2
+SpikeGPT,550,2
+SpikeGPT,551,2
+SpikeGPT,555,2
+SpikeGPT,558,1
+SpikeGPT,561,2
+SpikeGPT,562,1
+SpikeGPT,564,2
+SpikeGPT,565,2
+SpikeGPT,567,2
+SpikeGPT,568,1
+SpikeGPT,570,1
+SpikeGPT,572,2
+SpikeGPT,573,1
+SpikeGPT,574,1
+SpikeGPT,576,2
+SpikeGPT,578,2
+SpikeGPT,581,1
+SpikeGPT,583,1
+SpikeGPT,585,1
+SpikeGPT,588,2
+SpikeGPT,589,1
+SpikeGPT,591,1
+SpikeGPT,593,1
+SpikeGPT,594,2
+SpikeGPT,595,1
+SpikeGPT,596,1
+SpikeGPT,598,1
+SpikeGPT,600,1
+SpikeGPT,601,2
+SpikeGPT,602,2
+SpikeGPT,604,2
+SpikeGPT,606,1
+SpikeGPT,607,2
+SpikeGPT,609,1
+SpikeGPT,610,4
+SpikeGPT,611,1
+SpikeGPT,614,4
+SpikeGPT,618,1
+SpikeGPT,619,1
+SpikeGPT,623,1
+SpikeGPT,624,4
+SpikeGPT,625,4
+SpikeGPT,630,1
+SpikeGPT,631,4
+SpikeGPT,639,1
+SpikeGPT,640,2
+SpikeGPT,641,1
+SpikeGPT,642,1
+SpikeGPT,643,1
+SpikeGPT,644,2
+SpikeGPT,645,2
+SpikeGPT,647,2
+SpikeGPT,648,2
+SpikeGPT,649,2
+SpikeGPT,652,2
+SpikeGPT,653,2
+SpikeGPT,654,2
+SpikeGPT,656,2
+SpikeGPT,658,1
+SpikeGPT,659,2
+SpikeGPT,660,2
+SpikeGPT,663,2
+SpikeGPT,664,2
+SpikeGPT,667,2
+SpikeGPT,668,3
+SpikeGPT,672,3
+SpikeGPT,673,2
+SpikeGPT,676,1
+SpikeGPT,678,2
+SpikeGPT,681,2
+SpikeGPT,682,3
+SpikeGPT,683,3
+SpikeGPT,684,2
+SpikeGPT,687,1
+SpikeGPT,689,2
+SpikeGPT,692,2
+SpikeGPT,693,2
+SpikeGPT,695,2
+SpikeGPT,697,2
+SpikeGPT,700,1
+SpikeGPT,703,1
+SpikeGPT,705,1
+SpikeGPT,707,1
+SpikeGPT,709,1
+SpikeGPT,710,1
+SpikeGPT,711,1
+SpikeGPT,712,1
+SpikeGPT,713,2
+SpikeGPT,715,2
+SpikeGPT,716,1
+SpikeGPT,717,1
+SpikeGPT,719,2
+SpikeGPT,720,1
+SpikeGPT,721,1
+SpikeGPT,723,1
+SpikeGPT,724,1
+SpikeGPT,727,2
+SpikeGPT,728,1
+SpikeGPT,731,1
+SpikeGPT,734,2
+SpikeGPT,735,1
+SpikeGPT,737,2
+SpikeGPT,738,1
+SpikeGPT,740,2
+SpikeGPT,741,3
+SpikeGPT,742,2
+SpikeGPT,744,1
+SpikeGPT,745,1
+SpikeGPT,748,3
+SpikeGPT,749,1
+SpikeGPT,751,2
+SpikeGPT,752,3
+SpikeGPT,754,1
+SpikeGPT,756,3
+SpikeGPT,757,2
+SpikeGPT,758,1
+SpikeGPT,761,2
+SpikeGPT,762,1
+SpikeGPT,765,1
+SpikeGPT,766,1
+SpikeGPT,770,1
+SpikeGPT,771,1
+SpikeGPT,772,1
+SpikeGPT,773,1
+SpikeGPT,774,1
+SpikeGPT,775,1
+SpikeGPT,776,1
+SpikeGPT,779,2
+SpikeGPT,782,1
+SpikeGPT,784,1
+SpikeGPT,786,1
+SpikeGPT,787,1
+SpikeGPT,788,1
+SpikeGPT,789,1
+SpikeGPT,791,2
+SpikeGPT,792,1
+SpikeGPT,794,1
+SpikeGPT,795,1
+SpikeGPT,797,2
+SpikeGPT,800,1
+SpikeGPT,801,1
+SpikeGPT,802,2
+SpikeGPT,803,1
+SpikeGPT,804,2
+SpikeGPT,808,2
+SpikeGPT,809,1
+SpikeGPT,812,2
+SpikeGPT,818,1
+SpikeGPT,822,1
+SpikeGPT,823,2
+SpikeGPT,824,1
+SpikeGPT,825,1
+SpikeGPT,827,2
+SpikeGPT,829,2
+SpikeGPT,830,1
+SpikeGPT,831,2
+SpikeGPT,835,5
+SpikeGPT,836,1
+SpikeGPT,837,5
+SpikeGPT,838,1
+SpikeGPT,839,5
+SpikeGPT,840,2
+SpikeGPT,841,5
+SpikeGPT,843,2
+SpikeGPT,844,2
+SpikeGPT,845,5
+SpikeGPT,846,1
+SpikeGPT,848,5
+SpikeGPT,849,2
+SpikeGPT,850,2
+SpikeGPT,851,5
+SpikeGPT,852,6
+SpikeGPT,853,1
+SpikeGPT,855,1
+SpikeGPT,857,2
+SpikeGPT,858,2
+SpikeGPT,861,2
+SpikeGPT,862,5
+SpikeGPT,863,6
+SpikeGPT,864,6
+SpikeGPT,865,1
+SpikeGPT,866,6
+SpikeGPT,867,1
+SpikeGPT,868,1
+SpikeGPT,869,5
+SpikeGPT,870,2
+SpikeGPT,871,2
+SpikeGPT,872,6
+SpikeGPT,873,6
+SpikeGPT,874,1
+SpikeGPT,875,1
+SpikeGPT,876,2
+SpikeGPT,878,1
+SpikeGPT,879,5
+SpikeGPT,880,5
+SpikeGPT,881,5
+SpikeGPT,883,6
+SpikeGPT,884,2
+SpikeGPT,885,2
+SpikeGPT,889,4
+SpikeGPT,890,2
+SpikeGPT,892,2
+SpikeGPT,893,1
+SpikeGPT,894,2
+SpikeGPT,895,1
+SpikeGPT,896,1
+SpikeGPT,897,1
+SpikeGPT,898,5
+SpikeGPT,900,4
+SpikeGPT,901,5
+SpikeGPT,902,4
+SpikeGPT,903,2
+SpikeGPT,904,4
+SpikeGPT,905,4
+SpikeGPT,906,2
+SpikeGPT,907,2
+SpikeGPT,908,5
+SpikeGPT,910,2
+SpikeGPT,911,5
+SpikeGPT,912,2
+SpikeGPT,914,2
+SpikeGPT,915,5
+SpikeGPT,916,2
+SpikeGPT,917,5
+SpikeGPT,919,2
+SpikeGPT,920,1
+SpikeGPT,921,1
+SpikeGPT,922,1
+SpikeGPT,923,1
+SpikeGPT,924,3
+SpikeGPT,925,2
+SpikeGPT,926,3
+SpikeGPT,928,3
+SpikeGPT,929,2
+SpikeGPT,930,2
+SpikeGPT,931,1
+SpikeGPT,932,2
+SpikeGPT,933,2
+SpikeGPT,934,2
+SpikeGPT,935,1
+SpikeGPT,936,3
+SpikeGPT,937,1
+SpikeGPT,938,2
+SpikeGPT,939,1
+SpikeGPT,940,3
+SpikeGPT,941,1
+SpikeGPT,942,3
+SpikeGPT,943,1
+SpikeGPT,944,3
+SpikeGPT,945,1
+SpikeGPT,947,2
+SpikeGPT,948,1
+SpikeGPT,949,1
+SpikeGPT,950,3
+SpikeGPT,951,1
+SpikeGPT,952,1
+SpikeGPT,953,4
+SpikeGPT,955,1
+SpikeGPT,956,1
+SpikeGPT,957,4
+SpikeGPT,958,2
+SpikeGPT,960,4
+SpikeGPT,962,2
+SpikeGPT,964,4
+SpikeGPT,965,1
+SpikeGPT,966,2
+SpikeGPT,967,1
+SpikeGPT,969,2
+SpikeGPT,970,3
+SpikeGPT,971,3
+SpikeGPT,972,3
+SpikeGPT,973,4
+SpikeGPT,974,2
+SpikeGPT,975,1
+SpikeGPT,976,1
+SpikeGPT,978,3
+SpikeGPT,979,3
+SpikeGPT,980,3
+SpikeGPT,981,1
+SpikeGPT,982,3
+SpikeGPT,984,3
+SpikeGPT,985,2
+SpikeGPT,986,2
+SpikeGPT,987,1
+SpikeGPT,989,1
+SpikeGPT,991,1
+SpikeGPT,992,3
+SpikeGPT,993,2
+SpikeGPT,994,3
+SpikeGPT,996,1
+SpikeGPT,998,2
+SpikeGPT,999,2
+SpikeGPT,1000,3
+SpikeGPT,1001,1
+SpikeGPT,1002,3
+SpikeGPT,1003,1
+SpikeGPT,1004,2
+SpikeGPT,1005,3
+SpikeGPT,1006,3
+SpikeGPT,1007,3
+SpikeGPT,1008,1
+SpikeGPT,1009,1
+SpikeGPT,1010,1
+SpikeGPT,1011,2
+SpikeGPT,1012,2
+SpikeGPT,1013,1
+SpikeGPT,1014,3
+SpikeGPT,1015,2
+SpikeGPT,1016,1
+SpikeGPT,1017,1
+SpikeGPT,1018,2
+SpikeGPT,1020,3
+SpikeGPT,1021,1
+SpikeGPT,1025,3
+SpikeGPT,1026,3
+SpikeGPT,1027,6
+SpikeGPT,1028,2
+SpikeGPT,1029,2
+SpikeGPT,1030,3
+SpikeGPT,1031,1
+SpikeGPT,1032,2
+SpikeGPT,1033,1
+SpikeGPT,1035,6
+SpikeGPT,1036,2
+SpikeGPT,1037,1
+SpikeGPT,1038,6
+SpikeGPT,1039,6
+SpikeGPT,1040,6
+SpikeGPT,1041,2
+SpikeGPT,1042,2
+SpikeGPT,1043,3
+SpikeGPT,1045,6
+SpikeGPT,1046,1
+SpikeGPT,1047,3
+SpikeGPT,1048,1
+SpikeGPT,1049,3
+SpikeGPT,1050,6
+SpikeGPT,1051,3
+SpikeGPT,1053,3
+SpikeGPT,1057,3
+SpikeGPT,1058,3
+SpikeGPT,1060,2
+SpikeGPT,1064,1
+SpikeGPT,1065,1
+SpikeGPT,1066,3
+SpikeGPT,1068,1
+SpikeGPT,1069,1
+SpikeGPT,1070,2
+SpikeGPT,1072,3
+SpikeGPT,1073,3
+SpikeGPT,1074,1
+SpikeGPT,1078,3
+SpikeGPT,1080,2
+SpikeGPT,1082,1
+SpikeGPT,1083,1
+SpikeGPT,1084,3
+SpikeGPT,1085,1
+SpikeGPT,1087,5
+SpikeGPT,1088,1
+SpikeGPT,1089,1
+SpikeGPT,1090,1
+SpikeGPT,1091,5
+SpikeGPT,1092,5
+SpikeGPT,1093,1
+SpikeGPT,1094,4
+SpikeGPT,1096,2
+SpikeGPT,1098,5
+SpikeGPT,1100,2
+SpikeGPT,1101,1
+SpikeGPT,1102,5
+SpikeGPT,1103,2
+SpikeGPT,1104,4
+SpikeGPT,1106,4
+SpikeGPT,1109,2
+SpikeGPT,1110,4
+SpikeGPT,1112,4
+SpikeGPT,1113,2
+SpikeGPT,1114,5
+SpikeGPT,1115,1
+SpikeGPT,1116,1
+SpikeGPT,1117,1
+SpikeGPT,1118,2
+SpikeGPT,1119,3
+SpikeGPT,1120,1
+SpikeGPT,1121,1
+SpikeGPT,1122,1
+SpikeGPT,1124,7
+SpikeGPT,1125,2
+SpikeGPT,1126,3
+SpikeGPT,1127,1
+SpikeGPT,1129,7
+SpikeGPT,1130,3
+SpikeGPT,1131,1
+SpikeGPT,1132,1
+SpikeGPT,1133,1
+SpikeGPT,1135,2
+SpikeGPT,1136,1
+SpikeGPT,1137,7
+SpikeGPT,1138,2
+SpikeGPT,1139,7
+SpikeGPT,1140,1
+SpikeGPT,1141,1
+SpikeGPT,1142,7
+SpikeGPT,1143,7
+SpikeGPT,1145,1
+SpikeGPT,1146,1
+SpikeGPT,1147,7
+SpikeGPT,1148,3
+SpikeGPT,1149,1
+SpikeGPT,1151,7
+SpikeGPT,1152,1
+SpikeGPT,1153,2
+SpikeGPT,1155,1
+SpikeGPT,1157,1
+SpikeGPT,1161,1
+SpikeGPT,1163,2
+SpikeGPT,1165,1
+SpikeGPT,1166,1
+SpikeGPT,1167,2
+SpikeGPT,1169,1
+SpikeGPT,1170,2
+SpikeGPT,1171,4
+SpikeGPT,1172,4
+SpikeGPT,1173,4
+SpikeGPT,1174,1
+SpikeGPT,1175,1
+SpikeGPT,1176,2
+SpikeGPT,1177,2
+SpikeGPT,1179,4
+SpikeGPT,1180,1
+SpikeGPT,1181,2
+SpikeGPT,1182,2
+SpikeGPT,1183,1
+SpikeGPT,1184,2
+SpikeGPT,1185,4
+SpikeGPT,1187,1
+SpikeGPT,1188,1
+SpikeGPT,1189,1
+SpikeGPT,1190,1
+SpikeGPT,1192,1
+SpikeGPT,1193,7
+SpikeGPT,1195,1
+SpikeGPT,1197,3
+SpikeGPT,1198,1
+SpikeGPT,1199,2
+SpikeGPT,1200,1
+SpikeGPT,1201,3
+SpikeGPT,1203,1
+SpikeGPT,1204,3
+SpikeGPT,1205,7
+SpikeGPT,1206,7
+SpikeGPT,1207,1
+SpikeGPT,1208,1
+SpikeGPT,1209,7
+SpikeGPT,1210,7
+SpikeGPT,1211,7
+SpikeGPT,1213,2
+SpikeGPT,1214,3
+SpikeGPT,1215,2
+SpikeGPT,1216,1
+SpikeGPT,1217,1
+SpikeGPT,1218,7
+SpikeGPT,1219,7
+SpikeGPT,1220,1
+SpikeGPT,1222,3
+SpikeGPT,1223,1
+SpikeGPT,1227,1
+SpikeGPT,1228,1
+SpikeGPT,1230,7
+SpikeGPT,1232,2
+SpikeGPT,1233,7
+SpikeGPT,1234,2
+SpikeGPT,1236,1
+SpikeGPT,1237,7
+SpikeGPT,1239,3
+SpikeGPT,1240,7
+SpikeGPT,1241,7
+SpikeGPT,1242,7
+SpikeGPT,1243,7
+SpikeGPT,1244,3
+SpikeGPT,1246,3
+SpikeGPT,1248,2
+SpikeGPT,1249,7
+SpikeGPT,1252,1
+SpikeGPT,1253,4
+SpikeGPT,1254,1
+SpikeGPT,1256,1
+SpikeGPT,1257,2
+SpikeGPT,1258,3
+SpikeGPT,1260,4
+SpikeGPT,1262,4
+SpikeGPT,1263,1
+SpikeGPT,1264,3
+SpikeGPT,1265,3
+SpikeGPT,1266,4
+SpikeGPT,1267,1
+SpikeGPT,1269,4
+SpikeGPT,1270,2
+SpikeGPT,1271,4
+SpikeGPT,1272,4
+SpikeGPT,1273,3
+SpikeGPT,1274,3
+SpikeGPT,1275,2
+SpikeGPT,1276,3
+SpikeGPT,1277,1
+SpikeGPT,1278,3
+SpikeGPT,1280,4
+SpikeGPT,1281,1
+SpikeGPT,1282,3
+SpikeGPT,1283,4
+SpikeGPT,1284,4
+SpikeGPT,1285,1
+SpikeGPT,1286,1
+SpikeGPT,1287,3
+SpikeGPT,1288,1
+SpikeGPT,1289,1
+SpikeGPT,1290,1
+SpikeGPT,1291,1
+SpikeGPT,1292,4
+SpikeGPT,1293,1
+SpikeGPT,1294,3
+SpikeGPT,1296,4
+SpikeGPT,1298,2
+SpikeGPT,1299,1
+SpikeGPT,1300,3
+SpikeGPT,1301,3
+SpikeGPT,1302,1
+SpikeGPT,1303,2
+SpikeGPT,1304,2
+SpikeGPT,1305,1
+SpikeGPT,1306,3
+SpikeGPT,1307,1
+SpikeGPT,1308,2
+SpikeGPT,1309,2
+SpikeGPT,1310,4
+SpikeGPT,1311,1
+SpikeGPT,1312,3
+SpikeGPT,1313,3
+SpikeGPT,1314,4
+SpikeGPT,1316,3
+SpikeGPT,1317,1
+SpikeGPT,1318,4
+SpikeGPT,1319,2
+SpikeGPT,1320,1
+SpikeGPT,1321,1
+SpikeGPT,1323,1
+SpikeGPT,1324,1
+SpikeGPT,1325,1
+SpikeGPT,1326,4
+SpikeGPT,1328,2
+SpikeGPT,1330,4
+SpikeGPT,1333,4
+SpikeGPT,1335,2
+SpikeGPT,1336,1
+SpikeGPT,1337,4
+SpikeGPT,1338,2
+SpikeGPT,1339,4
+SpikeGPT,1341,4
+SpikeGPT,1342,4
+SpikeGPT,1343,2
+SpikeGPT,1345,4
+SpikeGPT,1346,4
+SpikeGPT,1347,1
+SpikeGPT,1348,1
+SpikeGPT,1349,2
+SpikeGPT,1350,4
+SpikeGPT,1351,2
+SpikeGPT,1353,1
+SpikeGPT,1354,3
+SpikeGPT,1358,3
+SpikeGPT,1359,3
+SpikeGPT,1361,3
+SpikeGPT,1363,2
+SpikeGPT,1364,1
+SpikeGPT,1366,1
+SpikeGPT,1367,3
+SpikeGPT,1368,1
+SpikeGPT,1371,3
+SpikeGPT,1372,2
+SpikeGPT,1373,2
+SpikeGPT,1374,3
+SpikeGPT,1375,2
+SpikeGPT,1376,2
+SpikeGPT,1377,3
+SpikeGPT,1379,3
+SpikeGPT,1380,3
+SpikeGPT,1381,2
+SpikeGPT,1384,3
+SpikeGPT,1385,3
+SpikeGPT,1388,1
+SpikeGPT,1389,1
+SpikeGPT,1392,1
+SpikeGPT,1393,2
+SpikeGPT,1394,1
+SpikeGPT,1395,1
+SpikeGPT,1396,1
+SpikeGPT,1397,3
+SpikeGPT,1398,1
+SpikeGPT,1401,3
+SpikeGPT,1402,1
+SpikeGPT,1404,3
+SpikeGPT,1405,3
+SpikeGPT,1406,1
+SpikeGPT,1407,2
+SpikeGPT,1408,1
+SpikeGPT,1409,2
+SpikeGPT,1410,3
+SpikeGPT,1411,2
+SpikeGPT,1412,1
+SpikeGPT,1413,3
+SpikeGPT,1414,2
+SpikeGPT,1415,1
+SpikeGPT,1416,1
+SpikeGPT,1417,2
+SpikeGPT,1418,3
+SpikeGPT,1419,1
+SpikeGPT,1420,3
+BART / Flan-T5,0,2
+BART / Flan-T5,1,3
+BART / Flan-T5,2,3
+BART / Flan-T5,3,1
+BART / Flan-T5,4,2
+BART / Flan-T5,5,2
+BART / Flan-T5,6,1
+BART / Flan-T5,7,1
+BART / Flan-T5,8,3
+BART / Flan-T5,9,2
+BART / Flan-T5,10,3
+BART / Flan-T5,11,2
+BART / Flan-T5,12,3
+BART / Flan-T5,14,2
+BART / Flan-T5,15,3
+BART / Flan-T5,16,2
+BART / Flan-T5,17,2
+BART / Flan-T5,19,2
+BART / Flan-T5,20,1
+BART / Flan-T5,21,1
+BART / Flan-T5,22,2
+BART / Flan-T5,23,1
+BART / Flan-T5,24,2
+BART / Flan-T5,25,2
+BART / Flan-T5,26,2
+BART / Flan-T5,28,2
+BART / Flan-T5,29,2
+BART / Flan-T5,30,3
+BART / Flan-T5,31,1
+BART / Flan-T5,32,3
+BART / Flan-T5,33,2
+BART / Flan-T5,35,2
+BART / Flan-T5,36,3
+BART / Flan-T5,37,2
+BART / Flan-T5,38,1
+BART / Flan-T5,41,2
+BART / Flan-T5,42,1
+BART / Flan-T5,43,3
+BART / Flan-T5,44,2
+BART / Flan-T5,45,1
+BART / Flan-T5,46,2
+BART / Flan-T5,47,1
+BART / Flan-T5,49,2
+BART / Flan-T5,50,2
+BART / Flan-T5,51,2
+BART / Flan-T5,52,2
+BART / Flan-T5,53,1
+BART / Flan-T5,54,3
+BART / Flan-T5,56,2
+BART / Flan-T5,58,2
+BART / Flan-T5,59,3
+BART / Flan-T5,60,2
+BART / Flan-T5,61,3
+BART / Flan-T5,62,3
+BART / Flan-T5,63,1
+BART / Flan-T5,64,2
+BART / Flan-T5,65,2
+BART / Flan-T5,66,1
+BART / Flan-T5,67,1
+BART / Flan-T5,68,3
+BART / Flan-T5,69,2
+BART / Flan-T5,70,3
+BART / Flan-T5,71,2
+BART / Flan-T5,72,3
+BART / Flan-T5,74,2
+BART / Flan-T5,75,3
+BART / Flan-T5,76,2
+BART / Flan-T5,77,2
+BART / Flan-T5,79,2
+BART / Flan-T5,80,1
+BART / Flan-T5,81,1
+BART / Flan-T5,82,2
+BART / Flan-T5,83,1
+BART / Flan-T5,84,2
+BART / Flan-T5,85,2
+BART / Flan-T5,86,2
+BART / Flan-T5,88,2
+BART / Flan-T5,89,2
+BART / Flan-T5,90,3
+BART / Flan-T5,91,1
+BART / Flan-T5,92,3
+BART / Flan-T5,93,2
+BART / Flan-T5,95,2
+BART / Flan-T5,96,3
+BART / Flan-T5,97,2
+BART / Flan-T5,98,1
+BART / Flan-T5,101,2
+BART / Flan-T5,102,1
+BART / Flan-T5,103,3
+BART / Flan-T5,104,2
+BART / Flan-T5,105,1
+BART / Flan-T5,106,2
+BART / Flan-T5,107,1
+BART / Flan-T5,109,2
+BART / Flan-T5,110,2
+BART / Flan-T5,111,2
+BART / Flan-T5,112,2
+BART / Flan-T5,113,1
+BART / Flan-T5,114,3
+BART / Flan-T5,116,2
+BART / Flan-T5,118,2
+BART / Flan-T5,119,3
+BART / Flan-T5,120,1
+BART / Flan-T5,121,2
+BART / Flan-T5,122,3
+BART / Flan-T5,123,1
+BART / Flan-T5,124,2
+BART / Flan-T5,125,1
+BART / Flan-T5,126,1
+BART / Flan-T5,127,1
+BART / Flan-T5,128,2
+BART / Flan-T5,129,1
+BART / Flan-T5,130,3
+BART / Flan-T5,131,2
+BART / Flan-T5,132,2
+BART / Flan-T5,134,1
+BART / Flan-T5,135,3
+BART / Flan-T5,136,1
+BART / Flan-T5,137,2
+BART / Flan-T5,139,1
+BART / Flan-T5,140,1
+BART / Flan-T5,141,1
+BART / Flan-T5,142,2
+BART / Flan-T5,143,1
+BART / Flan-T5,144,2
+BART / Flan-T5,145,2
+BART / Flan-T5,146,1
+BART / Flan-T5,147,1
+BART / Flan-T5,150,1
+BART / Flan-T5,152,1
+BART / Flan-T5,153,2
+BART / Flan-T5,154,1
+BART / Flan-T5,155,2
+BART / Flan-T5,156,1
+BART / Flan-T5,158,2
+BART / Flan-T5,159,1
+BART / Flan-T5,160,2
+BART / Flan-T5,161,2
+BART / Flan-T5,162,1
+BART / Flan-T5,163,3
+BART / Flan-T5,165,1
+BART / Flan-T5,167,2
+BART / Flan-T5,168,1
+BART / Flan-T5,169,2
+BART / Flan-T5,170,3
+BART / Flan-T5,171,3
+BART / Flan-T5,172,1
+BART / Flan-T5,173,2
+BART / Flan-T5,174,2
+BART / Flan-T5,175,1
+BART / Flan-T5,176,1
+BART / Flan-T5,177,3
+BART / Flan-T5,178,2
+BART / Flan-T5,179,3
+BART / Flan-T5,180,2
+BART / Flan-T5,181,3
+BART / Flan-T5,183,2
+BART / Flan-T5,184,3
+BART / Flan-T5,185,2
+BART / Flan-T5,186,2
+BART / Flan-T5,188,2
+BART / Flan-T5,189,1
+BART / Flan-T5,190,1
+BART / Flan-T5,191,2
+BART / Flan-T5,192,1
+BART / Flan-T5,193,2
+BART / Flan-T5,194,2
+BART / Flan-T5,195,2
+BART / Flan-T5,197,2
+BART / Flan-T5,198,2
+BART / Flan-T5,199,3
+BART / Flan-T5,200,1
+BART / Flan-T5,201,3
+BART / Flan-T5,202,2
+BART / Flan-T5,204,2
+BART / Flan-T5,205,3
+BART / Flan-T5,206,2
+BART / Flan-T5,207,1
+BART / Flan-T5,210,2
+BART / Flan-T5,211,1
+BART / Flan-T5,212,3
+BART / Flan-T5,213,2
+BART / Flan-T5,214,1
+BART / Flan-T5,215,2
+BART / Flan-T5,216,1
+BART / Flan-T5,218,2
+BART / Flan-T5,219,2
+BART / Flan-T5,220,2
+BART / Flan-T5,221,2
+BART / Flan-T5,222,1
+BART / Flan-T5,223,3
+BART / Flan-T5,225,2
+BART / Flan-T5,227,2
+BART / Flan-T5,228,3
+BART / Flan-T5,229,2
+BART / Flan-T5,230,3
+BART / Flan-T5,231,3
+BART / Flan-T5,232,1
+BART / Flan-T5,233,2
+BART / Flan-T5,234,2
+BART / Flan-T5,235,1
+BART / Flan-T5,236,1
+BART / Flan-T5,237,3
+BART / Flan-T5,238,2
+BART / Flan-T5,239,3
+BART / Flan-T5,240,2
+BART / Flan-T5,241,3
+BART / Flan-T5,243,2
+BART / Flan-T5,244,3
+BART / Flan-T5,245,2
+BART / Flan-T5,246,2
+BART / Flan-T5,248,2
+BART / Flan-T5,249,1
+BART / Flan-T5,250,1
+BART / Flan-T5,251,2
+BART / Flan-T5,252,1
+BART / Flan-T5,253,2
+BART / Flan-T5,254,2
+BART / Flan-T5,255,2
+BART / Flan-T5,257,2
+BART / Flan-T5,258,2
+BART / Flan-T5,259,3
+BART / Flan-T5,260,1
+BART / Flan-T5,261,3
+BART / Flan-T5,262,2
+BART / Flan-T5,264,2
+BART / Flan-T5,265,3
+BART / Flan-T5,266,2
+BART / Flan-T5,267,1
+BART / Flan-T5,270,2
+BART / Flan-T5,271,1
+BART / Flan-T5,272,3
+BART / Flan-T5,273,2
+BART / Flan-T5,274,1
+BART / Flan-T5,275,2
+BART / Flan-T5,276,1
+BART / Flan-T5,278,2
+BART / Flan-T5,279,2
+BART / Flan-T5,280,2
+BART / Flan-T5,281,2
+BART / Flan-T5,282,1
+BART / Flan-T5,283,3
+BART / Flan-T5,285,2
+BART / Flan-T5,287,2
+BART / Flan-T5,288,3
+BART / Flan-T5,289,2
+BART / Flan-T5,290,3
+BART / Flan-T5,291,3
+BART / Flan-T5,292,1
+BART / Flan-T5,293,2
+BART / Flan-T5,294,2
+BART / Flan-T5,295,1
+BART / Flan-T5,296,1
+BART / Flan-T5,297,3
+BART / Flan-T5,298,2
+BART / Flan-T5,299,3
+BART / Flan-T5,300,2
+BART / Flan-T5,301,3
+BART / Flan-T5,303,2
+BART / Flan-T5,304,3
+BART / Flan-T5,305,2
+BART / Flan-T5,306,2
+BART / Flan-T5,308,2
+BART / Flan-T5,309,1
+BART / Flan-T5,310,1
+BART / Flan-T5,311,2
+BART / Flan-T5,312,1
+BART / Flan-T5,313,2
+BART / Flan-T5,314,2
+BART / Flan-T5,315,2
+BART / Flan-T5,317,2
+BART / Flan-T5,318,2
+BART / Flan-T5,319,3
+BART / Flan-T5,320,1
+BART / Flan-T5,321,3
+BART / Flan-T5,322,2
+BART / Flan-T5,324,2
+BART / Flan-T5,325,3
+BART / Flan-T5,326,2
+BART / Flan-T5,327,1
+BART / Flan-T5,330,2
+BART / Flan-T5,331,1
+BART / Flan-T5,332,3
+BART / Flan-T5,333,2
+BART / Flan-T5,334,1
+BART / Flan-T5,335,2
+BART / Flan-T5,336,1
+BART / Flan-T5,338,2
+BART / Flan-T5,339,2
+BART / Flan-T5,340,2
+BART / Flan-T5,341,2
+BART / Flan-T5,342,1
+BART / Flan-T5,343,3
+BART / Flan-T5,345,2
+BART / Flan-T5,347,2
+BART / Flan-T5,348,3
+BART / Flan-T5,349,2
+BART / Flan-T5,350,3
+BART / Flan-T5,351,3
+BART / Flan-T5,352,1
+BART / Flan-T5,353,2
+BART / Flan-T5,354,2
+BART / Flan-T5,355,1
+BART / Flan-T5,356,1
+BART / Flan-T5,357,3
+BART / Flan-T5,358,2
+BART / Flan-T5,359,3
+BART / Flan-T5,360,2
+BART / Flan-T5,361,3
+BART / Flan-T5,363,2
+BART / Flan-T5,364,3
+BART / Flan-T5,365,2
+BART / Flan-T5,366,2
+BART / Flan-T5,368,2
+BART / Flan-T5,369,1
+BART / Flan-T5,370,1
+BART / Flan-T5,371,2
+BART / Flan-T5,372,1
+BART / Flan-T5,373,2
+BART / Flan-T5,374,2
+BART / Flan-T5,375,2
+BART / Flan-T5,377,2
+BART / Flan-T5,378,2
+BART / Flan-T5,379,3
+BART / Flan-T5,380,1
+BART / Flan-T5,381,3
+BART / Flan-T5,382,2
+BART / Flan-T5,384,2
+BART / Flan-T5,385,3
+BART / Flan-T5,386,2
+BART / Flan-T5,387,1
+BART / Flan-T5,390,2
+BART / Flan-T5,391,1
+BART / Flan-T5,392,3
+BART / Flan-T5,393,2
+BART / Flan-T5,394,1
+BART / Flan-T5,395,2
+BART / Flan-T5,396,1
+BART / Flan-T5,398,2
+BART / Flan-T5,399,2
+BART / Flan-T5,400,2
+BART / Flan-T5,401,2
+BART / Flan-T5,402,1
+BART / Flan-T5,403,3
+BART / Flan-T5,405,2
+BART / Flan-T5,407,2
+BART / Flan-T5,408,3
+BART / Flan-T5,409,2
+BART / Flan-T5,410,3
+BART / Flan-T5,411,3
+BART / Flan-T5,412,1
+BART / Flan-T5,413,2
+BART / Flan-T5,414,2
+BART / Flan-T5,415,1
+BART / Flan-T5,416,1
+BART / Flan-T5,417,3
+BART / Flan-T5,418,2
+BART / Flan-T5,419,3
+BART / Flan-T5,420,2
+BART / Flan-T5,421,3
+BART / Flan-T5,423,2
+BART / Flan-T5,424,3
+BART / Flan-T5,425,2
+BART / Flan-T5,426,2
+BART / Flan-T5,428,2
+BART / Flan-T5,429,1
+BART / Flan-T5,430,1
+BART / Flan-T5,431,2
+BART / Flan-T5,432,1
+BART / Flan-T5,433,2
+BART / Flan-T5,434,2
+BART / Flan-T5,435,2
+BART / Flan-T5,437,2
+BART / Flan-T5,438,2
+BART / Flan-T5,439,3
+BART / Flan-T5,440,1
+BART / Flan-T5,441,3
+BART / Flan-T5,442,2
+BART / Flan-T5,444,2
+BART / Flan-T5,445,3
+BART / Flan-T5,446,2
+BART / Flan-T5,447,1
+BART / Flan-T5,450,2
+BART / Flan-T5,451,1
+BART / Flan-T5,452,3
+BART / Flan-T5,453,2
+BART / Flan-T5,454,1
+BART / Flan-T5,455,2
+BART / Flan-T5,456,1
+BART / Flan-T5,458,2
+BART / Flan-T5,459,2
+BART / Flan-T5,460,2
+BART / Flan-T5,461,2
+BART / Flan-T5,462,1
+BART / Flan-T5,463,3
+BART / Flan-T5,465,2
+BART / Flan-T5,467,2
+BART / Flan-T5,468,3
+BART / Flan-T5,469,2
+BART / Flan-T5,470,3
+BART / Flan-T5,471,3
+BART / Flan-T5,472,1
+BART / Flan-T5,473,2
+BART / Flan-T5,474,2
+BART / Flan-T5,475,1
+BART / Flan-T5,476,1
+BART / Flan-T5,477,3
+BART / Flan-T5,478,2
+BART / Flan-T5,479,3
+BART / Flan-T5,480,2
+BART / Flan-T5,481,3
+BART / Flan-T5,483,2
+BART / Flan-T5,484,3
+BART / Flan-T5,485,2
+BART / Flan-T5,486,2
+BART / Flan-T5,488,2
+BART / Flan-T5,489,1
+BART / Flan-T5,490,1
+BART / Flan-T5,491,2
+BART / Flan-T5,492,1
+BART / Flan-T5,493,2
+BART / Flan-T5,494,2
+BART / Flan-T5,495,2
+BART / Flan-T5,497,2
+BART / Flan-T5,498,2
+BART / Flan-T5,499,3
+BART / Flan-T5,500,1
+BART / Flan-T5,501,3
+BART / Flan-T5,502,2
+BART / Flan-T5,504,2
+BART / Flan-T5,505,3
+BART / Flan-T5,506,2
+BART / Flan-T5,507,1
+BART / Flan-T5,510,2
+BART / Flan-T5,511,1
+BART / Flan-T5,512,3
+BART / Flan-T5,513,2
+BART / Flan-T5,514,1
+BART / Flan-T5,515,2
+BART / Flan-T5,516,1
+BART / Flan-T5,518,2
+BART / Flan-T5,519,2
+BART / Flan-T5,520,2
+BART / Flan-T5,521,2
+BART / Flan-T5,522,1
+BART / Flan-T5,523,3
+BART / Flan-T5,525,2
+BART / Flan-T5,527,2
+BART / Flan-T5,528,3
+BART / Flan-T5,529,2
+BART / Flan-T5,530,3
+BART / Flan-T5,531,3
+BART / Flan-T5,532,1
+BART / Flan-T5,533,2
+BART / Flan-T5,534,2
+BART / Flan-T5,535,1
+BART / Flan-T5,536,1
+BART / Flan-T5,537,3
+BART / Flan-T5,538,2
+BART / Flan-T5,539,3
+BART / Flan-T5,540,2
+BART / Flan-T5,541,3
+BART / Flan-T5,543,2
+BART / Flan-T5,544,3
+BART / Flan-T5,545,2
+BART / Flan-T5,546,2
+BART / Flan-T5,548,2
+BART / Flan-T5,549,1
+BART / Flan-T5,550,1
+BART / Flan-T5,551,2
+BART / Flan-T5,552,1
+BART / Flan-T5,553,2
+BART / Flan-T5,554,2
+BART / Flan-T5,555,2
+BART / Flan-T5,557,2
+BART / Flan-T5,558,2
+BART / Flan-T5,559,3
+BART / Flan-T5,560,1
+BART / Flan-T5,561,3
+BART / Flan-T5,562,2
+BART / Flan-T5,564,2
+BART / Flan-T5,565,3
+BART / Flan-T5,566,2
+BART / Flan-T5,567,1
+BART / Flan-T5,570,2
+BART / Flan-T5,571,1
+BART / Flan-T5,572,3
+BART / Flan-T5,573,2
+BART / Flan-T5,574,1
+BART / Flan-T5,575,2
+BART / Flan-T5,576,1
+BART / Flan-T5,578,2
+BART / Flan-T5,579,2
+BART / Flan-T5,580,2
+BART / Flan-T5,581,2
+BART / Flan-T5,582,1
+BART / Flan-T5,583,3
+BART / Flan-T5,585,2
+BART / Flan-T5,587,2
+BART / Flan-T5,588,3
+BART / Flan-T5,589,2
+BART / Flan-T5,590,3
+BART / Flan-T5,591,3
+BART / Flan-T5,592,1
+BART / Flan-T5,593,2
+BART / Flan-T5,594,2
+BART / Flan-T5,595,1
+BART / Flan-T5,596,1
+BART / Flan-T5,597,3
+BART / Flan-T5,598,2
+BART / Flan-T5,599,3
+BART / Flan-T5,600,2
+BART / Flan-T5,601,3
+BART / Flan-T5,603,2
+BART / Flan-T5,604,3
+BART / Flan-T5,605,2
+BART / Flan-T5,606,2
+BART / Flan-T5,608,2
+BART / Flan-T5,609,1
+BART / Flan-T5,610,1
+BART / Flan-T5,611,2
+BART / Flan-T5,612,1
+BART / Flan-T5,613,2
+BART / Flan-T5,614,2
+BART / Flan-T5,615,2
+BART / Flan-T5,617,2
+BART / Flan-T5,618,2
+BART / Flan-T5,619,3
+BART / Flan-T5,620,1
+BART / Flan-T5,621,3
+BART / Flan-T5,622,2
+BART / Flan-T5,624,2
+BART / Flan-T5,625,3
+BART / Flan-T5,626,2
+BART / Flan-T5,627,1
+BART / Flan-T5,630,2
+BART / Flan-T5,631,1
+BART / Flan-T5,632,3
+BART / Flan-T5,633,2
+BART / Flan-T5,634,1
+BART / Flan-T5,635,2
+BART / Flan-T5,636,1
+BART / Flan-T5,638,2
+BART / Flan-T5,639,2
+BART / Flan-T5,640,2
+BART / Flan-T5,641,2
+BART / Flan-T5,642,1
+BART / Flan-T5,643,3
+BART / Flan-T5,645,2
+BART / Flan-T5,647,2
+BART / Flan-T5,648,3
+BART / Flan-T5,649,2
+BART / Flan-T5,650,3
+BART / Flan-T5,651,3
+BART / Flan-T5,652,1
+BART / Flan-T5,653,2
+BART / Flan-T5,654,2
+BART / Flan-T5,655,1
+BART / Flan-T5,656,1
+BART / Flan-T5,657,3
+BART / Flan-T5,658,2
+BART / Flan-T5,659,3
+BART / Flan-T5,660,2
+BART / Flan-T5,661,3
+BART / Flan-T5,663,2
+BART / Flan-T5,664,3
+BART / Flan-T5,665,2
+BART / Flan-T5,666,2
+BART / Flan-T5,668,2
+BART / Flan-T5,669,1
+BART / Flan-T5,670,1
+BART / Flan-T5,671,2
+BART / Flan-T5,672,1
+BART / Flan-T5,673,2
+BART / Flan-T5,674,2
+BART / Flan-T5,675,2
+BART / Flan-T5,677,2
+BART / Flan-T5,678,2
+BART / Flan-T5,679,3
+BART / Flan-T5,680,1
+BART / Flan-T5,681,3
+BART / Flan-T5,682,2
+BART / Flan-T5,684,2
+BART / Flan-T5,685,3
+BART / Flan-T5,686,2
+BART / Flan-T5,687,1
+BART / Flan-T5,690,2
+BART / Flan-T5,691,1
+BART / Flan-T5,692,3
+BART / Flan-T5,693,2
+BART / Flan-T5,694,1
+BART / Flan-T5,695,2
+BART / Flan-T5,696,1
+BART / Flan-T5,698,2
+BART / Flan-T5,699,2
+BART / Flan-T5,700,2
+BART / Flan-T5,701,2
+BART / Flan-T5,702,1
+BART / Flan-T5,703,3
+BART / Flan-T5,705,2
+BART / Flan-T5,707,2
+BART / Flan-T5,708,3
+BrainTranslator,0,4
+BrainTranslator,1,2
+BrainTranslator,2,3
+BrainTranslator,3,4
+BrainTranslator,4,3
+BrainTranslator,5,1
+BrainTranslator,6,3
+BrainTranslator,7,4
+BrainTranslator,8,2
+BrainTranslator,9,3
+BrainTranslator,10,1
+BrainTranslator,11,3
+BrainTranslator,12,2
+BrainTranslator,13,3
+BrainTranslator,14,2
+BrainTranslator,15,1
+BrainTranslator,16,4
+BrainTranslator,17,2
+BrainTranslator,18,2
+BrainTranslator,19,3
+BrainTranslator,20,2
+BrainTranslator,21,4
+BrainTranslator,22,2
+BrainTranslator,23,1
+BrainTranslator,24,3
+BrainTranslator,25,3
+BrainTranslator,26,3
+BrainTranslator,27,2
+BrainTranslator,28,3
+BrainTranslator,29,3
+BrainTranslator,30,2
+BrainTranslator,31,3
+BrainTranslator,32,5
+BrainTranslator,33,3
+BrainTranslator,34,1
+BrainTranslator,35,6
+BrainTranslator,36,2
+BrainTranslator,37,2
+BrainTranslator,38,6
+BrainTranslator,39,2
+BrainTranslator,40,1
+BrainTranslator,41,5
+BrainTranslator,42,2
+BrainTranslator,43,3
+BrainTranslator,44,5
+BrainTranslator,45,2
+BrainTranslator,46,2
+BrainTranslator,47,2
+BrainTranslator,48,2
+BrainTranslator,49,5
+BrainTranslator,50,2
+BrainTranslator,51,6
+BrainTranslator,52,2
+BrainTranslator,53,5
+BrainTranslator,54,5
+BrainTranslator,55,6
+BrainTranslator,56,3
+BrainTranslator,57,6
+BrainTranslator,58,2
+BrainTranslator,59,6
+BrainTranslator,60,6
+BrainTranslator,61,5
+BrainTranslator,62,1
+BrainTranslator,63,6
+BrainTranslator,64,8
+BrainTranslator,65,6
+BrainTranslator,66,8
+BrainTranslator,67,5
+BrainTranslator,68,8
+BrainTranslator,69,6
+BrainTranslator,70,6
+BrainTranslator,71,6
+BrainTranslator,72,5
+BrainTranslator,73,4
+BrainTranslator,74,1
+BrainTranslator,75,1
+BrainTranslator,76,5
+BrainTranslator,77,4
+BrainTranslator,78,5
+BrainTranslator,79,4
+BrainTranslator,80,4
+BrainTranslator,81,8
+BrainTranslator,82,8
+BrainTranslator,83,1
+BrainTranslator,84,8
+BrainTranslator,85,8
+BrainTranslator,86,8
+BrainTranslator,87,4
+BrainTranslator,88,6
+BrainTranslator,89,5
+BrainTranslator,90,6
+BrainTranslator,91,8
+BrainTranslator,92,2
+BrainTranslator,93,1
+BrainTranslator,94,2
+BrainTranslator,95,2
+BrainTranslator,96,3
+BrainTranslator,97,2
+BrainTranslator,98,3
+BrainTranslator,99,1
+BrainTranslator,100,2
+BrainTranslator,101,3
+BrainTranslator,102,1
+BrainTranslator,103,4
+BrainTranslator,104,4
+BrainTranslator,105,4
+BrainTranslator,106,2
+BrainTranslator,107,1
+BrainTranslator,108,3
+BrainTranslator,109,2
+BrainTranslator,110,1
+BrainTranslator,111,3
+BrainTranslator,112,1
+BrainTranslator,113,1
+BrainTranslator,114,3
+BrainTranslator,115,4
+BrainTranslator,116,2
+BrainTranslator,117,3
+BrainTranslator,118,4
+BrainTranslator,119,1
+BrainTranslator,120,2
+BrainTranslator,121,3
+BrainTranslator,122,2
+BrainTranslator,123,1
+BrainTranslator,124,2
+BrainTranslator,125,2
+BrainTranslator,126,1
+BrainTranslator,127,3
+BrainTranslator,128,1
+BrainTranslator,129,2
+BrainTranslator,130,3
+BrainTranslator,131,2
+BrainTranslator,132,2
+BrainTranslator,133,1
+BrainTranslator,134,3
+BrainTranslator,135,2
+BrainTranslator,136,2
+BrainTranslator,137,1
+BrainTranslator,138,2
+BrainTranslator,139,2
+BrainTranslator,140,2
+BrainTranslator,141,3
+BrainTranslator,142,1
+BrainTranslator,143,3
+BrainTranslator,144,2
+BrainTranslator,145,1
+BrainTranslator,146,1
+BrainTranslator,147,2
+BrainTranslator,148,3
+BrainTranslator,149,3
+BrainTranslator,150,3
+BrainTranslator,151,2
+BrainTranslator,152,2
+BrainTranslator,153,2
+BrainTranslator,154,2
+BrainTranslator,155,1
+BrainTranslator,156,2
+BrainTranslator,157,1
+BrainTranslator,158,2
+BrainTranslator,159,2
+BrainTranslator,160,1
+BrainTranslator,161,2
+BrainTranslator,162,1
+BrainTranslator,163,2
+BrainTranslator,164,2
+BrainTranslator,165,1
+BrainTranslator,166,1
+BrainTranslator,167,1
+BrainTranslator,168,1
+BrainTranslator,169,2
+BrainTranslator,170,2
+BrainTranslator,171,2
+BrainTranslator,172,2
+BrainTranslator,173,5
+BrainTranslator,174,1
+BrainTranslator,175,1
+BrainTranslator,176,1
+BrainTranslator,177,2
+BrainTranslator,178,1
+BrainTranslator,179,5
+BrainTranslator,180,1
+BrainTranslator,181,3
+BrainTranslator,182,2
+BrainTranslator,183,3
+BrainTranslator,184,3
+BrainTranslator,185,5
+BrainTranslator,186,5
+BrainTranslator,187,1
+BrainTranslator,188,5
+BrainTranslator,189,1
+BrainTranslator,190,1
+BrainTranslator,191,1
+BrainTranslator,192,1
+BrainTranslator,193,2
+BrainTranslator,194,2
+BrainTranslator,195,2
+BrainTranslator,196,1
+BrainTranslator,197,2
+BrainTranslator,198,5
+BrainTranslator,199,3
+BrainTranslator,200,1
+BrainTranslator,201,3
+BrainTranslator,202,2
+BrainTranslator,203,2
+BrainTranslator,204,5
+BrainTranslator,205,3
+BrainTranslator,206,1
+BrainTranslator,207,3
+BrainTranslator,208,2
+BrainTranslator,209,3
+BrainTranslator,210,2
+BrainTranslator,211,5
+BrainTranslator,212,3
+BrainTranslator,213,2
+BrainTranslator,214,5
+BrainTranslator,215,1
+BrainTranslator,216,3
+BrainTranslator,217,5
+BrainTranslator,218,3
+BrainTranslator,219,5
+BrainTranslator,220,1
+BrainTranslator,221,3
+BrainTranslator,222,1
+BrainTranslator,223,3
+BrainTranslator,224,5
+BrainTranslator,225,3
+BrainTranslator,226,3
+BrainTranslator,227,1
+BrainTranslator,228,1
+BrainTranslator,229,3
+BrainTranslator,230,3
+BrainTranslator,231,2
+BrainTranslator,232,3
+BrainTranslator,233,3
+BrainTranslator,234,3
+BrainTranslator,235,1
+BrainTranslator,236,1
+BrainTranslator,237,1
+BrainTranslator,238,2
+BrainTranslator,239,2
+BrainTranslator,240,2
+BrainTranslator,241,1
+BrainTranslator,242,2
+BrainTranslator,243,1
+BrainTranslator,244,1
+BrainTranslator,245,1
+BrainTranslator,246,4
+BrainTranslator,247,4
+BrainTranslator,248,2
+BrainTranslator,249,4
+BrainTranslator,250,2
+BrainTranslator,251,2
+BrainTranslator,252,2
+BrainTranslator,253,2
+BrainTranslator,254,2
+BrainTranslator,255,4
+BrainTranslator,256,2
+BrainTranslator,257,4
+BrainTranslator,258,1
+BrainTranslator,259,2
+BrainTranslator,260,2
+BrainTranslator,261,4
+BrainTranslator,262,4
+BrainTranslator,263,4
+BrainTranslator,264,4
+BrainTranslator,265,2
+BrainTranslator,266,4
+BrainTranslator,267,2
+BrainTranslator,268,4
+BrainTranslator,269,2
+BrainTranslator,270,1
+BrainTranslator,271,2
+BrainTranslator,272,2
+BrainTranslator,273,1
+BrainTranslator,274,1
+BrainTranslator,275,2
+BrainTranslator,276,3
+BrainTranslator,277,1
+BrainTranslator,278,2
+BrainTranslator,279,1
+BrainTranslator,280,3
+BrainTranslator,281,1
+BrainTranslator,282,4
+BrainTranslator,283,4
+BrainTranslator,284,2
+BrainTranslator,285,4
+BrainTranslator,286,3
+BrainTranslator,287,2
+BrainTranslator,288,1
+BrainTranslator,289,1
+BrainTranslator,290,1
+BrainTranslator,291,1
+BrainTranslator,292,2
+BrainTranslator,293,1
+BrainTranslator,294,2
+BrainTranslator,295,2
+BrainTranslator,296,2
+BrainTranslator,297,1
+BrainTranslator,298,3
+BrainTranslator,299,4
+BrainTranslator,300,2
+BrainTranslator,301,1
+BrainTranslator,302,1
+BrainTranslator,303,7
+BrainTranslator,304,1
+BrainTranslator,305,2
+BrainTranslator,306,2
+BrainTranslator,307,2
+BrainTranslator,308,2
+BrainTranslator,309,2
+BrainTranslator,310,3
+BrainTranslator,311,3
+BrainTranslator,312,7
+BrainTranslator,313,2
+BrainTranslator,314,2
+BrainTranslator,315,3
+BrainTranslator,316,2
+BrainTranslator,317,3
+BrainTranslator,318,2
+BrainTranslator,319,1
+BrainTranslator,320,3
+BrainTranslator,321,2
+BrainTranslator,322,2
+BrainTranslator,323,7
+BrainTranslator,324,2
+BrainTranslator,325,7
+BrainTranslator,326,3
+BrainTranslator,327,7
+BrainTranslator,328,7
+BrainTranslator,329,7
+BrainTranslator,330,2
+BrainTranslator,331,3
+BrainTranslator,332,3
+BrainTranslator,333,2
+BrainTranslator,334,2
+BrainTranslator,335,7
+BrainTranslator,336,4
+BrainTranslator,337,2
+BrainTranslator,338,3
+BrainTranslator,339,1
+BrainTranslator,340,3
+BrainTranslator,341,3
+BrainTranslator,342,1
+BrainTranslator,343,3
+BrainTranslator,344,1
+BrainTranslator,345,2
+BrainTranslator,346,3
+BrainTranslator,347,4
+BrainTranslator,348,3
+BrainTranslator,349,3
+BrainTranslator,350,1
+BrainTranslator,351,3
+BrainTranslator,352,4
+BrainTranslator,353,3
+BrainTranslator,354,3
+BrainTranslator,355,2
+BrainTranslator,356,2
+BrainTranslator,357,4
+BrainTranslator,358,3
+BrainTranslator,359,3
+BrainTranslator,360,3
+BrainTranslator,361,2
+BrainTranslator,362,3
+BrainTranslator,363,3
+BrainTranslator,364,3
+BrainTranslator,365,3
+BrainTranslator,366,3
+BrainTranslator,367,4
+BrainTranslator,368,2
+BrainTranslator,369,3
+BrainTranslator,370,3

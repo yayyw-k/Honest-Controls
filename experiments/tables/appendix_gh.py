@@ -132,9 +132,13 @@ def t29():
     unit(row, H, "602 queries", [runs(BART + "final/", "eeg")[0]["test_samples"]], BART + "final/")
     unit(row, REP, "5 seeds (Key: 3)", [len(js(ROUTES + "summary.json")["seeds"]), len(js("F/key_dose/summary.json")["seeds"])], ROUTES + "summary.json; F/key_dose/summary.json")
     contrast(row, "retrain")
-    row, w = "Ridge / MLP word probes", js("E/word_linear/design.json")
+    row, w = "Ridge / MLP word probes, ZuCo 1.0", js("E/word_linear/design.json")
     unit(row, H, "3,650 slots, 51 sentences", [w["n_slots"]["test"], w["n_sentences"]["test"]], "E/word_linear/design.json")
     unit(row, REP, "1 / 3 seeds", [1, len(js("E/word_mlp/design.json")["training_seeds"])], "E/word_mlp/design.json")
+    contrast(row, "retrain")
+    row, f = "Ridge / MLP word probes, ZuCo 2.0", "E/word_zuco2/design.json"
+    unit(row, H, "4,040 slots, 38 sentences", [js(f)["test_slots"], js(f)["test_sentences"]], f)
+    unit(row, REP, "1 / 3 seeds", [1, len({r["seed"] for r in rows("E/word_zuco2/results.csv") if r["probe"] == "mlp"})], "E/word_zuco2/results.csv")
     contrast(row, "retrain")
     row, w = "Reading templates", js("E/template_tsr/design.json")
     unit(row, H, "64 candidate words, 10 subjects", [w["candidates"], len(w["subjects"])], "E/template_tsr/design.json")
@@ -153,4 +157,4 @@ def t29():
     n = [pick(y, rho=r, method="floor_cal", rule="detected_mc")["n"] for r in ("0.0", "0.001")]
     unit(row, REP, "150 null, 50 per dose", n, RULES)
     t.dash(row, "Contrast")
-    return t.check(33)
+    return t.check(36)

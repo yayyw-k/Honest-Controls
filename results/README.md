@@ -5,7 +5,7 @@ outputs of the experiments that these values are computed from.
 
 | Group | Tables |
 |---|---|
-| `Main/` | T01, T02, T03, T04, T05 |
+| `Main/` | T01, T02, T03, T04, T05, TEXT |
 | `A/` | T29 |
 | `C/` | T06, T07, T08 |
 | `D/` | T09, T10, T11, T12 |
@@ -28,6 +28,12 @@ No equivalence margin was set: an interval that includes 0 means that no differe
 **T03.** For the template rows the gate gives the smallest injected dose that is detected, if it is not 0.1%: ✓ (0.3%) for deconvolved NR
 and TSR. "Within ±2 pp" is – where no record shows that the margin was fixed before the result (the two ridge rows on ZuCo 1.0 and
 the template rows).
+
+**TEXT.** `Main/TEXT.csv` checks numbers that the paper gives only in its text. `A/donors/` counts, per test query, the donors that could be drawn, and how often
+one recording was used. For BrainTranslator, whose donors were not stored, they were drawn again with the original rule and seeds. `C/spikegpt_shared/items_outputs.csv`
+has the top-1 score with whitespace splitting and a number per distinct output; it contains no text.
+
+**T30.** The R² values marked ‡ come from one random set of 20 channels and change with the set. Top-1 and bits are over 20 other sets.
 
 **Injection tests for NR and TSR.** `E/template_injection_NR_TSR/` holds their results ([protocol](../probes/template/injection_NR_TSR/PROTOCOL.md)).
 The natural condition was computed again there; its estimates equal those in `E/template_label_null/`, while its intervals can

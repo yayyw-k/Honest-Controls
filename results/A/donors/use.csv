@@ -1,0 +1,16 @@
+generator,seed,largest_use,different_donors,queries
+BART / Flan-T5,42,3,474,602
+BART / Flan-T5,123,3,485,602
+BART / Flan-T5,312,3,489,602
+BART / Flan-T5,2026,3,501,602
+BART / Flan-T5,3407,3,481,602
+BART / Flan-T5,101,3,482,602
+BART / Flan-T5,503,3,479,602
+BART / Flan-T5,907,3,484,602
+BART / Flan-T5,1613,3,469,602
+BART / Flan-T5,2027,3,474,602
+BrainTranslator,42,4,291,371
+BrainTranslator,123,3,290,371
+BrainTranslator,312,3,298,371
+BrainTranslator,2026,3,292,371
+BrainTranslator,3407,3,289,371

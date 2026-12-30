@@ -199,11 +199,11 @@ def t20():
 def t30():
     t = Table("T30", "E", "Ocular channel removal")
     O, N = "E/ocular/", "E/ocular_random/"
-    spec = {"SR": ("5.16 6.13 2.72 9.46 1.30", "1.93 2.64 1.12 9.46 0.91 20/20", "9.56±0.05 1.24±0.09", "165.4 142.4 135.9 33.31 628", "8.83"),
-            "NR": ("3.60 6.47 1.44 7.98 −0.28", "0.09 2.25 0.17 8.07 −0.22 11/20", "7.91±0.07 −0.21±0.11", "131.3 133.8 126.0 28.28 582", "7.60"),
-            "TSR": ("4.95 5.72 2.80 11.18 1.32", "3.04 3.74 1.39 11.00 0.85 20/20", "11.11±0.07 1.21±0.12", "83.9 75.1 96.0 32.13 468", "10.30")}
+    spec = {"SR": ("5.16 6.13 2.72 9.46 1.30", "1.93 2.64 1.12 9.46 0.91 20/20", "9.56±0.05 1.24±0.09", "165.4 142.4 135.9 33.31 628", "8.83", "2.87‡ 4.11‡ 1.63‡"),
+            "NR": ("3.60 6.47 1.44 7.98 −0.28", "0.09 2.25 0.17 8.07 −0.22 11/20", "7.91±0.07 −0.21±0.11", "131.3 133.8 126.0 28.28 582", "7.60", "0.95‡ 4.21‡ 0.96‡"),
+            "TSR": ("4.95 5.72 2.80 11.18 1.32", "3.04 3.74 1.39 11.00 0.85 20/20", "11.11±0.07 1.21±0.12", "83.9 75.1 96.0 32.13 468", "10.30", "3.76‡ 5.04‡ 2.62‡")}
     R2, TOP, BITS, MORE = ("R² Length (×0.001)", "R² Frequency (×0.001)", "R² Surprisal (×0.001)"), "Top-1 (%)", "Bits (×0.001)", "Random > ocular"
-    for task, (full, ocular, random, eye, chance) in spec.items():
+    for task, (full, ocular, random, eye, chance, one) in spec.items():
         draws = [js(f"{N}{task}/rep_{i:02d}/summary.json")["xword"]["EEG"] for i in range(20)]
         for row, removed, kind, v in (("All", 0, "EEG", full), ("− 20 ocular", 20, "EEG", ocular), ("Eye tracking", 0, "ET", eye)):
             f, row, v = f"{O}frp_deconv_{task}_eye{removed}.json", f"{task} / {row}", v.split()
@@ -218,7 +218,9 @@ def t30():
             else:
                 t.dash(row, MORE)
         row, (top, bits) = f"{task} / − 20 random", random.split()
-        t.dash(row, *R2)  # only stored for one random set
+        f = f"{O}frp_deconv_{task}_eye-20.json"  # R² is stored for one random set only, not for the 20 sets
+        for col, key, p in zip(R2, ("length", "zipf", "surprisal"), one.split()):
+            t.num(row, col, p, 1000 * js(f)["word"][key]["EEG"], f)
         t.pm(row, TOP, top, [100 * x["top1"] for x in draws], N + task)
         t.pm(row, BITS, bits, [1000 * x["bits_per_word"] for x in draws], N + task)
         t.dash(row, MORE)

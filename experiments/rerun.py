@@ -133,6 +133,8 @@ python generators/bart/y7.py 0                            # argument: GPU number
     "T27": _SEMKEY + "\npython evaluation/semkey_crossed_bootstrap.py $W/followup/R2/run",
     "T28": _SEMKEY + "\n" + _SEMKEY_MAPS,
     "T29": "# Counts of units and repeats, read from the design files of the other tables; nothing separate to run.",
+    "TEXT": """# Read from the results of the other tables. Only the donor counts and the test queries come from a separate script:
+python -m evaluation.donor_counts PATH/TO/matched_manifest.csv      # written by controls/spikegpt/ee_continued.py""",
     "T30": """for t in SR NR TSR; do python data/zuco1/extract.py $t; python data/zuco1/frp_extract.py $t; python data/zuco1/frp_deconv.py $t
   for k in 0 20 -20; do python probes/ocular/frp_probes.py --task $t --src frp_deconv --perm 20 --drop-eye $k; done
   for r in $(seq 0 19); do python probes/sentence/reading_followup.py R12 --task $t --rep $r; done; done
