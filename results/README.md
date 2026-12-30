@@ -42,4 +42,4 @@ differ slightly because the random draws come in another order. T03, T15 and T17
 **Changes to the stored files.** Absolute paths, time stamps and lists of words or tokens were removed. The
 `items*.csv` files are new: they replace the generated sentences with, per query, the participant, a sentence number, matched
 words, output and reference length, and the retrieval score. No file contains a sentence of a corpus.
-`F/bart_adapter/bootstrap_paired_ci.csv` comes from an earlier bootstrap; T01 uses `Main/crossed_ci.csv` instead.
+Rows of a condition that the paper does not report were removed from the two `bootstrap_paired_ci.csv` files of BrainTranslator.

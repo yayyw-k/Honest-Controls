@@ -8,6 +8,8 @@ The scripts were copied from the working folders of the study and changed only s
 4. **Wording.** In `zuco_word_scaling_v2.py` a reference to a person was removed from a docstring and from one text field of the output. Three strings were translated into English: a help text and an error message in `probes/ocular/probes.py`, and a note that `generators/semkey/y8.py` writes to its design file.
 5. **Comments.** In 11 files comments and docstrings were translated into English, and the paths in their usage lines were updated. Apart from the strings in item 4, the code of these files is identical before and after, token by token. These lines are not counted in the table; two hash constants (in `reviewed_hashes.json` and `probes/template/y9.py`) follow the new files.
 
+In `probes/sentence/reading_followup.py` one sentence was removed from a text field of the output.
+
 No formula, seed, threshold, model setting or data rule was changed. The changed copies compile, but the experiments were not run again with them.
 
 66 of 78 files changed: 249 lines added, 173 removed, 33 hash constants updated.

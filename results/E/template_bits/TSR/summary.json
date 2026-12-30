@@ -70,5 +70,5 @@
  },
  "source_path": "reading/results/master4_reading.json",
  "source_sha256": "30a0bc71309243f7f5ace3c4f4a9be2b25270f6cf9d14b1e74e1950d6916b623",
- "limitations": "The historical #4 correction is deconvolution plus shared ocular channel mask; not a newly estimated leakage-subtracted score. Confirm the intended draft table uses this exact definition."
+ "limitations": "The historical #4 correction is deconvolution plus shared ocular channel mask; not a newly estimated leakage-subtracted score."
 }
