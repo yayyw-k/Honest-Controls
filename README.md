@@ -1,8 +1,8 @@
 # Honest Controls for EEG-to-Text Decoding
 
-Beomjun Kim¹\*, Yewon Kim¹\*, Hoonki Lee², Sangyeob Kim¹†
+Beomjun Kim¹\*, Yewon Kim¹\*, Hoonki Lee², Hyungjun Yoon³, Sangyeob Kim¹†
 
-¹ Yonsei University, ² Agency for Defense Development. \* Equal contribution. † Corresponding author.
+¹ Yonsei University, ² Agency for Defense Development, ³ KAIST. \* Equal contribution. † Corresponding author.
 
 Code and results for the paper. We test whether EEG-to-text models score higher on real EEG than on matched control inputs
 (shuffled EEG, noise, length only), and whether they would pick up word information if it were there.
